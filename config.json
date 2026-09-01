@@ -1,0 +1,8 @@
+{
+  "tickers": ["TSLA", "SPCX", "PLTR"],
+  "dip_threshold_percent": 20,
+  "phone_number": "+18394328004",
+  "news_sources": [
+    "https://feeds.finance.yahoo.com/rss/2.0/headline?s={ticker}&region=US&lang=en-US"
+  ]
+}

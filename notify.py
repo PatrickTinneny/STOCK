@@ -18,13 +18,19 @@ def send_sms(message: str) -> bool:
     if gateway:
         sent = _send_email_sms(message, phone, gateway) or sent
 
-    alert_email = os.environ.get("ALERT_EMAIL")
+    alert_email = os.environ.get("ALERT_EMAIL", "ruberbucket@gmail.com")
     if alert_email:
-        sent = _send_alert_email(message, alert_email) or sent
+        emailed = _send_alert_email(message, alert_email)
+        sent = emailed or sent
+        if emailed:
+            print(f"Alert emailed to {alert_email}")
 
     if not sent:
-        print("No SMS/email method configured. Set Twilio, SMS_GATEWAY, or ALERT_EMAIL.")
-        print(f"Would have sent: {message}")
+        print("No SMS/email method configured. Set Twilio, SMS_GATEWAY, or Gmail SMTP.")
+        print(f"ALERT_PENDING for {alert_email}:")
+        print(message)
+        # Always emit a machine-readable marker so the agent timer can forward via Gmail MCP
+        print("ALERT_NEEDS_FORWARD")
     return sent
 
 

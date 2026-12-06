@@ -8,12 +8,13 @@ Text alerts when TSLA, SPCX, or PLTR drop 20%+ in a day, plus news headlines.
 **Space Exploration Technologies Corp.** (CIK `0001181412`, ticker SPCX).
 
 **When Patrick gets pinged**
-- Substantial proposed sales: **100,000+ shares** or **$1M+** estimated value
+- **Base trigger:** any new Form 144 for SpaceX / SPCX, **any size**, as soon as detected
+- Substantial flag (extra): **100,000+ shares** or **$1M+** estimated value
 - Downside-pressure note: executive/director role, cluster/repeat filings, size vs prior
 - Action-needed note: e.g. review position exposure, consider a Rule 10b5-1 plan,
   check disclosure obligations — with a plain **what** and **why**
 
-Runs every **15 minutes** via `.github/workflows/form144-alerts.yml`.
+Runs every **15 minutes** via `.github/workflows/form144-alerts.yml` (plus agent timer).
 Informational public-filing monitor only — **not trading advice**.
 
 ```bash

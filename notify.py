@@ -4,22 +4,47 @@ from email.mime.text import MIMEText
 
 
 def send_sms(message: str) -> bool:
-    """Send SMS via Twilio (preferred) or email-to-SMS gateway."""
+    """Send SMS via Twilio (preferred), email-to-SMS gateway, or alert email."""
     twilio_sid = os.environ.get("TWILIO_ACCOUNT_SID")
     twilio_token = os.environ.get("TWILIO_AUTH_TOKEN")
     twilio_from = os.environ.get("TWILIO_PHONE_NUMBER")
     phone = os.environ.get("ALERT_PHONE_NUMBER", "+18394328004")
 
+    sent = False
     if twilio_sid and twilio_token and twilio_from:
-        return _send_twilio(message, twilio_sid, twilio_token, twilio_from, phone)
+        sent = _send_twilio(message, twilio_sid, twilio_token, twilio_from, phone) or sent
 
     gateway = os.environ.get("SMS_GATEWAY")
     if gateway:
-        return _send_email_sms(message, phone, gateway)
+        sent = _send_email_sms(message, phone, gateway) or sent
 
-    print("No SMS method configured. Set Twilio env vars or SMS_GATEWAY.")
-    print(f"Would have sent: {message}")
-    return False
+    alert_email = os.environ.get("ALERT_EMAIL")
+    if alert_email:
+        sent = _send_alert_email(message, alert_email) or sent
+
+    if not sent:
+        print("No SMS/email method configured. Set Twilio, SMS_GATEWAY, or ALERT_EMAIL.")
+        print(f"Would have sent: {message}")
+    return sent
+
+
+def _send_alert_email(message: str, to_addr: str) -> bool:
+    """Send plain-text alert email via Gmail SMTP when app password is set."""
+    gmail_user = os.environ.get("GMAIL_USER")
+    gmail_pass = os.environ.get("GMAIL_APP_PASSWORD")
+    if not gmail_user or not gmail_pass:
+        print(f"Gmail SMTP not configured. Would email {to_addr}: {message[:200]}...")
+        return False
+
+    msg = MIMEText(message)
+    msg["Subject"] = "SpaceX Form 144 Alert"
+    msg["From"] = gmail_user
+    msg["To"] = to_addr
+
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+        server.login(gmail_user, gmail_pass)
+        server.send_message(msg)
+    return True
 
 
 def _send_twilio(message, sid, token, from_number, to_number):

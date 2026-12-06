@@ -2,6 +2,26 @@
 
 Text alerts when TSLA, SPCX, or PLTR drop 20%+ in a day, plus news headlines.
 
+## SpaceX Form 144 monitor
+
+`form144_monitor.py` watches SEC EDGAR for **Form 144** filings on
+**Space Exploration Technologies Corp.** (CIK `0001181412`, ticker SPCX).
+
+**When Patrick gets pinged**
+- Substantial proposed sales: **100,000+ shares** or **$1M+** estimated value
+- Downside-pressure note: executive/director role, cluster/repeat filings, size vs prior
+- Action-needed note: e.g. review position exposure, consider a Rule 10b5-1 plan,
+  check disclosure obligations — with a plain **what** and **why**
+
+Runs every **15 minutes** via `.github/workflows/form144-alerts.yml`.
+Informational public-filing monitor only — **not trading advice**.
+
+```bash
+python form144_monitor.py          # alert on newly seen filings
+python form144_monitor.py --dry-run
+python form144_monitor.py --force  # re-alert even if already seen
+```
+
 ## What you need to do (3 steps)
 
 ### Step 1: Push this code to GitHub

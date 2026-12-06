@@ -2,3 +2,4 @@ yfinance>=0.2.40
 feedparser>=6.0.11
 requests>=2.31.0
 twilio>=9.0.0
+# form144_monitor.py uses stdlib urllib + xml only

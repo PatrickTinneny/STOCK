@@ -496,12 +496,7 @@ def format_alert(
     ]
     if filing.approx_sale_date:
         lines.append(f"Approx sale: {filing.approx_sale_date}")
-    # Base trigger: every new Form 144 pings; substantial is an extra flag
-    lines.append("Trigger: NEW Form 144 (any size)")
-    if substantial:
-        lines.append("Flag: SUBSTANTIAL (100k+ shares or $1M+)")
-    else:
-        lines.append("Flag: below substantial threshold (still alerting)")
+    lines.append("Trigger: SUBSTANTIAL Form 144 (100k+ shares or $1M+ value)")
     lines.append(f"Impact: {impact['level'].upper()} — {impact['note']}")
     if actions:
         lines.append("Suggested action:")
@@ -523,12 +518,12 @@ def should_ping(
     actions: list[dict[str, str]],
     impact: dict[str, Any],
 ) -> bool:
-    """Base trigger: ping on every new Form 144, any size.
+    """Ping only for substantial filings (100k+ shares or $1M+ value).
 
-    Substantial / impact / action logic still enrich the message; they are
-    not required to fire the ping.
+    Minor/routine Form 144s stay silent. Impact notes and suggested actions
+    enrich the message when the size bar is met.
     """
-    return True
+    return bool(substantial)
 
 
 def process_filing(
@@ -543,7 +538,6 @@ def process_filing(
     substantial = is_substantial(filing, f144_cfg)
     actions = suggest_actions(filing, cluster, impact, f144_cfg)
 
-    # Always build an alert for any new filing (should_ping is always True).
     if not should_ping(filing, substantial, actions, impact):
         return None
 

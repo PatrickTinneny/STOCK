@@ -9,7 +9,7 @@
     "cik": "0001181412",
     "issuer_name": "Space Exploration Technologies Corp.",
     "ticker": "SPCX",
-    "alert_any_filing": true,
+    "alert_any_filing": false,
     "min_shares": 100000,
     "min_value_usd": 1000000,
     "cluster_window_days": 14,

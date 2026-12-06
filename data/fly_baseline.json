@@ -1,0 +1,151 @@
+{
+  "updated": "2026-12-05",
+  "disclaimer": "Baseline for automated change detection. Monitoring only — no trade advice.",
+  "launches": [
+    {
+      "id": "alpha-1",
+      "vehicle": "Alpha",
+      "name": "DREAM",
+      "date": "2021-09-03",
+      "site": "Vandenberg SLC-2W",
+      "outcome": "failure",
+      "notes": "Maiden flight; FTS after engine failure"
+    },
+    {
+      "id": "alpha-2",
+      "vehicle": "Alpha",
+      "name": "To The Black",
+      "date": "2022-10-01",
+      "site": "Vandenberg SLC-2W",
+      "outcome": "partial_failure",
+      "notes": "Reached orbit but lower than planned; short satellite life"
+    },
+    {
+      "id": "alpha-3",
+      "vehicle": "Alpha",
+      "name": "VICTUS NOX",
+      "date": "2023-09-15",
+      "site": "Vandenberg SLC-2W",
+      "outcome": "success",
+      "notes": "First fully successful Alpha; USSF TacRS ~27hr call-up"
+    },
+    {
+      "id": "alpha-4",
+      "vehicle": "Alpha",
+      "name": "Fly The Lightning",
+      "date": "2023-12-22",
+      "site": "Vandenberg SLC-2W",
+      "outcome": "partial_failure",
+      "notes": "Lockheed Tantrum; wrong orbit after stage-2 relight issue"
+    },
+    {
+      "id": "alpha-5",
+      "vehicle": "Alpha",
+      "name": "Noise Of Summer",
+      "date": "2024-07-04",
+      "site": "Vandenberg SLC-2W",
+      "outcome": "success",
+      "notes": "NASA VCLS Demo-2FB / ELaNa 43"
+    },
+    {
+      "id": "alpha-6",
+      "vehicle": "Alpha",
+      "name": "Message In A Booster",
+      "date": "2025-04-29",
+      "site": "Vandenberg SLC-2",
+      "outcome": "failure",
+      "notes": "Lockheed LM 400 demo; stage separation anomaly; FAA mishap hold"
+    },
+    {
+      "id": "blue-ghost-1",
+      "vehicle": "Blue Ghost",
+      "name": "Ghost Riders in the Sky",
+      "date": "2025-01-15",
+      "landing_date": "2025-03-02",
+      "site": "Falcon 9 / lunar surface Mare Crisium",
+      "outcome": "success",
+      "notes": "First fully successful commercial lunar landing; ~14 days surface ops"
+    },
+    {
+      "id": "alpha-7",
+      "vehicle": "Alpha",
+      "name": "Stairway to Seven",
+      "date": "2026-03-11",
+      "site": "Vandenberg SLC-2",
+      "outcome": "success",
+      "notes": "Return to flight; Lockheed test demo; Block II subsystem validation"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "alpha-8",
+      "vehicle": "Alpha Block II",
+      "name": "Flight 8",
+      "target": "Q1 2027",
+      "notes": "Slipped from late 2026 for national security customer requirements"
+    },
+    {
+      "id": "blue-ghost-2",
+      "vehicle": "Blue Ghost / Elytra",
+      "name": "Far side / Lunar Pathfinder",
+      "target": "2027",
+      "notes": "ESA Lunar Pathfinder (SSTL) + far-side surface payloads via NASA CLPS"
+    },
+    {
+      "id": "eclipse-1",
+      "vehicle": "Eclipse",
+      "name": "First Eclipse",
+      "target": "2027",
+      "notes": "Medium-lift with Northrop; first flight expected from Wallops"
+    }
+  ],
+  "patents_granted_us": [
+    {"number": "11008977", "title": "Liquid rocket engine tap-off power source"},
+    {"number": "11333104", "title": "Liquid rocket engine cross impinged propellant injection"},
+    {"number": "11384713", "title": "Liquid rocket engine tap-off power source"},
+    {"number": "11391247", "title": "Liquid rocket engine cooling channels"},
+    {"number": "11692515", "title": "Liquid rocket engine tap-off power source"},
+    {"number": "11746729", "title": "Method of manufacturing a liquid rocket engine thruster body"},
+    {"number": "11846251", "title": "Liquid rocket engine booster engine with combustion gas fuel source"}
+  ],
+  "patent_applications_watch": [
+    {
+      "number": "US20240239522A1",
+      "title": "Systems and apparatus for a configurable annex base (CAB) on an OTV"
+    }
+  ],
+  "launch_sites": [
+    {
+      "id": "vandenberg-slc2",
+      "name": "Vandenberg SLC-2",
+      "status": "operational",
+      "vehicles": ["Alpha"]
+    },
+    {
+      "id": "wallops-pad0a",
+      "name": "Wallops / MARS Pad-0A",
+      "status": "under_construction",
+      "vehicles": ["Alpha", "Eclipse"],
+      "notes": "Adapters, strongback, LCC, GSE in progress per Q3 2026 update"
+    },
+    {
+      "id": "esrange-sweden",
+      "name": "Esrange Space Center (Sweden)",
+      "status": "under_construction",
+      "vehicles": ["Alpha"],
+      "notes": "First non-U.S. pad; European expansion / franchise path"
+    },
+    {
+      "id": "cape-canaveral",
+      "name": "Cape Canaveral SFS (planned)",
+      "status": "planned",
+      "vehicles": ["Alpha", "Eclipse"],
+      "notes": "Future pad capacity per 10-K"
+    }
+  ],
+  "competitors": {
+    "primary": "RKLB",
+    "others": ["ASTS", "RDW", "BKSY"],
+    "notes": "Rocket Lab is the main small-launch peer for relative positioning"
+  }
+}

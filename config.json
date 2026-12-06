@@ -1,8 +1,121 @@
 {
-  "tickers": ["TSLA", "SPCX", "PLTR"],
+  "tickers": ["FLY", "SPCX", "TSLA", "PLTR"],
+  "primary_watch": {
+    "focus": "FLY",
+    "compare": "SPCX",
+    "also_track": ["NVDA"],
+    "notes": "Patrick ~1700 FLY + ~$7k NVDA in Robinhood; Fidelity long-term; trim FLY toward SPCX — no trade execution"
+  },
+  "sunday_premarket": {
+    "enabled": true,
+    "local_time": "20:00",
+    "timezone": "America/New_York",
+    "broker_window": "Robinhood Sunday overnight/premarket (~8 PM ET)",
+    "tickers": ["FLY", "NVDA", "SPCX"],
+    "delivery": "SMS via Twilio secrets (ALERT_PHONE_NUMBER)"
+  },
   "dip_threshold_percent": 20,
   "phone_number": "+18394328004",
   "news_sources": [
     "https://feeds.finance.yahoo.com/rss/2.0/headline?s={ticker}&region=US&lang=en-US"
-  ]
+  ],
+  "fly_monitoring": {
+    "company_names": [
+      "Firefly Aerospace",
+      "Firefly Aerospace Inc",
+      "FLY"
+    ],
+    "social": {
+      "x_queries": [
+        "\"Firefly Aerospace\" OR $FLY",
+        "\"Firefly Aerospace\" (contract OR NASA OR DoD OR ESA OR moon)"
+      ],
+      "reddit_subs": [
+        "wallstreetbets",
+        "stocks",
+        "investing",
+        "space",
+        "spacex"
+      ],
+      "forums": [
+        "https://stocktwits.com/symbol/FLY",
+        "https://finance.yahoo.com/quote/FLY/community"
+      ]
+    },
+    "us_government": {
+      "agencies": ["DLA", "DoD", "DIU", "NASA", "Space Force", "USSF", "SSC", "AFRL"],
+      "portals": [
+        "https://sam.gov/",
+        "https://www.usaspending.gov/",
+        "https://www.dla.mil/About-DLA/News/",
+        "https://www.ssc.spaceforce.mil/Newsroom",
+        "https://fireflyspace.com/news/",
+        "https://investors.fireflyspace.com/news"
+      ],
+      "search_terms": [
+        "Firefly Aerospace DLA",
+        "Firefly Aerospace DoD contract",
+        "Firefly Aerospace Space Force",
+        "Firefly Aerospace DIU",
+        "Firefly Aerospace CLPS"
+      ]
+    },
+    "europe": {
+      "entities": [
+        "ESA",
+        "European Space Agency",
+        "UK Space Agency",
+        "DLR",
+        "CNES",
+        "ASI",
+        "Italian Space Agency",
+        "Moonlight",
+        "LunaNet",
+        "SSTL",
+        "QASCOM",
+        "Nammo UK",
+        "EUSPA"
+      ],
+      "portals": [
+        "https://esastar-publication-ext.sso.esa.int/",
+        "https://www.esa.int/Newsroom",
+        "https://www.gov.uk/government/organisations/uk-space-agency",
+        "https://www.dlr.de/en/latest",
+        "https://cnes.fr/en",
+        "https://www.asi.it/en/",
+        "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
+        "https://defence-industry-space.ec.europa.eu/",
+        "https://eda.europa.eu/"
+      ],
+      "search_terms": [
+        "Firefly Aerospace ESA",
+        "Firefly Aerospace Lunar Pathfinder",
+        "Firefly Aerospace QASCOM",
+        "Firefly Aerospace ASI COLLINS",
+        "Firefly Aerospace UK Space Agency",
+        "Firefly Aerospace DLR",
+        "Firefly Aerospace CNES",
+        "Firefly Aerospace Europe contract"
+      ]
+    },
+    "competitors": {
+      "primary": "RKLB",
+      "tickers": ["RKLB"]
+    },
+    "known_ties": {
+      "us": [
+        "NASA CLPS lunar missions (multiple Blue Ghost task orders)",
+        "USSF VICTUS SOL TacRS launch (~$21.8M)",
+        "DIU Sinequone Elytra responsive on-orbit mission",
+        "SciTec $94M Space Force ground-based radar digitization",
+        "NITE-STAR $981M Space Force IDIQ onboard (task-order vehicle)",
+        "No direct DLA prime awards found; DLA Energy supported VICTUS NOX propellants historically"
+      ],
+      "europe": [
+        "ESA Lunar Pathfinder (SSTL/UK) rides Firefly Blue Ghost Mission 2 / Elytra to lunar orbit via NASA CLPS barter — not a direct ESA-to-Firefly prime",
+        "ASI/QASCOM: LuGRE flew on Blue Ghost 1; COLLINS commercial host on Elytra (Blue Ghost 3 / Gruithuisen) NET 2028",
+        "Nammo UK LEROS 4-ET engine (UK Space Agency / ESA heritage) used on Blue Ghost 1 landing"
+      ]
+    }
+  }
 }

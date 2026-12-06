@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-05",
+  "timezone_note": "Values from Robinhood/Fidelity screenshots Dec 5 2026 + Patrick's stated position notes. Refresh manually after big trades.",
+  "disclaimer": "Snapshot for Sunday brief only — no trade execution.",
+  "robinhood": {
+    "role": "practice / short-term",
+    "buying_power": 9718.12,
+    "stocks_etfs_total": 55770.69,
+    "notes": [
+      "Patrick states ~1700 FLY shares in Robinhood for trim planning",
+      "Screenshot Dec 5 showed FLY 200 shares ($4,226) — update shares field when reconciled",
+      "NVDA ~$7,000 stated; screenshot showed 53.46 shares ($7,143.80)"
+    ],
+    "positions": [
+      {"ticker": "FLY", "shares": 1700, "market_value": null, "note": "stated ~1700; verify vs broker"},
+      {"ticker": "NVDA", "shares": 53.46, "market_value": 7143.8, "note": "~$7k stated"},
+      {"ticker": "WDC", "shares": 57.93, "market_value": 17889.9},
+      {"ticker": "INTC", "shares": 200.43, "market_value": 11434.51},
+      {"ticker": "HOOD", "shares": 101, "market_value": 6824.25},
+      {"ticker": "SPCX", "shares": 25.79, "market_value": 3372.23},
+      {"ticker": "LUNR", "shares": 200.9, "market_value": 2067.3},
+      {"ticker": "IREN", "shares": 102.52, "market_value": 1441.53},
+      {"ticker": "CRWV", "shares": 20, "market_value": 929.18},
+      {"ticker": "AMD", "shares": 1, "market_value": 441.1},
+      {"ticker": "BE", "shares": 0.004378, "market_value": 0.92}
+    ],
+    "short_calls_exp_2029_01_19": [
+      {"contract": "FLY 22C", "qty": -2, "mark": 11.05},
+      {"contract": "IREN 20C", "qty": -1, "mark": 7.05},
+      {"contract": "INTC 110C", "qty": -1, "mark": 11.7},
+      {"contract": "INTC 92.5C", "qty": -1, "mark": 15.05},
+      {"contract": "LUNR 15C", "qty": -2, "mark": 4.5},
+      {"contract": "HOOD 80C", "qty": -1, "mark": 25.25}
+    ],
+    "crypto": [
+      {"asset": "CHIP", "qty": 33.1},
+      {"asset": "DOT", "qty": 1}
+    ]
+  },
+  "fidelity": {
+    "role": "long-term",
+    "cash_core": null,
+    "approx_net_positions": 233545,
+    "notes": [
+      "Net ~$233.5k from Dec 5 screenshot sum (stocks minus short option marks)",
+      "Cost basis generally not shown; XE flagged unavailable"
+    ],
+    "positions": [
+      {"ticker": "SPCX", "shares": 584.062, "market_value": 77102.02},
+      {"ticker": "WDC", "shares": 231.444, "market_value": 73052.98},
+      {"ticker": "FLY", "shares": 1771, "market_value": 37987.95},
+      {"ticker": "CRWD", "shares": 100, "market_value": 26731.0},
+      {"ticker": "BE", "shares": 100, "market_value": 21551.0},
+      {"ticker": "NBIS", "shares": 146.899, "market_value": 14932.28},
+      {"ticker": "CRWV", "shares": 207.239, "market_value": 9935.04},
+      {"ticker": "KTOS", "shares": 200, "market_value": 6178.0},
+      {"ticker": "APLD", "shares": 200, "market_value": 2898.0},
+      {"ticker": "NVDA", "shares": 13, "market_value": 1804.53},
+      {"ticker": "STDN", "shares": 204.116, "market_value": 1606.39},
+      {"ticker": "AAPL", "shares": 2.803, "market_value": 969.47},
+      {"ticker": "XE", "shares": 25, "market_value": 213.25}
+    ],
+    "short_calls_exp_2029_01_19": [
+      {"contract": "WDC 380C", "qty": -2, "market_value": -23200},
+      {"contract": "CRWD 270C", "qty": -1, "market_value": -10198},
+      {"contract": "SPCX 150C", "qty": -1, "market_value": -3660},
+      {"contract": "SPCX 165C", "qty": -1, "market_value": -3159},
+      {"contract": "APLD 27C", "qty": -2, "market_value": -1200}
+    ]
+  }
+}

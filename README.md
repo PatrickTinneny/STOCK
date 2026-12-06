@@ -1,6 +1,18 @@
 # Stock Alerts
 
-Text alerts when TSLA, SPCX, or PLTR drop 20%+ in a day, plus news headlines.
+Text alerts for dips, Firefly/Nvidia monitoring, and a **Sunday ~8 PM ET Robinhood premarket ping**.
+
+Primary focus: **FLY** (trim watch) + **NVDA** + **SPCX**, with portfolio snapshots for Robinhood (practice) and Fidelity (long-term). Monitoring only — no trade execution.
+
+See `FLY_MONITOR.md` for the full Firefly checklist (launches, patents, sites, Rocket Lab, US/EU contracts, social).
+
+## Sunday premarket ping
+
+```bash
+python sunday_premarket_brief.py
+```
+
+GitHub Action `Sunday Premarket Ping` runs Monday 01:00 UTC (Sunday 8 PM EST). Needs Twilio repo secrets.
 
 ## What you need to do (3 steps)
 

@@ -5,6 +5,7 @@ from pathlib import Path
 
 import yfinance as yf
 
+from market_hours import is_market_open, now_et, session_name
 from notify import send_sms
 
 CONFIG_PATH = Path(__file__).parent / "config.json"
@@ -16,9 +17,18 @@ def load_config():
 
 
 def check_dips():
+    et = now_et()
+    if not is_market_open(et):
+        print(
+            f"[{et.strftime('%Y-%m-%d %H:%M %Z')}] Market closed — "
+            "skipping dip sweep (Nasdaq night session opens 9:00 PM ET)."
+        )
+        return
+
     config = load_config()
     threshold = config["dip_threshold_percent"]
     alerts = []
+    session = session_name(et)
 
     for ticker in config["tickers"]:
         stock = yf.Ticker(ticker)
@@ -38,12 +48,15 @@ def check_dips():
             )
 
     if alerts:
-        msg = "DIP ALERT\n" + "\n".join(alerts)
+        msg = f"DIP ALERT ({session})\n" + "\n".join(alerts)
         print(msg)
         send_sms(msg)
     else:
         now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-        print(f"[{now}] No dips >= {threshold}% detected.")
+        print(
+            f"[{now}] session={session} — "
+            f"No dips >= {threshold}% detected."
+        )
 
 
 if __name__ == "__main__":

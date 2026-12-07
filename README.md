@@ -39,7 +39,9 @@ Or start a **new Cursor agent** at [cursor.com/agents](https://cursor.com/agents
 
 1. Go to your repo on GitHub → **Actions** tab
 2. Click **Stock Alerts** → **Run workflow** to test
-3. If it works, alerts will run automatically every 30 min during market hours
+3. If it works, alerts will run automatically every 30 min during Nasdaq 23/5 hours
+   (night session **9:00 PM–4:00 AM ET** starting Sunday night, plus pre/regular/post
+   sessions through Friday 8:00 PM ET)
 
 ## Test locally
 
@@ -61,6 +63,21 @@ export ALERT_PHONE_NUMBER=+18394328004
 ## Config
 
 Edit `config.json` to change tickers or dip threshold.
+
+## Nasdaq schedule (23/5)
+
+Sweeps use `market_hours.py` (America/New_York) as the source of truth:
+
+| Session | Hours (ET) |
+|---|---|
+| Night | 9:00 PM – 4:00 AM (week starts Sunday 9:00 PM) |
+| Pre-market | 4:00 AM – 9:30 AM |
+| Regular | 9:30 AM – 4:00 PM |
+| Post-market | 4:00 PM – 8:00 PM |
+| Pause | 8:00 PM – 9:00 PM daily |
+| Closed | Friday 8:00 PM → Sunday 9:00 PM |
+
+GitHub Actions cron is UTC and runs every 30 minutes across those windows; each job skips when the ET session gate says the market is closed.
 
 ## Note on carrier email-to-SMS
 

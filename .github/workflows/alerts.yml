@@ -1,0 +1,43 @@
+name: Stock Alerts
+
+on:
+  schedule:
+    # Nasdaq 23/5 — crons are UTC; market_hours.py is the ET source of truth.
+    # Night session 9:00 PM–4:00 AM ET (covers EST/EDT): ~01:00–08:30 UTC Mon–Fri
+    # (Sunday 9 PM ET = Monday 01/02 UTC; no Friday night session after 8 PM ET)
+    - cron: "*/30 1-8 * * 1-5"
+    # Day + extended hours ~4:00 AM–8:00 PM ET: ~08:00–00:30 UTC Mon–Fri
+    - cron: "*/30 9-23 * * 1-5"
+    - cron: "0,30 0 * * 2-6"
+  workflow_dispatch:
+
+jobs:
+  dip-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python dip_alert.py
+        env:
+          TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
+          TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
+          TWILIO_PHONE_NUMBER: ${{ secrets.TWILIO_PHONE_NUMBER }}
+          ALERT_PHONE_NUMBER: ${{ secrets.ALERT_PHONE_NUMBER }}
+
+  news-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python news_monitor.py
+        env:
+          TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
+          TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
+          TWILIO_PHONE_NUMBER: ${{ secrets.TWILIO_PHONE_NUMBER }}
+          ALERT_PHONE_NUMBER: ${{ secrets.ALERT_PHONE_NUMBER }}

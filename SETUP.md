@@ -50,7 +50,7 @@ Push the stock alert code to this repo. The code includes:
 - dip_alert.py (20% drop monitor for TSLA, SPCX, PLTR)
 - news_monitor.py (headline alerts)
 - notify.py (Twilio SMS)
-- .github/workflows/alerts.yml (runs every 30 min during market hours)
+- .github/workflows/alerts.yml (runs every 30 min during Nasdaq 23/5 hours, incl. 9 PM–4 AM ET night session)
 - config.json, requirements.txt, README.md
 
 Merge to main branch.
@@ -89,7 +89,7 @@ Merge to main branch.
 
 ## PART D: You're done!
 
-Once Part C works, alerts run automatically every 30 minutes during US market hours (Mon–Fri, 9:30 AM – 4 PM ET).
+Once Part C works, alerts run automatically every 30 minutes during Nasdaq 23/5 hours: night session 9:00 PM–4:00 AM ET (starts Sunday night), plus pre-market, regular, and post-market through Friday 8:00 PM ET.
 
 ### To change which stocks are monitored:
 Edit `config.json` in your repo and change the `tickers` list.

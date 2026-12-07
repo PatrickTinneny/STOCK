@@ -7,6 +7,7 @@ from urllib.parse import quote
 
 import feedparser
 
+from market_hours import is_market_open, now_et, session_name
 from notify import send_sms
 
 CONFIG_PATH = Path(__file__).parent / "config.json"
@@ -33,8 +34,17 @@ def sentiment_tag(title: str) -> str:
 
 
 def check_news():
+    et = now_et()
+    if not is_market_open(et):
+        print(
+            f"[{et.strftime('%Y-%m-%d %H:%M %Z')}] Market closed — "
+            "skipping news sweep (Nasdaq night session opens 9:00 PM ET)."
+        )
+        return
+
     config = load_config()
     alerts = []
+    session = session_name(et)
 
     for ticker in config["tickers"]:
         url = (
@@ -51,12 +61,12 @@ def check_news():
             alerts.append(f"[{tag}] {ticker}: {entry.title}")
 
     if alerts:
-        msg = "NEWS ALERT\n" + "\n".join(alerts[:10])
+        msg = f"NEWS ALERT ({session})\n" + "\n".join(alerts[:10])
         print(msg)
         send_sms(msg)
     else:
         now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-        print(f"[{now}] No news headlines found.")
+        print(f"[{now}] session={session} — No news headlines found.")
 
 
 if __name__ == "__main__":

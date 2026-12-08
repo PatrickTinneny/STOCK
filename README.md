@@ -1,6 +1,22 @@
 # Stock Alerts
 
-Text alerts when TSLA, SPCX, or PLTR drop 20%+ in a day, plus news headlines.
+Text alerts when configured tickers drop hard, plus news headlines.
+
+**Market data:** Yahoo Finance (free), via the `yfinance` library — any ticker Yahoo lists works (including SPCX).
+
+**Default day-over-day threshold:** 20% (edit `config.json`).
+
+**SPCX lockup absolute alert:** 5% below after-hours reference **$134.93** → trigger **$128.18**.
+
+```bash
+# Config sweep (Yahoo Finance)
+python dip_alert.py --dry-run
+
+# Any ticker, absolute % drop from a reference price
+python dip_alert.py --ticker SPCX --reference 134.93 --drop-percent 5 --dry-run
+python dip_alert.py -t AAPL --reference 200 --drop-percent 5 --dry-run
+```
+
 
 ## What you need to do (3 steps)
 

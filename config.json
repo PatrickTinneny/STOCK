@@ -2,6 +2,20 @@
   "tickers": ["TSLA", "SPCX", "PLTR"],
   "dip_threshold_percent": 20,
   "phone_number": "+18394328004",
+  "market_data": {
+    "provider": "yahoo_finance",
+    "library": "yfinance",
+    "notes": "Free Yahoo Finance quotes via yfinance for any ticker symbol"
+  },
+  "absolute_alerts": [
+    {
+      "ticker": "SPCX",
+      "reference_price": 134.93,
+      "drop_percent": 5,
+      "trigger_price": 128.18,
+      "note": "5% below Dec 8 after-hours ~$134.93 (lockup tranche unlock)"
+    }
+  ],
   "news_sources": [
     "https://feeds.finance.yahoo.com/rss/2.0/headline?s={ticker}&region=US&lang=en-US"
   ]

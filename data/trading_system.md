@@ -1,4 +1,4 @@
-# Patrick Trading System v1.12 — FLY · NVDA · SPCX (+ draft TSLA)
+# Patrick Trading System v1.13 — FLY · NVDA · SPCX (+ draft TSLA)
 
 **As of:** Dec 12, 2026  
 **Not investment advice.** Written rules only — no gut overrides.  
@@ -475,6 +475,7 @@ Reply with numbers/choices so drafts can lock:
 - [ ] ≤ one RH SPCX swing thesis; no overnight orders  
 - [ ] Skim `data/contract_watch.md` — any new FLY / RKLB / SPCX deals (US gov, intl gov, commercial)?  
 - [ ] Skim `data/robotaxi_watch.md` — any new Tesla robotaxi city / approval / fleet / ridership-revenue?  
+- [ ] Skim `data/wicked_stocks_tsla_watch.md` — any Wicked Stocks TSLA stance / level / thesis shift?  
 
 **Annually**  
 - [ ] **Fid + RH** (+ private) SpaceX vs **25–3,000** / more if possible  
@@ -487,7 +488,7 @@ Reply with numbers/choices so drafts can lock:
 
 ## 9. Standing watches (shared cadence)
 
-**Cadence (both watches):** Agent timer weekdays ~**9:00 ET** and ~**16:00 ET**.  
+**Cadence (all §9 watches):** Agent timer weekdays ~**9:00 ET** and ~**16:00 ET**.  
 **Trade link:** **Informational only** unless Patrick later adds an explicit trigger. Do not auto-trade on headlines.
 
 ### 9.1 FLY · RKLB · SPCX contracts (global · all allowed sources)
@@ -514,6 +515,17 @@ Reply with numbers/choices so drafts can lock:
 | **On break** | Report **location · approval status · fleet/ridership-revenue if known · thesis significance** |
 | **Do not confuse** | Supervised FSD / Assisted Driving ≠ unsupervised robotaxi (log supervised EU wins as **enablers** only) |
 
+### 9.3 Wicked Stocks — daily Tesla evaluation
+
+**Purpose:** Follow **Wicked Stocks** (Cary Artac) daily TSLA show for how he evaluates the stock — framework, catalysts he cites, levels, and thesis shifts (context for draft §5; **not** an order source).
+
+| Item | Rule |
+|------|------|
+| **What to track** | Daily key points; **valuation/framework** (his technical channel/Fib method); **catalysts** he names; **price levels** + timeframes; **stance changes** |
+| **Live log + baseline** | `data/wicked_stocks_tsla_watch.md` — append notable episodes; do **not** re-alert baseline |
+| **On break** | Report **bias · levels · catalysts · what changed vs prior stance** |
+| **Isolation** | Does **not** modify §9.1 contract watch or §9.2 robotaxi watch |
+
 ---
 
 ## 10. Versioning
@@ -531,4 +543,5 @@ Reply with numbers/choices so drafts can lock:
 - **v1.10** — Standing **FLY / RKLB / SPCX** contract watch (`data/contract_watch.md` + §9).  
 - **v1.11** — Contract watch scope = **global all-sources** (US + intl gov + commercial/private); twice-daily ET sweeps.  
 - **v1.12** — Standing **Tesla robotaxi** expansion watch (`data/robotaxi_watch.md` + §9.2) on the **same** twice-daily cycle.  
+- **v1.13** — Standing **Wicked Stocks** daily TSLA evaluation watch (`data/wicked_stocks_tsla_watch.md` + §9.3).  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

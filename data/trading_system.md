@@ -1,11 +1,26 @@
-# Patrick Trading System v1.6 — FLY · NVDA · SPCX
+# Patrick Trading System v1.7 — FLY · NVDA · SPCX
 
 **As of:** Dec 12, 2026  
 **Not investment advice.** Written rules only — no gut overrides.  
-**Books stay separate:** Robinhood = test / swing · Fidelity IRA = compound / hold (with one approved FLY→SPCX rotation).  
-**Why this exists:** generational wealth for Patrick’s three grandchildren (§0.0).
+**Why this exists:** generational wealth for Patrick’s three grandchildren (§0.0).  
+**Where it lives:** two account types with different jobs (§0.05) — SpaceX in **both** counts as one legacy pile.
 
 Live refs (RTH close Dec 11): FLY ~$19.82 · NVDA ~$127.41 · SPCX ~$144.88 · WDC ~$303.83
+
+---
+
+## 0.05 Account structure (Patrick — locked)
+
+| Account | Type | Job | Tax / cash character |
+|---------|------|-----|----------------------|
+| **Fidelity** | **IRA** (Rollover) | **Core vault** — hold / compound FLY, NVDA, SPCX under the tax-advantaged wrapper; approved **FLY→SPCX** rotation inside the IRA | Patrick’s framing: **tax-free while building up** (no annual capital-gains drag inside the IRA). RTH orders only |
+| **Robinhood** | Taxable brokerage | **Spending money / trading** — idea tests, SPCX swings, opportunistic trims — **and** deliberate **SpaceX wealth-building** | Separate from the IRA. Pre / RTH / AH. Gains/losses are taxable; still counts for the **same** SpaceX legacy math |
+
+**Do not merge the playbooks** (IRA ≠ spending account), but **do merge the SpaceX scoreboard**:
+
+- **Accumulation target (25–3,000+, §0.0)** = **Fidelity SPCX + Robinhood SPCX** (+ logged private lots).  
+- **Hard floor (135 shares)** = same combined pile — RH SPCX **counts toward** the floor **exactly like** Fid SPCX. A sell in **either** account that would leave **Fid + RH SPCX &lt; 135** is forbidden.  
+- Prefer growing **both** sleeves over time; RH SpaceX is **not** “play chips” — it is part of what the grandchildren inherit.
 
 ---
 
@@ -25,12 +40,12 @@ Patrick is building **generational wealth** for his **three grandchildren** (age
 
 | Rule | How it serves the legacy |
 |------|---------------------------|
-| **FLY→SPCX cross-trades** (§3.4) | Convert elevated Firefly into dipped SpaceX so more shares exist to pass on |
-| **RH SPCX swings** (§4) | Recycle cash to **add net SpaceX shares** over decades without raiding the Fidelity vault |
-| **NVDA funding / trims** (§3.1) | Nvidia may be sold **only above $129** when needed to fund positions that grow the SpaceX legacy |
-| **SPCX 135-share floor** (hard law 8) | Never hollow out SpaceX inventory — protect a minimum base for the grandchildren |
-| **NVDA $129 price floor** (hard law 9) | Do not dump Nvidia into weakness; preserve capital that can later fund SpaceX |
-| **Broker clocks / two books** | Discipline so impulse trades do not steal from the 30-year transfer |
+| **FLY→SPCX cross-trades** (§3.4) | Inside **same account** (IRA FLY→IRA SPCX, or RH FLY→RH SPCX) — grow SpaceX for the kids |
+| **RH SPCX swings** (§4) | On **Robinhood** only — recycle taxable-account cash into **more RH SPCX** (still on the legacy scoreboard) without selling **Fidelity IRA** SPCX |
+| **NVDA funding / trims** (§3.1) | Mark which account holds the NVDA; sell **only above $129** to fund SpaceX in that story |
+| **SPCX 135-share floor** (hard law 8) | **Fid + RH combined** — never hollow the joint SpaceX base for the grandchildren |
+| **NVDA $129 price floor** (hard law 9) | Either account — do not dump Nvidia into weakness |
+| **Account split (§0.05)** | IRA compounds tax-advantaged; RH spends/trades **and** builds SpaceX wealth — same 25–3,000 target |
 
 Gut sells, noise chasing, and WDC drama **compete against** the grandchildren. When in doubt: **does this leave more transferable SpaceX for them at 30?**
 
@@ -38,28 +53,30 @@ Gut sells, noise chasing, and WDC drama **compete against** the grandchildren. W
 
 Within **~30 years** (through the youngest’s age-30 window ≈ **2056**), hold **25 to 3,000 shares of SpaceX** (`SPCX` and any later documented private lots), **and more if possible**.
 
+**Count = Fidelity IRA SPCX + Robinhood SPCX** (+ private lots). Robinhood SpaceX is **full credit** toward this band — same target as the IRA.
+
 | Item | Meaning |
 |------|---------|
 | **What it is** | An **accumulation target** in service of the **generational transfer** above |
 | **What it is not** | **Not** a floor, stop, or “must buy now” mandate |
-| **Hard line that still applies** | **135-share SPCX sell floor** — never sell a book below 135, even while chasing the long band or funding a transfer plan |
-| **Transfer intent** | Shares are meant for the grandchildren **at age 30** (estate / gift / account structure to be documented later — not a trade trigger today) |
+| **Hard line that still applies** | **135-share SPCX sell floor on the combined Fid + RH total** — RH counts the same as Fid; chasing the band does not authorize a combined breach |
+| **Transfer intent** | Shares (IRA + RH + private) are meant for the grandchildren **at age 30** (estate / gift / account structure later — not a trade trigger today) |
 
-**Progress check (annual):** total SpaceX shares vs the 25–3,000 band; note years until each grandchild turns 30; prefer **net share growth** and intact floors over calendar-year P&L theater.
+**Progress check (annual):** **Fid + RH** SpaceX share count vs the 25–3,000 band; years until each grandchild turns 30; prefer **net share growth** and intact **combined** floor over P&L theater.
 
 ---
 
 ## 0. Hard laws (never break)
 
-1. **Two books, two jobs.** Robinhood executes swings and tests. Fidelity compounds cores — **no short-term sells except** the approved **FLY→SPCX rotation** (§3.2 / §3.4).
+1. **Two accounts, two jobs (§0.05).** **Fidelity IRA** = tax-advantaged core vault (compound / hold; **FLY→SPCX** inside the IRA allowed). **Robinhood** = spending / trading account **and** SpaceX wealth-building. Do not raid the IRA to fund RH spending.
 2. **Only three cores.** FLY, NVDA, SPCX. Everything else is noise until cores are sized and rules are followed for 20 trading days.
-3. **No new far-dated covered calls.** Lesson locked. Strike touch ≠ shares called away.
+3. **No new far-dated covered calls.** Lesson locked. Strike touch ≠ shares called away. (Most relevant inside the **Fidelity IRA**.)
 4. **No trade without a written trigger** from this doc (number + condition). If it isn’t here, don’t trade.
-5. **One open swing thesis at a time** on SPCX (Robinhood). Finish or cancel before starting another.
-6. **Valid session only for that broker.** Place **no order** outside the allowed window for the broker that will execute it (§0.1–§0.2). Wrong broker + wrong clock = **no trade**.
-7. **Overnight / 23/5 banned for v1** on both brokers (even if an exchange is open).
-8. **SPCX hard share floor = 135.** Patrick will **not sell below 135 shares of SpaceX (`SPCX`)** in **either** book. Chart, price action, stops, swing triggers, and the **30-year accumulation goal** **do not override** this. **Does not apply to FLY or NVDA.** If a SPCX sell would leave that book below **135 sh**, **do not place the sell**. The 25–3,000 long-term band (§0.0) is a **target**, not a license to sell under 135.
-9. **NVDA hard price floor = $129.** Patrick will **not sell any Nvidia shares at $129 or below**, either book, no matter what the chart says. Limit / stop / market sells must require fill **above $129**. **NVDA may still be sold above $129** when needed to fund other positions (trims, cash, SPCX adds toward §0.0). This is a **price** floor — different from SPCX’s **share-count** floor.
+5. **One open swing thesis at a time** on SPCX (**Robinhood** only). Finish or cancel before starting another.
+6. **Valid session only for that account.** Place **no order** outside the allowed window for the broker that will execute it (§0.1–§0.2). Wrong account + wrong clock = **no trade**.
+7. **Overnight / 23/5 banned for v1** on both accounts (even if an exchange is open).
+8. **SPCX hard share floor = 135 (combined).** Patrick will not allow **Fidelity IRA SPCX + Robinhood SPCX** to fall below **135 shares**. **Both accounts count toward this same floor** and toward the **same** 25–3,000 accumulation target. Chart / swings / goals do not override. **Does not apply to FLY or NVDA.** If a sell in either account would leave **Fid + RH &lt; 135**, **do not place it**.
+9. **NVDA hard price floor = $129.** Patrick will **not sell any Nvidia** (IRA or Robinhood) **at $129 or below**. Sells **above $129** OK to fund other positions (including SPCX in that account’s story). Price floor ≠ SPCX share-count floor.
 
 ### 0.1 US equity market hours (Eastern Time)
 
@@ -108,16 +125,18 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 ## 1. Account map (current)
 
-| Name | Robinhood | Fidelity IRA | Role |
-|------|-----------|--------------|------|
-| **NVDA** | ~213 sh (~$27k, ~46% of RH) | ~191 sh (~$24k) | Core compounder both books |
-| **FLY** | ~11 sh (noise) | **1,300 sh (~$26k)** | Core in Fidelity; RH ignore until sized |
-| **SPCX** | **18 sh** (swing sleeve seed) | **557 sh (~$81k)**; 200 covered by Jan’29 calls | Core hold in Fidelity; **swings only in RH** |
+| Name | Robinhood (taxable · spend/trade + SPCX wealth) | Fidelity IRA (tax-advantaged vault) | Role |
+|------|--------------------------------------------------|-------------------------------------|------|
+| **NVDA** | ~213 sh (~$27k, ~46% of RH) | ~191 sh (~$24k) | Core both accounts; sells only **> $129** |
+| **FLY** | ~11 sh (noise) | **1,300 sh (~$26k)** | IRA catalyst + **FLY→SPCX** fuel; RH stub noise |
+| **SPCX** | **18 sh** (wealth + swing seed) | **557 sh (~$81k)**; 200 covered by Jan’29 calls | **Combined legacy pile** (~575 sh today); Fid = vault (no swing sells); RH = swing + wealth |
 | **WDC** | — | 231 sh + −2 Jan’29 $380C | **Outside system** — conflict (see §5) |
 
+**Legacy SPCX scoreboard now:** Fid ~557 + RH ~18 ≈ **~575** toward 25–3,000 (combined floor 135 ✓).
+
 **Implied capital for rules:**  
-- RH deployable after noise cuts ≈ aim **$45–60k** focused book.  
-- Fidelity fund **~$232k** (almost $0 cash).
+- RH deployable after noise cuts ≈ aim **$45–60k** (spending/trading + SPCX build).  
+- Fidelity IRA fund **~$232k** (almost $0 cash).
 
 ---
 
@@ -125,57 +144,57 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 ### 2.1 Target weights (after cleanup)
 
-**Robinhood (swing / test book) — % of RH equity**
+**Robinhood (taxable — spending / trading + SPCX wealth) — % of RH equity**
 
 | Sleeve | Min | Target | Max | Notes |
 |--------|-----|--------|-----|-------|
-| NVDA core | 30% | **40%** | 50% | Hold with stop; not a day-trade |
-| SPCX swing | 10% | **20%** | 25% | Only capital used for sell-the-rip / buy-the-dip |
-| FLY test | 0% | **10%** | 15% | Optional; only after RH SPCX sleeve is live |
-| Cash | 15% | **20%** | 30% | Required for rebuys |
+| NVDA core | 30% | **40%** | 50% | Hold; sell only **> $129** |
+| SPCX wealth + swing | 10% | **20%** | 25% | Counts toward **combined** 25–3,000 + **135** floor; swings recycle into more RH SPCX |
+| FLY test | 0% | **10%** | 15% | Optional; may fund RH SPCX via §3.4 |
+| Cash | 15% | **20%** | 30% | Spending buffer + SPCX rebuys |
 | Other | 0% | 0% | 5% | Temporary only |
 
-**Fidelity (IRA compound book) — % of IRA equity**
+**Fidelity (IRA — tax-advantaged compound vault) — % of IRA equity**
 
 | Sleeve | Min | Target | Max | Notes |
 |--------|-----|--------|-----|-------|
-| SPCX core | 25% | **30–35%** | 40% | Do **not** swing-sell |
-| NVDA core | 10% | **15–20%** | 25% | Add on weakness with cash |
-| FLY core | 8% | **10–12%** | 15% | Launch/catalyst hold |
-| Cash | 5% | **10%** | 20% | Build via contributions / settlements — not by selling cores |
+| SPCX core | 25% | **30–35%** | 40% | Vault for legacy; do **not** swing-sell; counts toward combined floor/target |
+| NVDA core | 10% | **15–20%** | 25% | Add on weakness with IRA cash |
+| FLY core | 8% | **10–12%** | 15% | Catalyst hold; **FLY→SPCX** may shrink this to grow IRA SPCX |
+| Cash | 5% | **10%** | 20% | Contributions / settlements — not by swing-selling SPCX |
 | Everything else | — | shrink | — | Starve; no new cash |
 
 ### 2.2 Risk per action
 
 | Action | Max risk |
 |--------|----------|
-| Single RH swing sell | ≤ **33%** of RH SPCX sleeve shares **and** leave ≥ **135** RH SPCX |
-| Single RH swing rebuy | ≤ **cash reserved for SPCX** (see §4); never margin panic |
-| New Fidelity buy (any core) | ≤ **5%** of IRA per fill; wait 5 sessions between adds (FLY→SPCX rotation exempt from “buy-only” ban — see §3.4) |
-| **NVDA sell (any book)** | **Forbidden** if order price ≤ **$129**. Allowed **above $129** to fund other positions / trims |
-| **SPCX sell (any book)** | **Forbidden** if remaining SPCX in that book would be **&lt; 135** |
-| FLY→SPCX rotation | Sell a **large portion** of elevated FLY to buy SPCX on a dip — **approved**; no FLY 135 floor |
+| Single RH swing sell | ≤ **33%** of RH SPCX sleeve **and** leave **Fid + RH SPCX ≥ 135** |
+| Single RH swing rebuy | ≤ **cash reserved for SPCX** on **Robinhood** (see §4); never margin panic |
+| New Fidelity IRA buy (any core) | ≤ **5%** of IRA per fill; wait 5 sessions between adds (FLY→SPCX exempt — §3.4) |
+| **NVDA sell (IRA or RH)** | **Forbidden** if order price ≤ **$129**. Allowed **above $129** to fund other positions / trims |
+| **SPCX sell (IRA or RH)** | **Forbidden** if **Fid + RH** remaining would be **&lt; 135** |
+| FLY→SPCX rotation | Same-account only (IRA or RH); approved; no FLY 135 floor |
 
 ### 2.3 Floors (two kinds — do not confuse)
 
 | Kind | Applies to | Rule |
 |------|------------|------|
-| **Share-count floor** | **SPCX only** | Never sell so remaining SPCX &lt; **135 sh** |
-| **Price floor** | **NVDA only** | Never sell NVDA at **$129 or below** |
+| **Share-count floor** | **SPCX only** | Never sell so **Fidelity IRA + Robinhood** SPCX &lt; **135 sh** (both count the same) |
+| **Price floor** | **NVDA only** | Never sell NVDA (either account) at **$129 or below** |
 
-**SPCX hard floor (Patrick — locked):** **135 shares** — each book. Chart cannot override.
+**SPCX hard floor (Patrick — locked):** **135 shares combined** — Fid IRA + RH. Chart cannot override. RH holdings **count toward** this floor **and** the 25–3,000 target **the same as** Fid.
 
-**NVDA hard floor (Patrick — locked):** **$129 price** — either book. No NVDA sell at ≤ $129, chart cannot override. **Selling NVDA above $129 is allowed** when funding other positions is needed.
+**NVDA hard floor (Patrick — locked):** **$129 price** — IRA or Robinhood. Sells above $129 OK for funding.
 
-| Ticker | Fidelity | Robinhood |
-|--------|----------|-----------|
-| **SPCX (hard)** | ≥ **135 sh** (pref buffer **350**; don’t touch covered 200 for swings) | ≥ **135 sh**; swing only shares above 135 |
+| Ticker | Fidelity IRA | Robinhood |
+|--------|--------------|-----------|
+| **SPCX (hard)** | Part of **combined ≥ 135**; pref buffer **350** in IRA; don’t touch covered 200 for swings; **no IRA swing sells** | Part of **combined ≥ 135**; wealth sleeve + swings; swing only what keeps **Fid+RH ≥ 135** |
 | **NVDA (hard)** | Sell only if price **> $129**; soft share pref **150** | Sell only if price **> $129**; soft share pref **150** |
-| FLY | Preferred **1,000 sh** when not rotating; **rotation may sell a large portion** when FLY is up (§3.4) | RH stub may be sold/ignored; no 135 / no $129 floor |
+| FLY | Pref **1,000** when not rotating; IRA **FLY→SPCX** may sell large portion (§3.4) | Stub may sell/ignore; RH **FLY→SPCX** OK if sized |
 
 **Math:**  
-- SPCX sell: `SPCX_shares_after ≥ 135` else cancel.  
-- NVDA sell: order / expected fill **> $129** else cancel (use limit **≥ $129.01**). If last print ≤ $129, **hold** — do not market-sell through the floor.
+- SPCX sell (either account): `Fid_SPCX + RH_SPCX − sell_qty ≥ 135` else cancel.  
+- NVDA sell: expected fill **> $129** else cancel (limit **≥ $129.01**).
 
 ---
 
@@ -187,14 +206,13 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 **Sells above $129 are allowed** when Patrick needs to fund other positions (cash sleeve, SPCX add, weight trim, etc.). Prefer limits **≥ $129.01**.
 
-**Fidelity (RTH 9:30–4:00 only):** Prefer buy-only. Add when: (a) cash ≥ $3k, AND (b) NVDA is ≥ **5% below** its 20-session high, AND (c) no other IRA add in last 5 sessions. Place the buy **during RTH**; if decided after the close, wait until **next RTH**. Any Fidelity NVDA sell (rare) still requires price **> $129**.  
-**Robinhood (pre / RTH / AH):** Hold core.  
-- **Trim 10% of RH NVDA** only if weight > 50% after a ≥ **12%** rip from local swing low (RTH closes) **and** trim limit **> $129**. May fill in RH pre/AH with that limit.  
-- **Funding sells:** When RH needs cash for SPCX / sleeve rules, sell NVDA **only above $129** (limit). If last ≤ $129, fund from cash, FLY rotation, or wait — **do not** sell NVDA through the floor.  
-- **Retired:** old “close below $120 → sell” stop — **void**; conflicts with the $129 price floor.  
-- **No covered calls** on NVDA.  
-- **Never** place NVDA orders on Fidelity outside 9:30–4:00 ET.  
-- **No SPCX-style 135 share floor on NVDA** — NVDA’s hard constraint is **price $129**, not share count.
+**Fidelity IRA (RTH 9:30–4:00 only):** Prefer buy-only inside the tax-advantaged vault. Add when: (a) IRA cash ≥ $3k, AND (b) NVDA ≥ **5% below** its 20-session high, AND (c) no other IRA add in last 5 sessions. Rare IRA NVDA sell still **> $129**.  
+**Robinhood (pre / RTH / AH):** Taxable hold.  
+- **Trim 10% of RH NVDA** only if weight > 50% after a ≥ **12%** rip (RTH closes) **and** limit **> $129**.  
+- **Funding sells:** When RH needs cash for RH SPCX wealth/swings, sell NVDA **only above $129**. If last ≤ $129, use cash / FLY→SPCX / wait.  
+- **Retired:** $120 stop — **void**.  
+- **No covered calls** on NVDA (esp. not in the IRA).  
+- **No 135 share floor on NVDA** — price floor only.
 
 ### 3.2 FLY — “catalyst hold” + approved SPCX funding
 
@@ -207,8 +225,8 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 | Book | Mode | Order clock |
 |------|------|-------------|
-| **Fidelity** | **Compound vault for §0.0.** Hold + **add** from FLY→SPCX rotation. No SPCX swing sells. Hard floor **135**; preferred **350**. Covered 200 sh locked by Jan’29 calls. | **9:30 AM – 4:00 PM ET only** |
-| **Robinhood** | **Accumulation sleeve** via swings (§4) that recycle into more shares over decades. Hard floor **135** — swing only shares **above** 135. | Pre **4:00–9:30** · RTH **9:30–4:00** · AH **4:00–8:00** (no overnight) |
+| **Fidelity IRA** | **Tax-advantaged vault for §0.0.** Hold + **add** from IRA FLY→SPCX. No SPCX swing sells. Counts toward **combined** 135 + 25–3,000. Pref **350**. Covered 200 locked by Jan’29 calls. | **9:30 AM – 4:00 PM ET only** |
+| **Robinhood** | **Spending/trading + SpaceX wealth.** Swings (§4) recycle into more RH SPCX — **full credit** on legacy scoreboard. Swing only while **Fid+RH ≥ 135**. | Pre **4:00–9:30** · RTH **9:30–4:00** · AH **4:00–8:00** (no overnight) |
 
 **Public vs private:** `SPCX` is **listed Class A common**. Swing rules assume **brokerage SPCX**. Private SpaceX lots (tenders/secondaries) stay **out of scope** until lot size + window are documented (§6).
 
@@ -220,53 +238,54 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 1. FLY is **elevated** — e.g. ≥ **+12%** above its 20-session RTH low **or** making / near a 20-session RTH high (write the print used), AND  
 2. SPCX is **dipped** — ≥ **8%** below its 20-session RTH high, AND  
 3. Proceeds go **only** to SPCX in the **same book** (Fid FLY → Fid SPCX; RH FLY → RH SPCX). Do **not** raid Fidelity to fund Robinhood or the reverse, AND  
-4. After any SPCX buy, that book’s SPCX still respects **other** rules; after any SPCX **sell** elsewhere, floor **135** still holds, AND  
-5. Broker clock valid (§0.1): Fidelity legs **RTH only**; Robinhood legs pre/RTH/AH.
+4. After buys, **combined** Fid+RH SPCX still ≥ **135** (buys only help); never sell SPCX in either account through the combined floor, AND  
+5. Clock valid (§0.1): **IRA** legs **RTH only**; **Robinhood** legs pre/RTH/AH.
 
-**Size:** May sell a **large portion** of FLY (Patrick’s words) — target **30–70%** of that book’s FLY in one rotation wave; round to whole shares. Prefer one wave per **10 RTH sessions** unless SPCX dips further ≥ 5% after the first fill.
+**Size:** May sell a **large portion** of FLY (Patrick’s words) — target **30–70%** of that **account’s** FLY in one wave. Prefer one wave per **10 RTH sessions** unless SPCX dips further ≥ 5% after the first fill.
 
-**Order sequence (same session when possible):** place FLY sell first (or confirm cash), then SPCX buy with proceeds. Log: “FLY→SPCX rotation — FLY sold X @ … → SPCX bought Y @ …”.
+**Order sequence (same session when possible):** FLY sell first (or confirm cash), then SPCX buy. Log account type: “IRA FLY→SPCX …” or “RH FLY→SPCX …”.
 
-**Not allowed:** Selling FLY to buy anything other than SPCX. Selling SPCX below the **135** floor to fund anything. Using this rotation as a day-trade loop the same day without a fresh SPCX dip print.
+**Not allowed:** Cross-account funding (IRA→RH or RH→IRA). Selling FLY for anything but SPCX. Any SPCX sell that leaves **Fid+RH &lt; 135**. Same-day rotation loops without a fresh SPCX dip print.
 
 ---
 
 ## 4. SPCX swing plan (Robinhood) — first deliverable
 
-**Purpose:** Serve the **generational SpaceX transfer** (§0.0). Swings recycle cash on the RH sleeve so Patrick can **add net SPCX shares over decades** for the grandchildren — without raiding the Fidelity vault or breaking the **135** sell floor. A swing that shrinks lifetime share count for no rebuy path is a **failure** of this section.
+**Purpose:** Serve the **generational SpaceX transfer** (§0.0) **on Robinhood** while the **Fidelity IRA** SPCX vault stays unswung. RH swings recycle taxable-account cash into **more RH SPCX** — which **counts fully** toward the combined 25–3,000 target and **135** floor. Never raid the IRA. A swing that shrinks lifetime share count for no rebuy path is a **failure**.
 
 ### 4.1 Mechanics (public SPCX only · Robinhood clocks)
 
-- **Broker:** Robinhood only (Fidelity SPCX is not swing inventory).  
-- **Hard floor:** RH SPCX must stay ≥ **135 sh** after every sell. Only the excess above 135 is swing inventory.  
-- **Accumulation bias:** Prefer rebuy completion (§4.4) over sitting in cash after a sell; cancel-after-15-sessions still beats revenge size-up.  
+- **Account:** **Robinhood only** (Fidelity IRA SPCX is vault inventory — not swingable).  
+- **Hard floor (combined):** After any RH sell, `Fid_SPCX + RH_SPCX ≥ 135`. RH shares **count toward** that floor the same as IRA shares.  
+- **Swingable shares** = how many RH SPCX can be sold without breaking the combined floor: `max(0, (Fid_SPCX + RH_SPCX) − 135)` capped by RH share count (and prefer leaving RH wealth intentional — not stripping to zero for spending).  
+- **Accumulation bias:** Prefer rebuy completion (§4.4); RH SPCX is **wealth**, not ATM cash.  
 - **Trigger clock:** RTH highs/closes only (§0.1).  
-- **Order clock:** After a trigger fires, place the limit during RH **pre-market, RTH, or after-hours** — **not** overnight. Prefer RTH fills.  
+- **Order clock:** RH **pre / RTH / AH** after trigger — **not** overnight. Prefer RTH fills.  
 - Max slip: limit within **1%** of last trade.  
-- Settlement: cash must be available **before** rebuy if the account blocks unsettled reuse.  
+- Settlement: RH cash available **before** rebuy if required.  
 - Options: **do not** use options for this swing v1.
 
 ### 4.2 Sleeve setup (one-time)
 
 1. Cut RH noise per `strategy.md` (GME/AMD/tiny FLY; decide INTC).  
-2. Allocate **20% of RH equity** to SPCX swing sleeve (cash + shares).  
-3. Seed: existing **18 RH SPCX** count toward sleeve; **no sells** until sleeve is large enough that a tranche still leaves ≥ **135**. Buy more when §4.4 rebuy triggers fire **or** initial build if sleeve &lt; 10% RH / below swingable size.  
-4. Write down **Swing Entry Anchor (SEA)** = average cost of current RH SPCX sleeve after each fill.  
-5. **Swingable shares** = `max(0, RH_SPCX_shares − 135)`.
+2. Allocate **20% of RH equity** to SPCX wealth + swing sleeve (cash + shares).  
+3. Seed: existing **18 RH SPCX** already count on the **legacy scoreboard** (and toward combined 135 with Fid). Build sleeve for swings when swingable ≥ 50.  
+4. Write **Swing Entry Anchor (SEA)** = average cost of RH SPCX after each fill.  
+5. Each day before a sell: recompute **swingable** from **Fid + RH** vs 135.
 
 ### 4.3 When to SELL (scale out)
 
 Sell **one tranche only** when **all** are true:
 
-1. RH SPCX **swingable** shares (`sleeve − 135`) ≥ **50** (if sleeve ≤ 135 or swingable &lt; 50 → **no sell**; build first), AND  
+1. **Swingable** (combined-floor math) ≥ **50** RH shares available to sell, AND  
 2. Price is **≥ +12%** above the active SEA (or above last rebuy fill if mid-swing), AND  
 3. Price makes a **new 10-session high**, AND  
 4. Same day or next day: **closes red** after that high **or** intraday gives back **≥ 4%** from the session high, AND  
-5. After the sell, RH SPCX shares remaining ≥ **135** (hard floor — chart cannot override).
+5. After the sell, **Fid + RH SPCX ≥ 135** (hard combined floor — chart cannot override).
 
-**Sell size:** **25%** of **swingable** shares (`sleeve − 135`), round down to whole shares — **never** more than would breach 135.  
+**Sell size:** **25%** of **swingable**, round down — **never** more than would breach combined 135.  
 **Cap:** at most **one** sell tranche per **5 trading sessions**.  
-**Park proceeds** in RH cash earmarked “SPCX rebuy” — do not spend on other tickers. Earmark exists to **return into more SPCX shares** (§0.0), not to fund lifestyle or noise.
+**Park proceeds** in RH cash earmarked “SPCX rebuy” — return into **more RH SPCX** (§0.0), not lifestyle spending.
 
 ### 4.4 When the bounce is “confirmed” enough to REBUY
 
@@ -289,21 +308,19 @@ Rebuy **one tranche** when **all** are true:
 
 ### 4.5 Abort rules (mandatory)
 
-- Abort swing (stop selling) if RH SPCX **swingable** shares drop **below 50** (i.e. sleeve ≤ **185** with a 50-share minimum tranche, or at the **135** floor).  
-- Abort rebuy if SPCX has a **−20%** crash from LH in &lt; 5 sessions — wait for a new 10-session base (flat range) before any buy.  
-- Never sell Fidelity SPCX to fund a RH rebuy.  
-- Never sell SPCX that is **legally/broker-locked** (restricted, tender escrow, etc.).  
-- **Never** sell **SPCX** below **135 sh** in that book — floor beats every SPCX trigger. FLY→SPCX rotation (§3.4) may still **buy** SPCX.
+- Abort swing if **swingable** &lt; **50** (combined floor binds).  
+- Abort rebuy if SPCX **−20%** from LH in &lt; 5 sessions — wait for a new 10-session base.  
+- **Never sell Fidelity IRA SPCX** to fund a RH rebuy or RH spending.  
+- Never sell broker-locked SPCX.  
+- **Never** let **Fid + RH SPCX** fall below **135** — floor beats every trigger. FLY→SPCX may still **buy**.
 
 ### 4.6 Worked example (numbers only)
 
-Assume SEA = $145, sleeve = **200 sh** (swingable = 200 − 135 = **65**).  
-- Sell trigger when SPCX ≥ $145 × 1.12 = **$162.40**, new 10-day high, then red/giveback → sell **25% of 65 ≈ 16 sh** (leave ≥ 135).  
-- After sell: 184 sh (≥ 135 ✓).  
-- LH = $165. Pullback need = $165 × 0.92 = **$151.80**.  
-- Rebuy when dip ≤ $151.80 and bounce A or B fires; limit ≤ $165 × 0.94 = **$155.10**.  
-- Buy back ≤ 16 sh with earmarked cash.  
-- **Counter-example:** sleeve = 18 sh (current seed) → swingable = 0 → **no sells** until built past 135 + tranche size.
+Assume Fid IRA SPCX = **557**, RH sleeve = **200**, SEA = $145. Combined = 757; swingable = min(200, 757 − 135) = **200** (IRA already covers the floor).  
+- Prefer not to strip RH wealth to zero — use **25% of a chosen swing slice**; e.g. treat 80 sh as active swing → sell **20 sh**.  
+- After sell: Fid 557 + RH 180 = 737 ≥ 135 ✓; RH still building wealth.  
+- LH = $165 → pullback need **$151.80**; rebuy limit ≤ **$155.10**; buy back ≤ sold qty with RH earmarked cash.  
+- **If Fid were only 100 and RH 50:** combined = 150; swingable = 15 → below 50 minimum → **no RH swing sell** until combined headroom grows.
 
 ---
 
@@ -333,9 +350,9 @@ Assume SEA = $145, sleeve = **200 sh** (swingable = 200 − 135 = **65**).
 Reply with numbers/choices so v1.1 can lock:
 
 1. **Confirm:** SPCX price swings **Robinhood-only** (recommended) — Fidelity SPCX still no swing sells; FLY→SPCX rotation is separate and approved.  
-2. **Floors (locked):** SPCX **135 shares**; NVDA **$129 price** (sells OK only above $129). Soft prefs: SPCX Fid 350 / NVDA 150 sh / FLY Fid 1000 (FLY soft floor yields to §3.4).  
-3. **RH SPCX sleeve target:** 20% OK, or pick a **fixed share count** (must support ≥ **135** floor + swingable tranche, e.g. **200+**).  
-4. **NVDA:** $129 price floor locked; old $120 stop retired. Confirm if you want a soft share floor other than 150.  
+2. **Floors (locked):** SPCX **135 combined (Fid IRA + RH)**; NVDA **$129** either account. Soft prefs: IRA SPCX 350 / NVDA 150 sh / IRA FLY 1000 (yields to §3.4).  
+3. **RH SPCX wealth sleeve:** 20% OK, or fixed share count — remember RH **counts** on the legacy scoreboard.  
+4. **NVDA:** $129 locked both accounts; old $120 stop retired. Soft share pref 150?  
 5. **Private SpaceX:** Any shares **outside** brokerage `SPCX`? If yes: lot size, broker/platform, next tender/secondary window.  
 6. **Cash plan:** Will you sell RH noise + decide INTC this week to fund the sleeve? (NVDA funding sells only if print **> $129**.)  
 7. **WDC:** Hold shorts until expiry, or commit to buy-to-close when cash hits $25k?  
@@ -346,41 +363,38 @@ Reply with numbers/choices so v1.1 can lock:
 ## 7. Daily checklist (no gut)
 
 **Before any order**  
-- [ ] Which **broker** holds this position?  
-- [ ] Is now inside that broker’s allowed window (§0.1–§0.2)? If **no** → **do not place**  
-- [ ] If this is a **SPCX sell**: will SPCX remaining stay ≥ **135**? If **no** → **do not place**  
-- [ ] If this is an **NVDA sell**: is limit / expected fill **> $129**? If **no** → **do not place** (funding waits)  
-- [ ] If this is **FLY→SPCX rotation**: FLY elevated + SPCX dipped + same book + proceeds only to SPCX (§3.4)?  
+- [ ] Which **account** — **Fidelity IRA** or **Robinhood**?  
+- [ ] Is now inside that account’s allowed window (§0.1–§0.2)? If **no** → **do not place**  
+- [ ] If **SPCX sell**: will **Fid + RH** stay ≥ **135**? If **no** → **do not place**  
+- [ ] If **NVDA sell** (either account): fill **> $129**? If **no** → **do not place**  
+- [ ] If **FLY→SPCX**: elevated FLY + dipped SPCX + **same account** + proceeds only to SPCX (§3.4)?  
 
 **Open (by 9:45 ET)**  
-- [ ] Note FLY / NVDA / SPCX **RTH** prior close and RH cash  
-- [ ] NVDA last vs **$129** — if ≤ $129, mark “NVDA sells blocked”  
-- [ ] If in SPCX swing: write LH, SEA, earmarked cash, and **swingable = shares − 135** on one line  
-- [ ] Check FLY vs 20-session range for possible §3.4 rotation  
-- [ ] Fidelity legs only if clock is **9:30–4:00**; else wait  
+- [ ] Note FLY / NVDA / SPCX RTH priors; RH cash; **Fid SPCX + RH SPCX** combined  
+- [ ] NVDA last vs **$129** — if ≤ $129, “NVDA sells blocked” (IRA and RH)  
+- [ ] If in RH SPCX swing: LH, SEA, earmarked cash, **swingable from combined floor**  
+- [ ] Check FLY for §3.4 (note IRA vs RH)  
+- [ ] IRA legs only **9:30–4:00**; else wait  
 
 **Close (after 4:00 ET)**  
-- [ ] Did any §3 / §3.4 / §4 **RTH** trigger fire?  
-- [ ] Yes + **Robinhood** → may place RH limit in **after-hours (to 8:00)** or pre-market tomorrow (SPCX ≥ 135 left; NVDA limit **> $129**)  
-- [ ] Yes + **Fidelity** → **wait until next RTH 9:30–4:00** (no Fid AH/pre)  
-- [ ] No trigger → **no trade**  
-- [ ] Log fill or “no trade / waiting for window / SPCX floor / NVDA $129 block / rotation armed”  
+- [ ] Did §3 / §3.4 / §4 RTH trigger fire?  
+- [ ] Yes + **Robinhood** → AH to 8:00 or pre tomorrow (combined SPCX ≥ 135; NVDA **> $129**)  
+- [ ] Yes + **Fidelity IRA** → **next RTH only**  
+- [ ] Log account type + fill or block reason  
 
 **Weekly**  
-- [ ] Weights vs §2 targets  
-- [ ] Every **SPCX** book still ≥ **135 sh** (or hold stub with no SPCX sells)  
-- [ ] No NVDA sells filled at ≤ **$129**; funding sells only above floor  
-- [ ] FLY→SPCX / RH swings still pointed at **net SPCX accumulation** (§0.0), not P&L theater  
-- [ ] FLY→SPCX rotation still same-book only; Patrick’s committed trade logged if filled  
-- [ ] WDC ignored unless cash ≥ close plan  
-- [ ] Still ≤ one SPCX swing thesis  
-- [ ] No overnight orders slipped in  
+- [ ] Weights vs §2 (IRA vault vs RH spend/trade + SPCX wealth)  
+- [ ] **Fid + RH SPCX ≥ 135**; both sleeves still on the legacy scoreboard  
+- [ ] No NVDA ≤ **$129** fills  
+- [ ] FLY→SPCX same-account only; RH swings not funding lifestyle from SPCX earmark  
+- [ ] WDC ignored unless cash plan  
+- [ ] ≤ one RH SPCX swing thesis; no overnight orders  
 
 **Annually**  
-- [ ] Total SpaceX share count (both books + logged private lots) vs **25–3,000** / “more if possible” band  
-- [ ] Years until each grandchild turns **30** (legacy clock)  
-- [ ] Confirm 135 SPCX sell floor and $129 NVDA price floor never broken in pursuit of the band  
-- [ ] Ask once: did this year’s trades leave **more** transferable SpaceX for them — or less?  
+- [ ] **Fid + RH** (+ private) SpaceX vs **25–3,000** / more if possible  
+- [ ] Years until each grandchild turns **30**  
+- [ ] Combined 135 + NVDA $129 never broken  
+- [ ] More transferable SpaceX for them — or less?  
 
 ---
 
@@ -390,7 +404,8 @@ Reply with numbers/choices so v1.1 can lock:
 - **v1.1** — broker session split: RH = pre/RTH/AH; Fidelity = RTH only.  
 - **v1.2** — (superseded) briefly applied 135 to all cores.  
 - **v1.3** — **135 hard floor = SPCX only**; FLY→SPCX rotation approved.  
-- **v1.4** — **NVDA price floor $129** (no sells at ≤ $129; sells above $129 OK for funding); old $120 stop retired.  
+- **v1.4** — **NVDA price floor $129**; old $120 stop retired.  
 - **v1.5** — 30-year SpaceX accumulation band (25–3,000 sh, more if possible).  
-- **v1.6** — **Generational purpose:** three grandchildren (5 / 3 / 3 mo); transfer SpaceX at their age **30**; all rules (FLY→SPCX, swings, 135 / $129 floors) framed as serving that legacy.  
+- **v1.6** — Generational purpose: three grandchildren; transfer at age **30**.  
+- **v1.7** — **Account structure:** Fidelity = **IRA** tax-advantaged vault; Robinhood = spending/trading **+** SpaceX wealth; **RH SPCX counts** toward same **25–3,000** target and **combined 135** floor as Fid.  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

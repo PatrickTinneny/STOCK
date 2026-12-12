@@ -74,6 +74,17 @@ export TWILIO_PHONE_NUMBER=+15551234567
 export ALERT_PHONE_NUMBER=+18394328004
 ```
 
+## Broker books (kept separate)
+
+Two accounts, two strategies — never merge them:
+
+| File | Broker | Strategy |
+|------|--------|----------|
+| [`data/robinhood.json`](data/robinhood.json) | Robinhood | Quick-profits / higher-risk idea testing |
+| [`data/fidelity.json`](data/fidelity.json) | Fidelity | Long-term growth — buy and hold (do not sell) |
+
+Robinhood results inform what to buy in Fidelity; they are not the same playbook. Update each file after big trades or new screenshots.
+
 ## Config
 
 Edit `config.json` to change tickers or dip threshold.

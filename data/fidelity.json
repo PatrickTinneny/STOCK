@@ -1,0 +1,131 @@
+{
+  "broker": "Fidelity",
+  "strategy": {
+    "name": "long_term_growth",
+    "summary": "Long-term growth account. Buy and hold — do not sell for short-term trading. Robinhood tests inform what to buy here, not when to flip.",
+    "rules": [
+      "Only buy; do not sell for short-term P&L",
+      "Favor long-term compounding over tactical trims",
+      "Keep this book separate from Robinhood idea-testing",
+      "Update holdings when Patrick sends fund amount / position screenshots",
+      "Do not open new long-dated covered calls that cap core compounders",
+      "LESSON LOCKED: stock hitting the strike does NOT mean shares are called away — far-dated short calls keep time value, so assignment usually waits for expiration (or rare early exercise). Never sell LEAPS covered calls again assuming early call-away at strike."
+    ],
+    "lessons_learned": [
+      {
+        "date": "2026-12-12",
+        "topic": "covered_call_assignment",
+        "mistake": "Assumed shares would be called away as soon as price hit the strike on far-dated (2029) covered calls.",
+        "correction": "Hitting the strike only means the call is at/near the money. Buyers almost never exercise early while the option still has large time value — especially LEAPS. Assignment risk is mainly near expiration when the call is ITM (or occasionally around dividends). Selling calls years out caps upside for a long time without the clean exit Patrick expected.",
+        "rule_going_forward": "No more far-dated covered calls. If selling calls at all later, use short-dated expirations only, with eyes open that strike touch ≠ automatic call-away."
+      }
+    ]
+  },
+  "updated": "2026-12-12",
+  "source": "Patrick Fidelity Rollover IRA screenshots — Balances, Positions, Covered Calls, Dec 12, 2026 (~12:53–12:58 AM ET)",
+  "status": "current",
+  "disclaimer": "Snapshot only — no trade execution.",
+  "account": {
+    "role": "long-term / buy-and-hold",
+    "type": "ROLLOVER IRA",
+    "account_number_partial": "268439003",
+    "fund_amount": 232034.12,
+    "total_account_value": 232034.12,
+    "total_account_value_change": 2099.98,
+    "cash_core": 0.97,
+    "value_of_investments": 232033.15,
+    "available_to_trade": 0.97,
+    "available_to_withdraw": 0.97,
+    "as_of": "2026-12-12T00:54:04-05:00"
+  },
+  "positions": [
+    {"ticker": "ANT", "shares": 5.53, "avg_cost": 115.43, "price": 121.64, "market_value": 672.67, "day_pnl": 30.08, "day_pnl_pct": 4.68},
+    {"ticker": "APLD", "shares": 200, "avg_cost": 25.91, "price": 10.665, "market_value": 2133.0, "day_pnl": -195.0, "day_pnl_pct": -8.38},
+    {"ticker": "AVGO", "shares": 1, "avg_cost": 313.09, "price": 350.8, "market_value": 350.8, "day_pnl": 28.14, "day_pnl_pct": 8.72},
+    {"ticker": "BE", "shares": 100, "avg_cost": 219.49, "price": 175.94, "market_value": 17594.0, "day_pnl": -437.0, "day_pnl_pct": -2.42},
+    {"ticker": "CRWD", "shares": 100, "avg_cost": 265.55, "price": 231.4, "market_value": 23140.0, "day_pnl": -317.0, "day_pnl_pct": -1.35},
+    {"ticker": "CRWV", "shares": 128.239, "avg_cost": 48.98, "price": 40.75, "market_value": 5225.74, "day_pnl": -407.8, "day_pnl_pct": -7.24},
+    {"ticker": "FLY", "shares": 1300, "avg_cost": 22.94, "price": 19.83, "market_value": 25779.0, "day_pnl": -754.0, "day_pnl_pct": -2.84},
+    {"ticker": "KTOS", "shares": 200, "avg_cost": 44.89, "price": 32.41, "market_value": 6482.0, "day_pnl": -104.0, "day_pnl_pct": -1.58},
+    {"ticker": "NBIS", "shares": 146.899, "avg_cost": 114.03, "price": 84.29, "market_value": 12382.12, "day_pnl": -872.58, "day_pnl_pct": -6.58},
+    {"ticker": "NVDA", "shares": 191.241, "avg_cost": 128.91, "price": 127.53, "market_value": 24389.26, "day_pnl": 374.83, "day_pnl_pct": 1.56},
+    {"ticker": "SPCX", "shares": 556.959, "avg_cost": 147.16, "price": 144.76, "market_value": 80625.38, "day_pnl": 3085.55, "day_pnl_pct": 3.98},
+    {"ticker": "STDN", "shares": 204.116, "avg_cost": 14.36, "price": 6.5, "market_value": 1326.75, "day_pnl": -12.25, "day_pnl_pct": -0.91},
+    {"ticker": "WDC", "shares": 231.444, "avg_cost": 470.97, "price": 303.89, "market_value": 70333.52, "day_pnl": 1654.82, "day_pnl_pct": 2.41},
+    {"ticker": "XE", "shares": 25, "avg_cost": 18.96, "price": 7.77, "market_value": 194.25, "day_pnl": 5.5, "day_pnl_pct": 2.91}
+  ],
+  "covered_calls": [
+    {
+      "ticker": "APLD",
+      "shares_covered": 200,
+      "contract": "APLD JAN 19 2029 $27 CALL",
+      "expiry": "2029-01-19",
+      "strike": 27,
+      "qty": -2,
+      "dte": 769,
+      "strategy_market_value": 1413.0,
+      "strategy_total_pnl": -2880.35,
+      "strategy_total_pnl_pct": -67.09,
+      "implied_short_mark": -720.0
+    },
+    {
+      "ticker": "CRWD",
+      "shares_covered": 100,
+      "contract": "CRWD JAN 19 2029 $270 CALL",
+      "expiry": "2029-01-19",
+      "strike": 270,
+      "qty": -1,
+      "dte": 769,
+      "strategy_market_value": 15405.0,
+      "strategy_total_pnl": -4067.82,
+      "strategy_total_pnl_pct": -20.89,
+      "implied_short_mark": -7735.0
+    },
+    {
+      "ticker": "SPCX",
+      "shares_covered": 100,
+      "contract": "SPCX JAN 19 2029 $150 CALL",
+      "expiry": "2029-01-19",
+      "strike": 150,
+      "qty": -1,
+      "dte": 769,
+      "strategy_market_value": 9676.0,
+      "strategy_total_pnl": -1075.57,
+      "strategy_total_pnl_pct": -10.0,
+      "implied_short_mark": -4800.0
+    },
+    {
+      "ticker": "SPCX",
+      "shares_covered": 100,
+      "contract": "SPCX JAN 19 2029 $165 CALL",
+      "expiry": "2029-01-19",
+      "strike": 165,
+      "qty": -1,
+      "dte": 769,
+      "strategy_market_value": 10221.0,
+      "strategy_total_pnl": -1075.56,
+      "strategy_total_pnl_pct": -9.52,
+      "implied_short_mark": -4255.0
+    },
+    {
+      "ticker": "WDC",
+      "shares_covered": 200,
+      "contract": "WDC JAN 19 2029 $380 CALL",
+      "expiry": "2029-01-19",
+      "strike": 380,
+      "qty": -2,
+      "dte": 769,
+      "strategy_market_value": 38658.0,
+      "strategy_total_pnl": -34678.51,
+      "strategy_total_pnl_pct": -47.29,
+      "implied_short_mark": -22120.0
+    }
+  ],
+  "notes": [
+    "Rollover IRA total account value $232,034.12 (fund amount).",
+    "Covered-call LEAPS (Jan 19 2029) explain the gap: long stocks ~$270.6k minus ~$39.6k short-call marks ≈ account investments.",
+    "Covered: APLD 200/200, CRWD 100/100, SPCX 200/556.959, WDC 200/231.444. Uncovered remainder of SPCX (~357) and WDC (~31) keep uncapped upside.",
+    "WDC covered package is the largest strategy loss (−$34.7k / −47%).",
+    "Keep separate from Robinhood (data/robinhood.json)."
+  ]
+}

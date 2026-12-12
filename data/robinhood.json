@@ -1,0 +1,36 @@
+{
+  "broker": "Robinhood",
+  "strategy": {
+    "name": "quick_profits_testing",
+    "summary": "Higher-risk idea testing. Use results to inform smarter Fidelity decisions. Not a long-term hold book.",
+    "rules": [
+      "Test ideas with defined size and exit rules",
+      "Prefer fewer high-conviction trades over many tiny lottery tickets",
+      "Do not treat this book as buy-and-hold",
+      "Wins/losses here should teach what to do (or avoid) in Fidelity"
+    ]
+  },
+  "updated": "2026-12-12",
+  "source": "Patrick Robinhood screenshots — current holdings as of Dec 12, 2026 (~12:24 AM ET)",
+  "disclaimer": "Snapshot only — no trade execution.",
+  "account": {
+    "role": "practice / short-term / higher risk",
+    "stocks_etfs_market_value": 59814.98,
+    "stocks_etfs_cost_basis": 73770.34,
+    "unrealized_pnl": -13955.36,
+    "unrealized_pnl_pct": -18.9
+  },
+  "positions": [
+    {"ticker": "NVDA", "shares": 212.63192, "avg_cost": 132.69, "price": 128.29, "market_value": 27278.55, "unrealized_pnl": -935.58},
+    {"ticker": "INTC", "shares": 300.42955, "avg_cost": 82.52, "price": 54.80, "market_value": 16463.54, "unrealized_pnl": -8327.91},
+    {"ticker": "NBIS", "shares": 54.82, "avg_cost": 91.06, "price": 85.14, "market_value": 4667.72, "unrealized_pnl": -324.56},
+    {"ticker": "LUNR", "shares": 300.903458, "avg_cost": 12.17, "price": 9.46, "market_value": 2846.55, "unrealized_pnl": -815.45},
+    {"ticker": "SPCX", "shares": 18.0, "avg_cost": 197.82, "price": 144.56, "market_value": 2602.08, "unrealized_pnl": -958.68},
+    {"ticker": "IREN", "shares": 202.524588, "avg_cost": 19.76, "price": 12.26, "market_value": 2482.95, "unrealized_pnl": -1518.93},
+    {"ticker": "HOOD", "shares": 23.0, "avg_cost": 109.06, "price": 67.80, "market_value": 1559.40, "unrealized_pnl": -948.98},
+    {"ticker": "SMCI", "shares": 53.83, "avg_cost": 23.02, "price": 21.71, "market_value": 1168.60, "unrealized_pnl": -70.51},
+    {"ticker": "AMD", "shares": 1.0, "avg_cost": 469.32, "price": 421.70, "market_value": 421.70, "unrealized_pnl": -47.62},
+    {"ticker": "FLY", "shares": 10.957011, "avg_cost": 20.30, "price": 19.93, "market_value": 218.37, "unrealized_pnl": -4.05},
+    {"ticker": "GME", "shares": 5.05, "avg_cost": 21.51, "price": 20.90, "market_value": 105.52, "unrealized_pnl": -3.08}
+  ]
+}

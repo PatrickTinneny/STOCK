@@ -1,4 +1,4 @@
-# Patrick Trading System v1.3 — FLY · NVDA · SPCX
+# Patrick Trading System v1.4 — FLY · NVDA · SPCX
 
 **As of:** Dec 12, 2026  
 **Not investment advice.** Written rules only — no gut overrides.  
@@ -18,6 +18,7 @@ Live refs (RTH close Dec 11): FLY ~$19.82 · NVDA ~$127.41 · SPCX ~$144.88 · W
 6. **Valid session only for that broker.** Place **no order** outside the allowed window for the broker that will execute it (§0.1–§0.2). Wrong broker + wrong clock = **no trade**.
 7. **Overnight / 23/5 banned for v1** on both brokers (even if an exchange is open).
 8. **SPCX hard share floor = 135.** Patrick will **not sell below 135 shares of SpaceX (`SPCX`)** in **either** book. Chart, price action, stops, and swing triggers **do not override** this. **Does not apply to FLY or NVDA.** If a SPCX sell would leave that book below **135 sh**, **do not place the sell**.
+9. **NVDA hard price floor = $129.** Patrick will **not sell any Nvidia shares at $129 or below**, either book, no matter what the chart says. Limit / stop / market sells must require fill **above $129**. **NVDA may still be sold above $129** when needed to fund other positions (trims, cash, SPCX adds). This is a **price** floor — different from SPCX’s **share-count** floor.
 
 ### 0.1 US equity market hours (Eastern Time)
 
@@ -52,8 +53,8 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 | Core | Broker | Valid entry/exit order windows | Notes |
 |------|--------|--------------------------------|-------|
-| **NVDA** | **Robinhood** | Pre-market **4:00–9:30** · RTH **9:30–4:00** · After-hours **4:00–8:00** | Stops/trims: evaluate on RTH close; may **execute** RH stop/trim in AH the same day **or** pre-market next day (limit ≤1% from last). |
-| **NVDA** | **Fidelity** | **RTH 9:30–4:00 only** | Buy-only adds. If signal appears after 4:00, wait until **next RTH**. |
+| **NVDA** | **Robinhood** | Pre-market **4:00–9:30** · RTH **9:30–4:00** · After-hours **4:00–8:00** | Sells only at price **> $129**. May sell above $129 to fund other positions. |
+| **NVDA** | **Fidelity** | **RTH 9:30–4:00 only** | Buy-only adds preferred; any rare sell also **> $129** only. If signal after 4:00, wait next RTH. |
 | **FLY** | **Robinhood** | Pre **4:00–9:30** · RTH **9:30–4:00** · AH **4:00–8:00** | Test sleeve; may sell elevated FLY to buy dipped SPCX (§3.4). No 135 floor. |
 | **FLY** | **Fidelity** | **RTH 9:30–4:00 only** | Hold/add **or** sell large portion when elevated to buy SPCX dips (§3.4). No AH/pre. No 135 floor. |
 | **SPCX** (listed) | **Robinhood** | Pre **4:00–9:30** · RTH **9:30–4:00** · AH **4:00–8:00** | **Swing sells/rebuys:** prefer **RTH**; allowed in RH pre/AH **only** after an RTH trigger already fired (limit, ≤1% slip). |
@@ -110,21 +111,30 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 | Single RH swing sell | ≤ **33%** of RH SPCX sleeve shares **and** leave ≥ **135** RH SPCX |
 | Single RH swing rebuy | ≤ **cash reserved for SPCX** (see §4); never margin panic |
 | New Fidelity buy (any core) | ≤ **5%** of IRA per fill; wait 5 sessions between adds (FLY→SPCX rotation exempt from “buy-only” ban — see §3.4) |
-| Hard stop (RH NVDA) | Close/trim if RH NVDA closes **below $120** on a daily basis (adjust only in writing) |
+| **NVDA sell (any book)** | **Forbidden** if order price ≤ **$129**. Allowed **above $129** to fund other positions / trims |
 | **SPCX sell (any book)** | **Forbidden** if remaining SPCX in that book would be **&lt; 135** |
 | FLY→SPCX rotation | Sell a **large portion** of elevated FLY to buy SPCX on a dip — **approved**; no FLY 135 floor |
 
-### 2.3 Share floors (never sell below)
+### 2.3 Floors (two kinds — do not confuse)
 
-**Hard floor (Patrick — locked):** **135 shares of SPCX only** — each book that holds SpaceX. Non-negotiable. Chart cannot override. **FLY and NVDA have no 135 hard floor.**
+| Kind | Applies to | Rule |
+|------|------------|------|
+| **Share-count floor** | **SPCX only** | Never sell so remaining SPCX &lt; **135 sh** |
+| **Price floor** | **NVDA only** | Never sell NVDA at **$129 or below** |
 
-| Ticker | Fidelity floor | Robinhood floor |
-|--------|----------------|-----------------|
-| **SPCX (hard)** | **≥ 135 sh** (preferred buffer **350**; keep above covered 200; don’t touch covered 200 for swings) | **≥ 135 sh**; only shares **above 135** are swingable |
-| NVDA | Preferred **150 sh** (soft — not the 135 hard law) | Preferred **150 sh** (soft) |
-| FLY | Preferred **1,000 sh** when not rotating; **rotation may sell a large portion** when FLY is up (§3.4) | RH stub may be sold/ignored; no 135 floor |
+**SPCX hard floor (Patrick — locked):** **135 shares** — each book. Chart cannot override.
 
-**Math for SPCX sells only:** `SPCX_shares_after_sell ≥ 135` in that broker, else **cancel the sell**. If SPCX is already **below 135**, **hold** that SPCX — do not sell further until adds bring it above the floor.
+**NVDA hard floor (Patrick — locked):** **$129 price** — either book. No NVDA sell at ≤ $129, chart cannot override. **Selling NVDA above $129 is allowed** when funding other positions is needed.
+
+| Ticker | Fidelity | Robinhood |
+|--------|----------|-----------|
+| **SPCX (hard)** | ≥ **135 sh** (pref buffer **350**; don’t touch covered 200 for swings) | ≥ **135 sh**; swing only shares above 135 |
+| **NVDA (hard)** | Sell only if price **> $129**; soft share pref **150** | Sell only if price **> $129**; soft share pref **150** |
+| FLY | Preferred **1,000 sh** when not rotating; **rotation may sell a large portion** when FLY is up (§3.4) | RH stub may be sold/ignored; no 135 / no $129 floor |
+
+**Math:**  
+- SPCX sell: `SPCX_shares_after ≥ 135` else cancel.  
+- NVDA sell: order / expected fill **> $129** else cancel (use limit **≥ $129.01**). If last print ≤ $129, **hold** — do not market-sell through the floor.
 
 ---
 
@@ -132,13 +142,18 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 ### 3.1 NVDA — “engine”
 
-**Fidelity (RTH 9:30–4:00 only):** Buy-only. Add when: (a) cash ≥ $3k, AND (b) NVDA is ≥ **5% below** its 20-session high, AND (c) no other IRA add in last 5 sessions. Place the buy **during RTH**; if decided after the close, wait until **next RTH**.  
+**Price floor (locked):** **Do not sell any NVDA at $129 or below** — either book. Chart / panic / “stop” language **cannot** override. If NVDA is ≤ $129, **hold**; wait for a print **above $129** before any sell.
+
+**Sells above $129 are allowed** when Patrick needs to fund other positions (cash sleeve, SPCX add, weight trim, etc.). Prefer limits **≥ $129.01**.
+
+**Fidelity (RTH 9:30–4:00 only):** Prefer buy-only. Add when: (a) cash ≥ $3k, AND (b) NVDA is ≥ **5% below** its 20-session high, AND (c) no other IRA add in last 5 sessions. Place the buy **during RTH**; if decided after the close, wait until **next RTH**. Any Fidelity NVDA sell (rare) still requires price **> $129**.  
 **Robinhood (pre / RTH / AH):** Hold core.  
-- **Trim 10% of RH NVDA** only if weight > 50% after a ≥ **12%** rip from local swing low (RTH closes). May fill trim in RH pre/AH with a limit.  
-- **Hard risk:** RTH daily close **below $120** → sell enough RH NVDA to fund 20% cash (once; then rewrite stop here). May execute that sell in RH after-hours same day or pre-market next day.  
+- **Trim 10% of RH NVDA** only if weight > 50% after a ≥ **12%** rip from local swing low (RTH closes) **and** trim limit **> $129**. May fill in RH pre/AH with that limit.  
+- **Funding sells:** When RH needs cash for SPCX / sleeve rules, sell NVDA **only above $129** (limit). If last ≤ $129, fund from cash, FLY rotation, or wait — **do not** sell NVDA through the floor.  
+- **Retired:** old “close below $120 → sell” stop — **void**; conflicts with the $129 price floor.  
 - **No covered calls** on NVDA.  
 - **Never** place NVDA orders on Fidelity outside 9:30–4:00 ET.  
-- **No 135 hard floor on NVDA** — that floor is **SPCX only**.
+- **No SPCX-style 135 share floor on NVDA** — NVDA’s hard constraint is **price $129**, not share count.
 
 ### 3.2 FLY — “catalyst hold” + approved SPCX funding
 
@@ -274,11 +289,11 @@ Assume SEA = $145, sleeve = **200 sh** (swingable = 200 − 135 = **65**).
 Reply with numbers/choices so v1.1 can lock:
 
 1. **Confirm:** SPCX price swings **Robinhood-only** (recommended) — Fidelity SPCX still no swing sells; FLY→SPCX rotation is separate and approved.  
-2. **Floors (locked):** Hard floor **135 on SPCX only**. Soft prefs: SPCX Fid 350 / NVDA 150 / FLY Fid 1000 (FLY soft floor yields to §3.4).  
+2. **Floors (locked):** SPCX **135 shares**; NVDA **$129 price** (sells OK only above $129). Soft prefs: SPCX Fid 350 / NVDA 150 sh / FLY Fid 1000 (FLY soft floor yields to §3.4).  
 3. **RH SPCX sleeve target:** 20% OK, or pick a **fixed share count** (must support ≥ **135** floor + swingable tranche, e.g. **200+**).  
-4. **NVDA hard stop $120** on RH — accept or give alternate price.  
+4. **NVDA:** $129 price floor locked; old $120 stop retired. Confirm if you want a soft share floor other than 150.  
 5. **Private SpaceX:** Any shares **outside** brokerage `SPCX`? If yes: lot size, broker/platform, next tender/secondary window.  
-6. **Cash plan:** Will you sell RH noise + decide INTC this week to fund the sleeve?  
+6. **Cash plan:** Will you sell RH noise + decide INTC this week to fund the sleeve? (NVDA funding sells only if print **> $129**.)  
 7. **WDC:** Hold shorts until expiry, or commit to buy-to-close when cash hits $25k?  
 8. **FLY→SPCX:** Patrick said he **will** do the elevated-FLY → dipped-SPCX trade — confirm first size (e.g. 30% / 50% / 70% of Fid FLY) when ready.
 
@@ -290,24 +305,27 @@ Reply with numbers/choices so v1.1 can lock:
 - [ ] Which **broker** holds this position?  
 - [ ] Is now inside that broker’s allowed window (§0.1–§0.2)? If **no** → **do not place**  
 - [ ] If this is a **SPCX sell**: will SPCX remaining stay ≥ **135**? If **no** → **do not place**  
+- [ ] If this is an **NVDA sell**: is limit / expected fill **> $129**? If **no** → **do not place** (funding waits)  
 - [ ] If this is **FLY→SPCX rotation**: FLY elevated + SPCX dipped + same book + proceeds only to SPCX (§3.4)?  
 
 **Open (by 9:45 ET)**  
 - [ ] Note FLY / NVDA / SPCX **RTH** prior close and RH cash  
+- [ ] NVDA last vs **$129** — if ≤ $129, mark “NVDA sells blocked”  
 - [ ] If in SPCX swing: write LH, SEA, earmarked cash, and **swingable = shares − 135** on one line  
 - [ ] Check FLY vs 20-session range for possible §3.4 rotation  
 - [ ] Fidelity legs only if clock is **9:30–4:00**; else wait  
 
 **Close (after 4:00 ET)**  
 - [ ] Did any §3 / §3.4 / §4 **RTH** trigger fire?  
-- [ ] Yes + **Robinhood** → may place RH limit in **after-hours (to 8:00)** or pre-market tomorrow (SPCX sells still need ≥ 135 left)  
+- [ ] Yes + **Robinhood** → may place RH limit in **after-hours (to 8:00)** or pre-market tomorrow (SPCX ≥ 135 left; NVDA limit **> $129**)  
 - [ ] Yes + **Fidelity** → **wait until next RTH 9:30–4:00** (no Fid AH/pre)  
 - [ ] No trigger → **no trade**  
-- [ ] Log fill or “no trade / waiting for window / SPCX floor block / rotation armed” in one sentence  
+- [ ] Log fill or “no trade / waiting for window / SPCX floor / NVDA $129 block / rotation armed”  
 
 **Weekly**  
 - [ ] Weights vs §2 targets  
 - [ ] Every **SPCX** book still ≥ **135 sh** (or hold stub with no SPCX sells)  
+- [ ] No NVDA sells filled at ≤ **$129**; funding sells only above floor  
 - [ ] FLY→SPCX rotation still same-book only; Patrick’s committed trade logged if filled  
 - [ ] WDC ignored unless cash ≥ close plan  
 - [ ] Still ≤ one SPCX swing thesis  
@@ -320,5 +338,6 @@ Reply with numbers/choices so v1.1 can lock:
 - **v1** — initial system + hours.  
 - **v1.1** — broker session split: RH = pre/RTH/AH; Fidelity = RTH only.  
 - **v1.2** — (superseded) briefly applied 135 to all cores.  
-- **v1.3** — **135 hard floor = SPCX only**; FLY & NVDA uncapped by 135; **FLY→SPCX rotation approved** (Patrick will do that trade).  
+- **v1.3** — **135 hard floor = SPCX only**; FLY→SPCX rotation approved.  
+- **v1.4** — **NVDA price floor $129** (no sells at ≤ $129; sells above $129 OK for funding); old $120 stop retired.  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

@@ -10,19 +10,42 @@
       "Update holdings when Patrick sends fund amount / position screenshots"
     ]
   },
-  "updated": null,
-  "source": null,
-  "status": "awaiting_fund_amount",
-  "disclaimer": "Snapshot only — no trade execution. Current fund amount / positions not yet provided for this refresh.",
+  "updated": "2026-12-12",
+  "source": "Patrick Fidelity Rollover IRA screenshots — Balances + Positions, Dec 12, 2026 (~12:53–12:54 AM ET)",
+  "status": "current",
+  "disclaimer": "Snapshot only — no trade execution.",
   "account": {
     "role": "long-term / buy-and-hold",
-    "fund_amount": null,
-    "cash_core": null,
-    "approx_net_positions": null
+    "type": "ROLLOVER IRA",
+    "account_number_partial": "268439003",
+    "fund_amount": 232034.12,
+    "total_account_value": 232034.12,
+    "total_account_value_change": 2099.98,
+    "cash_core": 0.97,
+    "value_of_investments": 232033.15,
+    "available_to_trade": 0.97,
+    "available_to_withdraw": 0.97,
+    "as_of": "2026-12-12T00:54:04-05:00"
   },
-  "positions": [],
+  "positions": [
+    {"ticker": "ANT", "shares": 5.53, "avg_cost": 115.43, "price": 121.64, "market_value": 672.67, "day_pnl": 30.08, "day_pnl_pct": 4.68},
+    {"ticker": "APLD", "shares": 200, "avg_cost": 25.91, "price": 10.665, "market_value": 2133.0, "day_pnl": -195.0, "day_pnl_pct": -8.38},
+    {"ticker": "AVGO", "shares": 1, "avg_cost": 313.09, "price": 350.8, "market_value": 350.8, "day_pnl": 28.14, "day_pnl_pct": 8.72},
+    {"ticker": "BE", "shares": 100, "avg_cost": 219.49, "price": 175.94, "market_value": 17594.0, "day_pnl": -437.0, "day_pnl_pct": -2.42},
+    {"ticker": "CRWD", "shares": 100, "avg_cost": 265.55, "price": 231.4, "market_value": 23140.0, "day_pnl": -317.0, "day_pnl_pct": -1.35},
+    {"ticker": "CRWV", "shares": 128.239, "avg_cost": 48.98, "price": 40.75, "market_value": 5225.74, "day_pnl": -407.8, "day_pnl_pct": -7.24},
+    {"ticker": "FLY", "shares": 1300, "avg_cost": 22.94, "price": 19.83, "market_value": 25779.0, "day_pnl": -754.0, "day_pnl_pct": -2.84},
+    {"ticker": "KTOS", "shares": 200, "avg_cost": 44.89, "price": 32.41, "market_value": 6482.0, "day_pnl": -104.0, "day_pnl_pct": -1.58},
+    {"ticker": "NBIS", "shares": 146.899, "avg_cost": 114.03, "price": 84.29, "market_value": 12382.12, "day_pnl": -872.58, "day_pnl_pct": -6.58},
+    {"ticker": "NVDA", "shares": 191.241, "avg_cost": 128.91, "price": 127.53, "market_value": 24389.26, "day_pnl": 374.83, "day_pnl_pct": 1.56},
+    {"ticker": "SPCX", "shares": 556.959, "avg_cost": 147.16, "price": 144.76, "market_value": 80625.38, "day_pnl": 3085.55, "day_pnl_pct": 3.98},
+    {"ticker": "STDN", "shares": 204.116, "avg_cost": 14.36, "price": 6.5, "market_value": 1326.75, "day_pnl": -12.25, "day_pnl_pct": -0.91},
+    {"ticker": "WDC", "shares": 231.444, "avg_cost": 470.97, "price": 303.89, "market_value": 70333.52, "day_pnl": 1654.82, "day_pnl_pct": 2.41},
+    {"ticker": "XE", "shares": 25, "avg_cost": 18.96, "price": 7.77, "market_value": 194.25, "day_pnl": 5.5, "day_pnl_pct": 2.91}
+  ],
   "notes": [
-    "Patrick will send Fidelity fund amount next.",
-    "Do not mix with Robinhood positions or strategy."
+    "Rollover IRA total account value $232,034.12 (fund amount).",
+    "Listed long stock market values sum ~$270.6k; account investments show $232,033.15 — gap ~$38.6k is likely short options / other liabilities not in these position screenshots.",
+    "Keep separate from Robinhood (data/robinhood.json)."
   ]
 }

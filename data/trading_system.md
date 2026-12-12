@@ -1,25 +1,51 @@
-# Patrick Trading System v1.5 — FLY · NVDA · SPCX
+# Patrick Trading System v1.6 — FLY · NVDA · SPCX
 
 **As of:** Dec 12, 2026  
 **Not investment advice.** Written rules only — no gut overrides.  
-**Books stay separate:** Robinhood = test / swing · Fidelity IRA = compound / hold (with one approved FLY→SPCX rotation).
+**Books stay separate:** Robinhood = test / swing · Fidelity IRA = compound / hold (with one approved FLY→SPCX rotation).  
+**Why this exists:** generational wealth for Patrick’s three grandchildren (§0.0).
 
 Live refs (RTH close Dec 11): FLY ~$19.82 · NVDA ~$127.41 · SPCX ~$144.88 · WDC ~$303.83
 
 ---
 
-## 0.0 North star — 30-year SpaceX accumulation
+## 0.0 North star — generational SpaceX legacy
 
-**Long-term goal (Patrick — locked as direction, not a trade trigger):** Within **30 years** (target horizon ≈ **2056**), hold **25 to 3,000 shares of SpaceX** (`SPCX` and any later documented private lots), **and more if possible**.
+### Purpose (why every rule exists)
+
+Patrick is building **generational wealth** for his **three grandchildren** (ages as of Dec 12, 2026: **5**, **3**, and **3 months**). The SpaceX shares accumulated under this system are intended to be **passed to them when each turns 30**.
+
+| Grandchild (age today) | Approx. year they turn 30 | Role of this system until then |
+|------------------------|---------------------------|--------------------------------|
+| **5 years** | ~**2051** | Grow and protect transferable SpaceX wealth |
+| **3 years** | ~**2053** | Same |
+| **3 months** | ~**2056** | Same — anchors the ~30-year planning horizon |
+
+**Every strategy rule in this book exists in service of that transfer** — not for short-term scorekeeping:
+
+| Rule | How it serves the legacy |
+|------|---------------------------|
+| **FLY→SPCX cross-trades** (§3.4) | Convert elevated Firefly into dipped SpaceX so more shares exist to pass on |
+| **RH SPCX swings** (§4) | Recycle cash to **add net SpaceX shares** over decades without raiding the Fidelity vault |
+| **NVDA funding / trims** (§3.1) | Nvidia may be sold **only above $129** when needed to fund positions that grow the SpaceX legacy |
+| **SPCX 135-share floor** (hard law 8) | Never hollow out SpaceX inventory — protect a minimum base for the grandchildren |
+| **NVDA $129 price floor** (hard law 9) | Do not dump Nvidia into weakness; preserve capital that can later fund SpaceX |
+| **Broker clocks / two books** | Discipline so impulse trades do not steal from the 30-year transfer |
+
+Gut sells, noise chasing, and WDC drama **compete against** the grandchildren. When in doubt: **does this leave more transferable SpaceX for them at 30?**
+
+### Accumulation target (how much)
+
+Within **~30 years** (through the youngest’s age-30 window ≈ **2056**), hold **25 to 3,000 shares of SpaceX** (`SPCX` and any later documented private lots), **and more if possible**.
 
 | Item | Meaning |
 |------|---------|
-| **What it is** | An **accumulation target** — the point of the system over decades |
+| **What it is** | An **accumulation target** in service of the **generational transfer** above |
 | **What it is not** | **Not** a floor, stop, or “must buy now” mandate |
-| **Hard line that still applies** | **135-share SPCX sell floor** (§0 hard law 8) — never sell a book below 135, even while chasing the long target |
-| **How the system serves it** | **FLY→SPCX rotation** (§3.4) converts elevated Firefly into dipped SpaceX. **RH SPCX swings** (§4) recycle cash to add shares over time without breaking the 135 floor. **Fidelity SPCX** is the compound vault — no swing sells. Noise and WDC do not compete for this goal |
+| **Hard line that still applies** | **135-share SPCX sell floor** — never sell a book below 135, even while chasing the long band or funding a transfer plan |
+| **Transfer intent** | Shares are meant for the grandchildren **at age 30** (estate / gift / account structure to be documented later — not a trade trigger today) |
 
-**Progress check (annual):** total SpaceX shares across books (and private lots if logged) vs the 25–3,000 band; prefer **net share growth** over calendar-year P&L theater.
+**Progress check (annual):** total SpaceX shares vs the 25–3,000 band; note years until each grandchild turns 30; prefer **net share growth** and intact floors over calendar-year P&L theater.
 
 ---
 
@@ -188,7 +214,7 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 ### 3.4 FLY → SPCX rotation (approved — Patrick committed)
 
-**Intent:** Sell elevated Firefly, buy dipped SpaceX — **primary tactical tool for the 30-year SpaceX accumulation goal** (§0.0). Patrick stated he **will** run this trade.
+**Intent:** Sell elevated Firefly, buy dipped SpaceX — **primary tactical tool for the grandchildren’s SpaceX legacy** (§0.0). Patrick stated he **will** run this trade.
 
 **When allowed (all true):**
 1. FLY is **elevated** — e.g. ≥ **+12%** above its 20-session RTH low **or** making / near a 20-session RTH high (write the print used), AND  
@@ -207,7 +233,7 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 ## 4. SPCX swing plan (Robinhood) — first deliverable
 
-**Purpose:** Serve the **30-year SpaceX accumulation goal** (§0.0). Swings recycle cash on the RH sleeve so Patrick can **add net SPCX shares over time** without raiding the Fidelity vault or breaking the **135** sell floor. A swing that shrinks lifetime share count for no rebuy path is a **failure** of this section.
+**Purpose:** Serve the **generational SpaceX transfer** (§0.0). Swings recycle cash on the RH sleeve so Patrick can **add net SPCX shares over decades** for the grandchildren — without raiding the Fidelity vault or breaking the **135** sell floor. A swing that shrinks lifetime share count for no rebuy path is a **failure** of this section.
 
 ### 4.1 Mechanics (public SPCX only · Robinhood clocks)
 
@@ -352,7 +378,9 @@ Reply with numbers/choices so v1.1 can lock:
 
 **Annually**  
 - [ ] Total SpaceX share count (both books + logged private lots) vs **25–3,000** / “more if possible” band  
-- [ ] Confirm 135 sell floor never broken in pursuit of the band  
+- [ ] Years until each grandchild turns **30** (legacy clock)  
+- [ ] Confirm 135 SPCX sell floor and $129 NVDA price floor never broken in pursuit of the band  
+- [ ] Ask once: did this year’s trades leave **more** transferable SpaceX for them — or less?  
 
 ---
 
@@ -363,5 +391,6 @@ Reply with numbers/choices so v1.1 can lock:
 - **v1.2** — (superseded) briefly applied 135 to all cores.  
 - **v1.3** — **135 hard floor = SPCX only**; FLY→SPCX rotation approved.  
 - **v1.4** — **NVDA price floor $129** (no sells at ≤ $129; sells above $129 OK for funding); old $120 stop retired.  
-- **v1.5** — **30-year SpaceX accumulation goal** (25–3,000 sh, more if possible); FLY→SPCX + swings framed as serving that target; 135 remains the hard sell floor.  
+- **v1.5** — 30-year SpaceX accumulation band (25–3,000 sh, more if possible).  
+- **v1.6** — **Generational purpose:** three grandchildren (5 / 3 / 3 mo); transfer SpaceX at their age **30**; all rules (FLY→SPCX, swings, 135 / $129 floors) framed as serving that legacy.  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

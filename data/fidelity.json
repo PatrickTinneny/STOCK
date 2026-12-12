@@ -8,7 +8,17 @@
       "Favor long-term compounding over tactical trims",
       "Keep this book separate from Robinhood idea-testing",
       "Update holdings when Patrick sends fund amount / position screenshots",
-      "Do not open new long-dated covered calls that cap core compounders"
+      "Do not open new long-dated covered calls that cap core compounders",
+      "LESSON LOCKED: stock hitting the strike does NOT mean shares are called away — far-dated short calls keep time value, so assignment usually waits for expiration (or rare early exercise). Never sell LEAPS covered calls again assuming early call-away at strike."
+    ],
+    "lessons_learned": [
+      {
+        "date": "2026-12-12",
+        "topic": "covered_call_assignment",
+        "mistake": "Assumed shares would be called away as soon as price hit the strike on far-dated (2029) covered calls.",
+        "correction": "Hitting the strike only means the call is at/near the money. Buyers almost never exercise early while the option still has large time value — especially LEAPS. Assignment risk is mainly near expiration when the call is ITM (or occasionally around dividends). Selling calls years out caps upside for a long time without the clean exit Patrick expected.",
+        "rule_going_forward": "No more far-dated covered calls. If selling calls at all later, use short-dated expirations only, with eyes open that strike touch ≠ automatic call-away."
+      }
     ]
   },
   "updated": "2026-12-12",

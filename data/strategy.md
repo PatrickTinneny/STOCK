@@ -38,6 +38,13 @@ Two brokers, two playbooks. Never blend them.
 
 6. **Options rules for this IRA:** do not sell new long-dated calls against NVDA / uncapped SPCX / AVGO. Buying back shorts needs cash you don’t have ($0.97) — so no new LEAPS until dry powder exists. Uncovered SPCX (~357 sh) and WDC (~31 sh) keep some uncapped upside.
 
+### Lesson locked (Patrick · Dec 12, 2026)
+
+**Wrong assumption:** “As soon as the stock hits my strike, the shares get called away.”  
+**Reality:** Touching the strike only means the call is at/near the money. Far-dated calls still have lots of **time value**, so buyers almost never exercise early — especially 2029 LEAPS. Assignment usually waits until **near expiration** when the call is ITM (sometimes earlier around dividends).  
+
+That is why these packages can sit underwater for years **without** giving the clean exit he expected, while still capping upside. **Rule:** no more far-dated covered calls. If calls are used later, short-dated only — and strike touch ≠ automatic call-away.
+
 ## Cross-book edge
 
 - Promote RH winners into Fidelity adds — never copy RH losers into the IRA

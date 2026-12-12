@@ -1,10 +1,25 @@
-# Patrick Trading System v1.4 — FLY · NVDA · SPCX
+# Patrick Trading System v1.5 — FLY · NVDA · SPCX
 
 **As of:** Dec 12, 2026  
 **Not investment advice.** Written rules only — no gut overrides.  
 **Books stay separate:** Robinhood = test / swing · Fidelity IRA = compound / hold (with one approved FLY→SPCX rotation).
 
 Live refs (RTH close Dec 11): FLY ~$19.82 · NVDA ~$127.41 · SPCX ~$144.88 · WDC ~$303.83
+
+---
+
+## 0.0 North star — 30-year SpaceX accumulation
+
+**Long-term goal (Patrick — locked as direction, not a trade trigger):** Within **30 years** (target horizon ≈ **2056**), hold **25 to 3,000 shares of SpaceX** (`SPCX` and any later documented private lots), **and more if possible**.
+
+| Item | Meaning |
+|------|---------|
+| **What it is** | An **accumulation target** — the point of the system over decades |
+| **What it is not** | **Not** a floor, stop, or “must buy now” mandate |
+| **Hard line that still applies** | **135-share SPCX sell floor** (§0 hard law 8) — never sell a book below 135, even while chasing the long target |
+| **How the system serves it** | **FLY→SPCX rotation** (§3.4) converts elevated Firefly into dipped SpaceX. **RH SPCX swings** (§4) recycle cash to add shares over time without breaking the 135 floor. **Fidelity SPCX** is the compound vault — no swing sells. Noise and WDC do not compete for this goal |
+
+**Progress check (annual):** total SpaceX shares across books (and private lots if logged) vs the 25–3,000 band; prefer **net share growth** over calendar-year P&L theater.
 
 ---
 
@@ -17,8 +32,8 @@ Live refs (RTH close Dec 11): FLY ~$19.82 · NVDA ~$127.41 · SPCX ~$144.88 · W
 5. **One open swing thesis at a time** on SPCX (Robinhood). Finish or cancel before starting another.
 6. **Valid session only for that broker.** Place **no order** outside the allowed window for the broker that will execute it (§0.1–§0.2). Wrong broker + wrong clock = **no trade**.
 7. **Overnight / 23/5 banned for v1** on both brokers (even if an exchange is open).
-8. **SPCX hard share floor = 135.** Patrick will **not sell below 135 shares of SpaceX (`SPCX`)** in **either** book. Chart, price action, stops, and swing triggers **do not override** this. **Does not apply to FLY or NVDA.** If a SPCX sell would leave that book below **135 sh**, **do not place the sell**.
-9. **NVDA hard price floor = $129.** Patrick will **not sell any Nvidia shares at $129 or below**, either book, no matter what the chart says. Limit / stop / market sells must require fill **above $129**. **NVDA may still be sold above $129** when needed to fund other positions (trims, cash, SPCX adds). This is a **price** floor — different from SPCX’s **share-count** floor.
+8. **SPCX hard share floor = 135.** Patrick will **not sell below 135 shares of SpaceX (`SPCX`)** in **either** book. Chart, price action, stops, swing triggers, and the **30-year accumulation goal** **do not override** this. **Does not apply to FLY or NVDA.** If a SPCX sell would leave that book below **135 sh**, **do not place the sell**. The 25–3,000 long-term band (§0.0) is a **target**, not a license to sell under 135.
+9. **NVDA hard price floor = $129.** Patrick will **not sell any Nvidia shares at $129 or below**, either book, no matter what the chart says. Limit / stop / market sells must require fill **above $129**. **NVDA may still be sold above $129** when needed to fund other positions (trims, cash, SPCX adds toward §0.0). This is a **price** floor — different from SPCX’s **share-count** floor.
 
 ### 0.1 US equity market hours (Eastern Time)
 
@@ -166,14 +181,14 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 | Book | Mode | Order clock |
 |------|------|-------------|
-| **Fidelity** | **Core hold** + may **add** from FLY→SPCX rotation. No SPCX swing sells. Hard floor **135**; preferred **350**. Covered 200 sh locked by Jan’29 calls. | **9:30 AM – 4:00 PM ET only** |
-| **Robinhood** | **Only place SPCX swings are allowed.** See §4. Hard floor **135** — swing only shares **above** 135. | Pre **4:00–9:30** · RTH **9:30–4:00** · AH **4:00–8:00** (no overnight) |
+| **Fidelity** | **Compound vault for §0.0.** Hold + **add** from FLY→SPCX rotation. No SPCX swing sells. Hard floor **135**; preferred **350**. Covered 200 sh locked by Jan’29 calls. | **9:30 AM – 4:00 PM ET only** |
+| **Robinhood** | **Accumulation sleeve** via swings (§4) that recycle into more shares over decades. Hard floor **135** — swing only shares **above** 135. | Pre **4:00–9:30** · RTH **9:30–4:00** · AH **4:00–8:00** (no overnight) |
 
 **Public vs private:** `SPCX` is **listed Class A common**. Swing rules assume **brokerage SPCX**. Private SpaceX lots (tenders/secondaries) stay **out of scope** until lot size + window are documented (§6).
 
 ### 3.4 FLY → SPCX rotation (approved — Patrick committed)
 
-**Intent:** Sell elevated Firefly, buy dipped SpaceX. Patrick stated he **will** run this trade.
+**Intent:** Sell elevated Firefly, buy dipped SpaceX — **primary tactical tool for the 30-year SpaceX accumulation goal** (§0.0). Patrick stated he **will** run this trade.
 
 **When allowed (all true):**
 1. FLY is **elevated** — e.g. ≥ **+12%** above its 20-session RTH low **or** making / near a 20-session RTH high (write the print used), AND  
@@ -192,10 +207,13 @@ Triggers (highs, closes, stops) always use **RTH daily data**. **Order placement
 
 ## 4. SPCX swing plan (Robinhood) — first deliverable
 
+**Purpose:** Serve the **30-year SpaceX accumulation goal** (§0.0). Swings recycle cash on the RH sleeve so Patrick can **add net SPCX shares over time** without raiding the Fidelity vault or breaking the **135** sell floor. A swing that shrinks lifetime share count for no rebuy path is a **failure** of this section.
+
 ### 4.1 Mechanics (public SPCX only · Robinhood clocks)
 
 - **Broker:** Robinhood only (Fidelity SPCX is not swing inventory).  
 - **Hard floor:** RH SPCX must stay ≥ **135 sh** after every sell. Only the excess above 135 is swing inventory.  
+- **Accumulation bias:** Prefer rebuy completion (§4.4) over sitting in cash after a sell; cancel-after-15-sessions still beats revenge size-up.  
 - **Trigger clock:** RTH highs/closes only (§0.1).  
 - **Order clock:** After a trigger fires, place the limit during RH **pre-market, RTH, or after-hours** — **not** overnight. Prefer RTH fills.  
 - Max slip: limit within **1%** of last trade.  
@@ -222,7 +240,7 @@ Sell **one tranche only** when **all** are true:
 
 **Sell size:** **25%** of **swingable** shares (`sleeve − 135`), round down to whole shares — **never** more than would breach 135.  
 **Cap:** at most **one** sell tranche per **5 trading sessions**.  
-**Park proceeds** in RH cash earmarked “SPCX rebuy” — do not spend on other tickers.
+**Park proceeds** in RH cash earmarked “SPCX rebuy” — do not spend on other tickers. Earmark exists to **return into more SPCX shares** (§0.0), not to fund lifestyle or noise.
 
 ### 4.4 When the bounce is “confirmed” enough to REBUY
 
@@ -326,10 +344,15 @@ Reply with numbers/choices so v1.1 can lock:
 - [ ] Weights vs §2 targets  
 - [ ] Every **SPCX** book still ≥ **135 sh** (or hold stub with no SPCX sells)  
 - [ ] No NVDA sells filled at ≤ **$129**; funding sells only above floor  
+- [ ] FLY→SPCX / RH swings still pointed at **net SPCX accumulation** (§0.0), not P&L theater  
 - [ ] FLY→SPCX rotation still same-book only; Patrick’s committed trade logged if filled  
 - [ ] WDC ignored unless cash ≥ close plan  
 - [ ] Still ≤ one SPCX swing thesis  
 - [ ] No overnight orders slipped in  
+
+**Annually**  
+- [ ] Total SpaceX share count (both books + logged private lots) vs **25–3,000** / “more if possible” band  
+- [ ] Confirm 135 sell floor never broken in pursuit of the band  
 
 ---
 
@@ -340,4 +363,5 @@ Reply with numbers/choices so v1.1 can lock:
 - **v1.2** — (superseded) briefly applied 135 to all cores.  
 - **v1.3** — **135 hard floor = SPCX only**; FLY→SPCX rotation approved.  
 - **v1.4** — **NVDA price floor $129** (no sells at ≤ $129; sells above $129 OK for funding); old $120 stop retired.  
+- **v1.5** — **30-year SpaceX accumulation goal** (25–3,000 sh, more if possible); FLY→SPCX + swings framed as serving that target; 135 remains the hard sell floor.  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

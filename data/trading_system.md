@@ -1,4 +1,4 @@
-# Patrick Trading System v1.11 — FLY · NVDA · SPCX (+ draft TSLA)
+# Patrick Trading System v1.12 — FLY · NVDA · SPCX (+ draft TSLA)
 
 **As of:** Dec 12, 2026  
 **Not investment advice.** Written rules only — no gut overrides.  
@@ -473,7 +473,8 @@ Reply with numbers/choices so drafts can lock:
 - [ ] FLY→SPCX same-account only; RH SPCX earmark not spent as lifestyle  
 - [ ] WDC ignored unless self-funded IRA plan  
 - [ ] ≤ one RH SPCX swing thesis; no overnight orders  
-- [ ] Skim `data/contract_watch.md` log — any new FLY / RKLB / SPCX deals (US gov, intl gov, commercial) since last week?  
+- [ ] Skim `data/contract_watch.md` — any new FLY / RKLB / SPCX deals (US gov, intl gov, commercial)?  
+- [ ] Skim `data/robotaxi_watch.md` — any new Tesla robotaxi city / approval / fleet / ridership-revenue?  
 
 **Annually**  
 - [ ] **Fid + RH** (+ private) SpaceX vs **25–3,000** / more if possible  
@@ -484,9 +485,14 @@ Reply with numbers/choices so drafts can lock:
 
 ---
 
-## 9. Standing watch — FLY · RKLB · SPCX contracts (global · all allowed sources)
+## 9. Standing watches (shared cadence)
 
-**Purpose:** Catch awards and deals that can **signal growth** for Patrick’s thesis (SpaceX orbital / Mars-lunar, other rockets, Firefly conviction) without treating headlines as auto-trades.
+**Cadence (both watches):** Agent timer weekdays ~**9:00 ET** and ~**16:00 ET**.  
+**Trade link:** **Informational only** unless Patrick later adds an explicit trigger. Do not auto-trade on headlines.
+
+### 9.1 FLY · RKLB · SPCX contracts (global · all allowed sources)
+
+**Purpose:** Catch awards and deals that can **signal growth** for Patrick’s space thesis (SpaceX orbital / Mars-lunar, other rockets, Firefly conviction).
 
 | Item | Rule |
 |------|------|
@@ -494,9 +500,19 @@ Reply with numbers/choices so drafts can lock:
 | **Scope** | **All contracts they are allowed to accept** — US gov, **non-US / Europe / worldwide gov**, and **private / commercial** |
 | **What to track** | New **announcements**, **award values**, **counterparties** (agency or company), **mission / capability**, strategic significance |
 | **Live log + baseline** | `data/contract_watch.md` — append new rows; do **not** re-alert baseline |
-| **Cadence** | Agent timer: weekdays ~**9:00 ET** and ~**16:00 ET** (global IR / gov / commercial sweep) |
-| **On break** | Report **company · value · counterparty · mission · thesis significance**; log in contract_watch |
-| **Trade link** | **Informational only** unless Patrick later adds an explicit trigger here |
+| **On break** | Report **company · value · counterparty · mission · thesis significance** |
+
+### 9.2 Tesla (`TSLA`) autonomous robotaxi expansion
+
+**Purpose:** Track where robotaxi is **released / approved to operate** — **Europe** and **any country or city worldwide** — as a signal for Tesla’s autonomy / growth thesis (feeds judgment on draft §5; does not auto-buy).
+
+| Item | Rule |
+|------|------|
+| **What to track** | Location; **regulatory approval**; launch dates; **fleet size**; **ridership / revenue** when disclosed |
+| **Geography** | Europe priority + all other markets; city-level when available |
+| **Live log + baseline** | `data/robotaxi_watch.md` — append new rows; do **not** re-alert baseline |
+| **On break** | Report **location · approval status · fleet/ridership-revenue if known · thesis significance** |
+| **Do not confuse** | Supervised FSD / Assisted Driving ≠ unsupervised robotaxi (log supervised EU wins as **enablers** only) |
 
 ---
 
@@ -514,4 +530,5 @@ Reply with numbers/choices so drafts can lock:
 - **v1.9** — **DRAFT** Tesla RH satellite entry (§5): small starter, drip above $280, $280 Q1 reserve — **not locked**.  
 - **v1.10** — Standing **FLY / RKLB / SPCX** contract watch (`data/contract_watch.md` + §9).  
 - **v1.11** — Contract watch scope = **global all-sources** (US + intl gov + commercial/private); twice-daily ET sweeps.  
+- **v1.12** — Standing **Tesla robotaxi** expansion watch (`data/robotaxi_watch.md` + §9.2) on the **same** twice-daily cycle.  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

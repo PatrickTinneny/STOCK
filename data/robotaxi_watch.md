@@ -1,0 +1,89 @@
+# Standing watch — Tesla (`TSLA`) autonomous robotaxi expansion
+
+**Tied to:** `data/trading_system.md` §9.2 (draft TSLA satellite §5 + robotaxi growth thesis)  
+**Status:** Active standing watch  
+**Started / scope locked:** Dec 12, 2026 (America/New_York)  
+**Cadence:** Same twice-daily sweep as space contracts — weekdays ~**9:00 ET** and ~**16:00 ET**
+
+## Scope — what counts
+
+Track **where Tesla’s autonomous robotaxi service has been released, approved, or announced to operate** — **Europe first priority**, then **any country / city worldwide**.
+
+| Track | Detail |
+|-------|--------|
+| **Geography** | City + country/region (EU member states, UK, Asia, Middle East, LatAm, etc.) |
+| **Approval status** | Regulatory permit, type approval, city/state ops license, pilot vs commercial, supervised vs unsupervised |
+| **Launch / go-live** | Announced date, soft launch, public open |
+| **Fleet** | Vehicle type (Model Y / Cybercab / other), disclosed or credible tracked counts |
+| **Demand / economics** | Ridership, trips, utilization, fares, **revenue** if Tesla or credible third parties disclose |
+| **Significance** | How it advances Tesla’s robotaxi / autonomy growth thesis (scale, margin, geography unlock) |
+
+**In scope:** Unsupervised or paid robotaxi / Cybercab network launches; material regulatory green lights for **driverless** taxi ops; European (or other intl) first commercial cities.
+
+**Related but separate (log only if material to robotaxi path):** FSD / Assisted Driving **supervised** approvals (esp. EU) — note as **enabler**, not as robotaxi launch. Do **not** equate Level-2 assisted driving with robotaxi.
+
+**Out of scope noise:** Stock price alone, generic FSD marketing without geo/approval change, competitor Waymo news unless it directly changes Tesla’s approval timeline in the same market.
+
+## How this watch works
+
+1. Same weekday timer as `data/contract_watch.md`.  
+2. On a **new** item not in Baseline/Log: report **location · approval status · launch/fleet/ridership-revenue if known · thesis significance**.  
+3. Append dated Log row. No duplicate alerts.  
+4. **Informational** — does not auto-trigger the §5 TSLA draft unless Patrick later links them.
+
+## Sources to check (each sweep)
+
+| Bucket | Primary |
+|--------|---------|
+| Tesla | ir.tesla.com · Tesla app / Robotaxi product pages · company X / press |
+| US | TxDMV AV registry · CA DMV · NHTSA · city transport boards |
+| Europe | RDW / national type-approval bodies · UNECE / EU AV rules · Germany / France / UK / Spain AV frameworks · Tesla Assisted Driving national rollouts (enabler only) |
+| Press / trackers | Electrek · Teslarati · Reuters / Bloomberg · RobotaxiTracker (fleet/trip proxies — label as unofficial) |
+
+## Baseline (as of Dec 12, 2026) — do not re-alert
+
+### Operating / released (paid robotaxi network)
+
+| Location | Status | Notes (fleet / ridership / revenue) |
+|----------|--------|-------------------------------------|
+| **Austin, TX (US)** | Live unsupervised robotaxi; **Cybercab** public rides from ~Sep 2026; Model Y also in network | Tesla claimed **300+ Cybercabs** serving Austin ~1 month after Cybercab public launch (Oct 2026). Community trackers later showed larger Texas Cybercab / total Tesla robotaxi counts — treat as **unofficial**. Median Austin fares ~$10–$13 (tracker). **No Tesla-disclosed robotaxi revenue line** in baseline. |
+| **Dallas, Houston, Miami, Orlando, Tampa (US)** | Reported live in multi-city expansion (2026) | Confirm any **new** city beyond this list on sweeps. |
+| **San Francisco Bay Area (US)** | Service present; often with **employee / safety rider** (supervised-style ops vs fully unsupervised) | Do not treat as equal to Austin unsupervised Cybercab until Tesla/regulators say otherwise. |
+
+### Coming soon / announced (US — watch for go-live)
+
+| Location | Status |
+|----------|--------|
+| Las Vegas, Jacksonville, Phoenix, San Antonio (US) | Cited as **coming soon** in late-2026 coverage — **not** baseline “released” until go-live confirmed |
+
+### Europe & rest of world — robotaxi
+
+| Region | Robotaxi status | Related enabler |
+|--------|-----------------|-----------------|
+| **Europe (all cities)** | **No commercial Tesla robotaxi city announced or operating** as of Dec 12, 2026 | **Tesla Assisted Driving / FSD Supervised** rolling via Dutch RDW provisional type approval (Apr 2026) + national recognition (e.g. Baltics, Denmark, Belgium, Slovenia, Czechia, Croatia, Slovakia, Latvia by Oct 2026). Larger markets (DE/FR/IT) and EU-wide vote still outstanding in coverage. **Small-series L4 type-approval cap (~1,500/yr)** remains a scale constraint for Cybercab until rules change. |
+| **App downloadability** | Robotaxi **app** available in many EU/global stores | **Rides still US-only** — app ≠ service launch |
+| **Other countries** | No confirmed non-US commercial Tesla robotaxi city in baseline | Watch Asia, Middle East, LatAm, Australia, etc. |
+
+### Regulatory overhang (do not re-alert unless status changes)
+
+| Item | Status |
+|------|--------|
+| NHTSA Cybercab FMVSS / certification audit | Open/active in Sep–Oct 2026 coverage — alert only on **resolution**, new findings, or ops impact |
+| Texas AV authorization | Tesla Robotaxi LLC authorized (2026) — enables TX ops without per-model TxDMV approval |
+
+## Log (new alerts after baseline)
+
+| Alerted (ET) | Location (city/country) | Approval / ops status | Launch date | Fleet | Ridership / revenue | Significance | Source |
+|--------------|-------------------------|-----------------------|-------------|-------|---------------------|--------------|--------|
+| *(none yet — watch started)* | | | | | | | |
+
+## Alert template
+
+**Robotaxi alert — TSLA**  
+- **Location:**  
+- **Approval / ops status:** (approved / piloting / public unsupervised / supervised rider / blocked)  
+- **Launch / effective date:**  
+- **Fleet:** (type + size if known)  
+- **Ridership / revenue:** (or “not disclosed”)  
+- **Why it matters for Tesla growth thesis:**  
+- **Source / date:**  

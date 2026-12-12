@@ -22,11 +22,21 @@ Two brokers, two playbooks. Never blend them.
 
 ## Fidelity Rollover IRA ($232,034.12)
 
-1. Do not sell to “fix” underwater marks
+1. Do not sell stock to “fix” underwater marks
 2. Starve losers of new cash: APLD, STDN, XE, KTOS
 3. When cash appears, feed: NVDA, AVGO (scale), SPCX on dips, CRWD
 4. SPCX + WDC ≈ 56% of longs — these *are* the portfolio
-5. List short options (~$38k gap vs long stock sum) and manage them
+5. **Covered-call LEAPS are live (Jan 19 2029, ~769 DTE)** — they explained the ~$39.6k gap:
+
+| Package | Covered | Short call | Strategy value | Strategy P&L |
+|---------|---------|------------|----------------|--------------|
+| APLD | 200 | −2 × $27C | $1,413 | −$2,880 (−67%) |
+| CRWD | 100 | −1 × $270C | $15,405 | −$4,068 (−21%) |
+| SPCX | 100 | −1 × $150C | $9,676 | −$1,076 (−10%) |
+| SPCX | 100 | −1 × $165C | $10,221 | −$1,076 (−10%) |
+| WDC | 200 | −2 × $380C | $38,658 | −$34,679 (−47%) |
+
+6. **Options rules for this IRA:** do not sell new long-dated calls against NVDA / uncapped SPCX / AVGO. Buying back shorts needs cash you don’t have ($0.97) — so no new LEAPS until dry powder exists. Uncovered SPCX (~357 sh) and WDC (~31 sh) keep some uncapped upside.
 
 ## Cross-book edge
 

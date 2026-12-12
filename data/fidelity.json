@@ -7,11 +7,12 @@
       "Only buy; do not sell for short-term P&L",
       "Favor long-term compounding over tactical trims",
       "Keep this book separate from Robinhood idea-testing",
-      "Update holdings when Patrick sends fund amount / position screenshots"
+      "Update holdings when Patrick sends fund amount / position screenshots",
+      "Do not open new long-dated covered calls that cap core compounders"
     ]
   },
   "updated": "2026-12-12",
-  "source": "Patrick Fidelity Rollover IRA screenshots — Balances + Positions, Dec 12, 2026 (~12:53–12:54 AM ET)",
+  "source": "Patrick Fidelity Rollover IRA screenshots — Balances, Positions, Covered Calls, Dec 12, 2026 (~12:53–12:58 AM ET)",
   "status": "current",
   "disclaimer": "Snapshot only — no trade execution.",
   "account": {
@@ -43,9 +44,78 @@
     {"ticker": "WDC", "shares": 231.444, "avg_cost": 470.97, "price": 303.89, "market_value": 70333.52, "day_pnl": 1654.82, "day_pnl_pct": 2.41},
     {"ticker": "XE", "shares": 25, "avg_cost": 18.96, "price": 7.77, "market_value": 194.25, "day_pnl": 5.5, "day_pnl_pct": 2.91}
   ],
+  "covered_calls": [
+    {
+      "ticker": "APLD",
+      "shares_covered": 200,
+      "contract": "APLD JAN 19 2029 $27 CALL",
+      "expiry": "2029-01-19",
+      "strike": 27,
+      "qty": -2,
+      "dte": 769,
+      "strategy_market_value": 1413.0,
+      "strategy_total_pnl": -2880.35,
+      "strategy_total_pnl_pct": -67.09,
+      "implied_short_mark": -720.0
+    },
+    {
+      "ticker": "CRWD",
+      "shares_covered": 100,
+      "contract": "CRWD JAN 19 2029 $270 CALL",
+      "expiry": "2029-01-19",
+      "strike": 270,
+      "qty": -1,
+      "dte": 769,
+      "strategy_market_value": 15405.0,
+      "strategy_total_pnl": -4067.82,
+      "strategy_total_pnl_pct": -20.89,
+      "implied_short_mark": -7735.0
+    },
+    {
+      "ticker": "SPCX",
+      "shares_covered": 100,
+      "contract": "SPCX JAN 19 2029 $150 CALL",
+      "expiry": "2029-01-19",
+      "strike": 150,
+      "qty": -1,
+      "dte": 769,
+      "strategy_market_value": 9676.0,
+      "strategy_total_pnl": -1075.57,
+      "strategy_total_pnl_pct": -10.0,
+      "implied_short_mark": -4800.0
+    },
+    {
+      "ticker": "SPCX",
+      "shares_covered": 100,
+      "contract": "SPCX JAN 19 2029 $165 CALL",
+      "expiry": "2029-01-19",
+      "strike": 165,
+      "qty": -1,
+      "dte": 769,
+      "strategy_market_value": 10221.0,
+      "strategy_total_pnl": -1075.56,
+      "strategy_total_pnl_pct": -9.52,
+      "implied_short_mark": -4255.0
+    },
+    {
+      "ticker": "WDC",
+      "shares_covered": 200,
+      "contract": "WDC JAN 19 2029 $380 CALL",
+      "expiry": "2029-01-19",
+      "strike": 380,
+      "qty": -2,
+      "dte": 769,
+      "strategy_market_value": 38658.0,
+      "strategy_total_pnl": -34678.51,
+      "strategy_total_pnl_pct": -47.29,
+      "implied_short_mark": -22120.0
+    }
+  ],
   "notes": [
     "Rollover IRA total account value $232,034.12 (fund amount).",
-    "Listed long stock market values sum ~$270.6k; account investments show $232,033.15 — gap ~$38.6k is likely short options / other liabilities not in these position screenshots.",
+    "Covered-call LEAPS (Jan 19 2029) explain the gap: long stocks ~$270.6k minus ~$39.6k short-call marks ≈ account investments.",
+    "Covered: APLD 200/200, CRWD 100/100, SPCX 200/556.959, WDC 200/231.444. Uncovered remainder of SPCX (~357) and WDC (~31) keep uncapped upside.",
+    "WDC covered package is the largest strategy loss (−$34.7k / −47%).",
     "Keep separate from Robinhood (data/robinhood.json)."
   ]
 }

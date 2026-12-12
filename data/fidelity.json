@@ -1,0 +1,28 @@
+{
+  "broker": "Fidelity",
+  "strategy": {
+    "name": "long_term_growth",
+    "summary": "Long-term growth account. Buy and hold — do not sell for short-term trading. Robinhood tests inform what to buy here, not when to flip.",
+    "rules": [
+      "Only buy; do not sell for short-term P&L",
+      "Favor long-term compounding over tactical trims",
+      "Keep this book separate from Robinhood idea-testing",
+      "Update holdings when Patrick sends fund amount / position screenshots"
+    ]
+  },
+  "updated": null,
+  "source": null,
+  "status": "awaiting_fund_amount",
+  "disclaimer": "Snapshot only — no trade execution. Current fund amount / positions not yet provided for this refresh.",
+  "account": {
+    "role": "long-term / buy-and-hold",
+    "fund_amount": null,
+    "cash_core": null,
+    "approx_net_positions": null
+  },
+  "positions": [],
+  "notes": [
+    "Patrick will send Fidelity fund amount next.",
+    "Do not mix with Robinhood positions or strategy."
+  ]
+}

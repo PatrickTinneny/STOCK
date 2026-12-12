@@ -1,4 +1,4 @@
-# Patrick Trading System v1.9 — FLY · NVDA · SPCX (+ draft TSLA)
+# Patrick Trading System v1.11 — FLY · NVDA · SPCX (+ draft TSLA)
 
 **As of:** Dec 12, 2026  
 **Not investment advice.** Written rules only — no gut overrides.  
@@ -473,6 +473,7 @@ Reply with numbers/choices so drafts can lock:
 - [ ] FLY→SPCX same-account only; RH SPCX earmark not spent as lifestyle  
 - [ ] WDC ignored unless self-funded IRA plan  
 - [ ] ≤ one RH SPCX swing thesis; no overnight orders  
+- [ ] Skim `data/contract_watch.md` log — any new FLY / RKLB / SPCX deals (US gov, intl gov, commercial) since last week?  
 
 **Annually**  
 - [ ] **Fid + RH** (+ private) SpaceX vs **25–3,000** / more if possible  
@@ -483,7 +484,23 @@ Reply with numbers/choices so drafts can lock:
 
 ---
 
-## 9. Versioning
+## 9. Standing watch — FLY · RKLB · SPCX contracts (global · all allowed sources)
+
+**Purpose:** Catch awards and deals that can **signal growth** for Patrick’s thesis (SpaceX orbital / Mars-lunar, other rockets, Firefly conviction) without treating headlines as auto-trades.
+
+| Item | Rule |
+|------|------|
+| **Tickers / names** | Firefly (`FLY`) · Rocket Lab (`RKLB`) · SpaceX (`SPCX`) |
+| **Scope** | **All contracts they are allowed to accept** — US gov, **non-US / Europe / worldwide gov**, and **private / commercial** |
+| **What to track** | New **announcements**, **award values**, **counterparties** (agency or company), **mission / capability**, strategic significance |
+| **Live log + baseline** | `data/contract_watch.md` — append new rows; do **not** re-alert baseline |
+| **Cadence** | Agent timer: weekdays ~**9:00 ET** and ~**16:00 ET** (global IR / gov / commercial sweep) |
+| **On break** | Report **company · value · counterparty · mission · thesis significance**; log in contract_watch |
+| **Trade link** | **Informational only** unless Patrick later adds an explicit trigger here |
+
+---
+
+## 10. Versioning
 
 - **v1** — initial system + hours.  
 - **v1.1** — broker session split: RH = pre/RTH/AH; Fidelity = RTH only.  
@@ -495,4 +512,6 @@ Reply with numbers/choices so drafts can lock:
 - **v1.7** — Account structure: IRA vault vs RH spend/trade + SPCX wealth; combined scoreboard.  
 - **v1.8** — Funding pipes: IRA self-fund vs RH ≥$800/mo + lump sums.  
 - **v1.9** — **DRAFT** Tesla RH satellite entry (§5): small starter, drip above $280, $280 Q1 reserve — **not locked**.  
+- **v1.10** — Standing **FLY / RKLB / SPCX** contract watch (`data/contract_watch.md` + §9).  
+- **v1.11** — Contract watch scope = **global all-sources** (US + intl gov + commercial/private); twice-daily ET sweeps.  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

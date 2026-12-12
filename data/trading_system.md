@@ -1,4 +1,4 @@
-# Patrick Trading System v1.8 — FLY · NVDA · SPCX
+# Patrick Trading System v1.9 — FLY · NVDA · SPCX (+ draft TSLA)
 
 **As of:** Dec 12, 2026  
 **Not investment advice.** Written rules only — no gut overrides.  
@@ -338,7 +338,74 @@ Assume Fid IRA SPCX = **557**, RH sleeve = **200**, SEA = $145. Combined = 757; 
 
 ---
 
-## 5. Western Digital short calls — fit vs conflict
+## 5. DRAFT — Tesla (TSLA) satellite entry (Patrick to confirm)
+
+**Status:** **Draft only — not locked.** React with yes / change numbers / reject.  
+**Research anchors (Dec 11, 2026):** spot ~**$349** · wait level **$280** (Q1 2027) · Street mean PT ~**$415** · 52w low ~**$297** · trailing P/E ~**383×**.  
+**Role:** **Not a fourth core.** Satellite sleeve on **Robinhood only**. Cores remain **FLY / NVDA / SPCX**. Generational SpaceX plan stays primary.
+
+### 5.1 Account + clock
+
+| Item | Rule |
+|------|------|
+| **Account** | **Robinhood only** (Fidelity IRA **cannot** take new contributions — no IRA TSLA adds from outside cash) |
+| **Order windows** | RH **pre / RTH / AH** (4:00 AM–8:00 PM ET). Prefer RTH; limits OK in extended. **No overnight** |
+| **Funding** | From RH **≥ $800/mo** and optional slice of lump sums — **after** SPCX wealth earmark for that month is set. Never sell **SPCX** through the **combined 135** floor to buy TSLA. Never sell **NVDA** at **≤ $129** to buy TSLA |
+
+### 5.2 Starter size (small)
+
+| Piece | Draft number | Notes |
+|-------|--------------|-------|
+| **Starter buy** | **25% of one month’s RH contribution** = **$200** (if monthly = $800) | ≈ **0.5–0.6 sh** at ~$349 — or round to **1 sh (~$349)** if Patrick prefers a whole share once |
+| **Alt (slightly larger)** | **50% of one month** = **$400** | Still small vs ~$60k RH book |
+| **Hard cap on starter** | ≤ **$400** or **1 share**, whichever Patrick picks when locking | Keep “start slowly” real |
+
+**Draft recommendation to react to:** place **one** starter = **$200** (or **1 share**) on Robinhood in RTH/AH with a limit near last — **only if** that month’s SPCX earmark is already funded or skipped in writing.
+
+### 5.3 Tranche schedule while TSLA stays **above $280**
+
+Window: now through **end of Q1 2027** (Mar 31, 2027), while last ≤ not relevant for “above $280” path.
+
+| When | Action | Size |
+|------|--------|------|
+| **Starter** | One fill (§5.2) | $200 or 1 sh |
+| **Each calendar month** (after RH $800 lands) | Optional add **if** TSLA RTH close is **> $280** and **≤ $400** (don’t chase melt-ups) | **$200** (25% of monthly) into TSLA **or** skip and put 100% monthly to SPCX/cash |
+| **Pause adds** | If TSLA RTH close **> $400** | No new TSLA buys until back ≤ $400 or Patrick rewrites |
+| **Pause adds** | If RH needs cash for **SPCX rebuy / FLY→SPCX** same month | Cores win — skip TSLA tranche |
+| **Max satellite weight** | TSLA ≤ **5% of RH equity** until draft is locked as a larger sleeve | Soft cap |
+
+**Reserved capital for the $280 event** (do not spend on lifestyle): park **$1,600** (**= 2 × monthly $800**) in RH cash labeled **“TSLA-280”**. Build it from the **75%** of monthly not used in the $200 TSLA drip (or from a slice of Christmas / Camp Lejeune **only after** SPCX legacy earmark).
+
+### 5.4 Trigger if TSLA reaches **$280** in Q1 2027
+
+| Trigger | Action |
+|---------|--------|
+| **RTH print ≤ $280** (or limit fill at $280) | Deploy **all** of the **TSLA-280** reserve (**$1,600** draft) via **limit ≤ $280** on Robinhood (RTH preferred; AH/pre OK) |
+| **Gap through $280** | Buy at next open with limit ≤ **$285** once; if no fill in 2 sessions, rewrite — don’t chase |
+| **Never hits $280 by Mar 31, 2027** | Release **TSLA-280** reserve → default to **RH SPCX wealth** (legacy) unless Patrick extends the wait in writing |
+| **After $280 fill** | Stop the monthly $200 drip for 30 days; then resume only under §5.3 caps |
+
+### 5.5 Fit with three cores + floors
+
+| Constraint | How the draft respects it |
+|------------|---------------------------|
+| **Cores = FLY / NVDA / SPCX** | TSLA is **satellite** — never outranks SPCX monthly earmark or IRA FLY→SPCX |
+| **SPCX combined ≥ 135** | **No SPCX sells** to fund TSLA. Combined floor untouched |
+| **NVDA sell only > $129** | **No NVDA sells ≤ $129** to fund TSLA. Prefer deposits |
+| **IRA** | **No** TSLA buys in Fidelity from new cash (none allowed) |
+| **30-year SpaceX goal** | Monthly RH cash priority: **SPCX first**, TSLA drip second, spending last |
+
+### 5.6 React checklist (Patrick)
+
+- [ ] Starter **$200** vs **1 share (~$349)** vs reject starters entirely  
+- [ ] Monthly drip **$200** while $280 &lt; price ≤ $400 — OK?  
+- [ ] **TSLA-280** reserve **$1,600** — OK size / build pace?  
+- [ ] Soft cap **5% RH** — OK?  
+- [ ] If $280 never prints by Mar 31 → send reserve to **SPCX** — OK?  
+
+---
+
+## 6. Western Digital short calls — fit vs conflict
 
 ### Conflicts with this system
 
@@ -359,9 +426,9 @@ Assume Fid IRA SPCX = **557**, RH sleeve = **200**, SEA = $145. Combined = 757; 
 
 ---
 
-## 6. Needs Patrick’s input (blockers)
+## 7. Needs Patrick’s input (blockers)
 
-Reply with numbers/choices so v1.1 can lock:
+Reply with numbers/choices so drafts can lock:
 
 1. **Confirm:** SPCX price swings **Robinhood-only** (recommended) — Fidelity SPCX still no swing sells; FLY→SPCX rotation is separate and approved.  
 2. **Floors (locked):** SPCX **135 combined (Fid IRA + RH)**; NVDA **$129** either account. Soft prefs: IRA SPCX 350 / NVDA 150 sh / IRA FLY 1000 (yields to §3.4).  
@@ -370,11 +437,12 @@ Reply with numbers/choices so v1.1 can lock:
 5. **Private SpaceX:** Any shares **outside** brokerage `SPCX`? If yes: lot size, broker/platform, next tender/secondary window.  
 6. **RH cash plan:** Confirm **≥ $800/mo** auto; earmark Camp Lejeune / ~$20k Christmas for RH SPCX when they land? Sell noise + decide INTC? (NVDA sells only **> $129**.)  
 7. **WDC:** Hold shorts until expiry, or buy-to-close only after IRA self-funds enough (sales/premiums) + buffer?  
-8. **FLY→SPCX:** Patrick **will** do it — confirm first IRA size (30% / 50% / 70% of Fid FLY).
+8. **FLY→SPCX:** Patrick **will** do it — confirm first IRA size (30% / 50% / 70% of Fid FLY).  
+9. **TSLA draft (§5):** starter $200 vs 1 sh; monthly $200 drip; $1,600 TSLA-280 reserve; 5% RH cap; unused reserve → SPCX — accept / edit / reject?
 
 ---
 
-## 7. Daily checklist (no gut)
+## 8. Daily checklist (no gut)
 
 **Before any order**  
 - [ ] Which **account** — **Fidelity IRA** or **Robinhood**?  
@@ -415,7 +483,7 @@ Reply with numbers/choices so v1.1 can lock:
 
 ---
 
-## 8. Versioning
+## 9. Versioning
 
 - **v1** — initial system + hours.  
 - **v1.1** — broker session split: RH = pre/RTH/AH; Fidelity = RTH only.  
@@ -425,5 +493,6 @@ Reply with numbers/choices so v1.1 can lock:
 - **v1.5** — 30-year SpaceX accumulation band (25–3,000 sh, more if possible).  
 - **v1.6** — Generational purpose: three grandchildren; transfer at age **30**.  
 - **v1.7** — Account structure: IRA vault vs RH spend/trade + SPCX wealth; combined scoreboard.  
-- **v1.8** — **Funding pipes:** IRA = **no contributions** (FLY/other sales + covered-call premiums); RH = **≥ $800/mo** + Camp Lejeune + ~$20k Christmas — cores + 30-year plan reflect this.  
+- **v1.8** — Funding pipes: IRA self-fund vs RH ≥$800/mo + lump sums.  
+- **v1.9** — **DRAFT** Tesla RH satellite entry (§5): small starter, drip above $280, $280 Q1 reserve — **not locked**.  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

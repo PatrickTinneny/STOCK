@@ -1,0 +1,63 @@
+name: SpaceX Form 144 Alerts
+
+on:
+  schedule:
+    # Every 15 minutes — catch new EDGAR Form 144s quickly
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "form144_monitor.py"
+      - "notify.py"
+      - "config.json"
+      - ".github/workflows/form144-alerts.yml"
+
+concurrency:
+  group: spacex-form144-alerts
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore Form 144 state cache
+        uses: actions/cache@v4
+        with:
+          path: form144_state.json
+          key: form144-state-${{ github.run_id }}
+          restore-keys: |
+            form144-state-
+
+      - name: Run Form 144 monitor
+        env:
+          TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
+          TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
+          TWILIO_PHONE_NUMBER: ${{ secrets.TWILIO_PHONE_NUMBER }}
+          ALERT_PHONE_NUMBER: ${{ secrets.ALERT_PHONE_NUMBER }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SMS_GATEWAY: ${{ secrets.SMS_GATEWAY }}
+        run: python form144_monitor.py
+
+      - name: Upload state artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: form144-state
+          path: form144_state.json
+          if-no-files-found: ignore
+          retention-days: 30

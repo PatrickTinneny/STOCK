@@ -18,6 +18,27 @@ python dip_alert.py -t AAPL --reference 200 --drop-percent 5 --dry-run
 ```
 
 
+## SpaceX Form 144 monitor
+
+`form144_monitor.py` watches SEC EDGAR for **Form 144** filings on
+**Space Exploration Technologies Corp.** (CIK `0001181412`, ticker SPCX).
+
+**When Patrick gets pinged**
+- **Only substantial filings:** **100,000+ shares** or **$1M+** estimated value
+  (minor/routine Form 144s stay silent)
+- Downside-pressure note: executive/director role, cluster/repeat filings, size vs prior
+- Action-needed note: e.g. review position exposure, consider a Rule 10b5-1 plan,
+  check disclosure obligations — with a plain **what** and **why**
+
+Runs every **15 minutes** via `.github/workflows/form144-alerts.yml` (plus agent timer).
+Informational public-filing monitor only — **not trading advice**.
+
+```bash
+python form144_monitor.py          # alert on newly seen filings
+python form144_monitor.py --dry-run
+python form144_monitor.py --force  # re-alert even if already seen
+```
+
 ## What you need to do (3 steps)
 
 ### Step 1: Push this code to GitHub

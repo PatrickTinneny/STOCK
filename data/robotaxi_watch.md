@@ -48,13 +48,15 @@ Track **where Tesla’s autonomous robotaxi service has been released, approved,
 |----------|--------|-------------------------------------|
 | **Austin, TX (US)** | Live unsupervised robotaxi; **Cybercab** public rides from ~Sep 2026; Model Y also in network | Tesla claimed **300+ Cybercabs** serving Austin ~1 month after Cybercab public launch (Oct 2026). Community trackers later showed larger Texas Cybercab / total Tesla robotaxi counts — treat as **unofficial**. Median Austin fares ~$10–$13 (tracker). **No Tesla-disclosed robotaxi revenue line** in baseline. |
 | **Dallas, Houston, Miami, Orlando, Tampa (US)** | Reported live in multi-city expansion (2026) | Confirm any **new** city beyond this list on sweeps. |
+| **Fort Worth, TX (US)** | Unsupervised public Robotaxi live **2026-11-02** (~143 sq mi) — first logged on 2026-12-14 sweep | Was missing from initial baseline operating list |
+| **San Antonio, TX (US)** | Unsupervised public Robotaxi live **2026-11-09** (~274 sq mi at launch) — first logged on 2026-12-14 sweep | Had been “coming soon” in baseline |
 | **San Francisco Bay Area (US)** | Service present; often with **employee / safety rider** (supervised-style ops vs fully unsupervised) | Do not treat as equal to Austin unsupervised Cybercab until Tesla/regulators say otherwise. |
 
 ### Coming soon / announced (US — watch for go-live)
 
 | Location | Status |
 |----------|--------|
-| Las Vegas, Jacksonville, Phoenix, San Antonio (US) | Cited as **coming soon** in late-2026 coverage — **not** baseline “released” until go-live confirmed |
+| Las Vegas, Jacksonville, Phoenix (US) | Cited as **coming soon** in late-2026 coverage — **not** “released” until go-live confirmed |
 
 ### Europe & rest of world — robotaxi
 
@@ -75,7 +77,9 @@ Track **where Tesla’s autonomous robotaxi service has been released, approved,
 
 | Alerted (ET) | Location (city/country) | Approval / ops status | Launch date | Fleet | Ridership / revenue | Significance | Source |
 |--------------|-------------------------|-----------------------|-------------|-------|---------------------|--------------|--------|
-| *(none yet — watch started)* | | | | | | | |
+| 2026-12-14 ~9:00 (catch-up) | **Fort Worth, TX** | Public **unsupervised** Robotaxi | 2026-11-02 | Not disclosed | Not disclosed | New TX metro; ~143 sq mi unsupervised | Not a Tesla App / local press |
+| 2026-12-14 ~9:00 (catch-up) | **San Antonio, TX** | Public **unsupervised** Robotaxi | 2026-11-09 | Not disclosed | Sample trip ~$16 (KSAT) | Largest launch geofence (~274 sq mi); was baseline “coming soon” | Not a Tesla App / KSAT |
+| 2026-12-14 ~9:00 (catch-up) | **Miami, FL** | **Cybercab** rides opened (beyond Model Y robotaxi already live) | 2026-12-10 | Not disclosed | Not disclosed | Purpose-built Cybercab expands beyond Austin | AVwhere / @robotaxi Dec 9–10 |
 
 ## Alert template
 

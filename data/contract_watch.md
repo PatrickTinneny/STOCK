@@ -62,7 +62,8 @@ Track **new** announcements and material modifications for:
 
 | Alerted (ET) | Co. | Value | Counterparty | Type (US gov / intl gov / commercial) | Mission / capability | Significance | Source |
 |--------------|-----|-------|--------------|----------------------------------------|----------------------|--------------|--------|
-| *(none yet — watch started; scope expanded to global all-sources)* | | | | | | | |
+| 2026-12-14 ~9:00 | RKLB | **$591M** (+ ~**$1B** options) | **Viasat** (prime) for **Equatys** (Viasat + Space42) | commercial | Design/build **160 Flatellite** buses + InterMission ground software for global **D2D / MSS** constellation | First **commercial constellation** Flatellite award; scales Space Systems beyond defense Flatellites; validates high-rate bus production | Rocket Lab / GlobeNewswire 2026-12-14 |
+| 2026-12-14 ~9:00 (first logged; ann. 2026-11-06) | FLY | **>$1.3B** announced (license + engines + services) | **AST SpaceMobile (ASTS)** | commercial | Propulsion IP license + **36 Miranda/Vira engines** for first three Blacklift vehicles + engineering support | Large private propulsion/IP deal — diversifies Firefly beyond NASA CLPS into commercial heavy-lift supply | Firefly/ASTS coverage + Merlin trader hub; company Q3 highlights |
 
 ## Alert template (use when reporting)
 

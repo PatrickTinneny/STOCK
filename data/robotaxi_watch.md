@@ -62,7 +62,7 @@ Track **where Tesla’s autonomous robotaxi service has been released, approved,
 
 | Region | Robotaxi status | Related enabler |
 |--------|-----------------|-----------------|
-| **Europe (all cities)** | **No commercial Tesla robotaxi city announced or operating** as of Dec 15, 2026 | **Enabler update (2026-12-15):** EU TCMV **qualified-majority vote approved** Tesla Assisted Driving (supervised L2) for EU-wide recognition of Dutch RDW approval — **not** driverless robotaxi. Commission formal adopt/publish still required before rollout (Tesla: software ready). Prior: national recognitions in ~12 countries. **Cybercab L4 / robotaxi** still needs separate type approval; small-series L4 cap (~1,500/yr) remains a scale constraint. |
+| **Europe (all cities)** | **No commercial Tesla robotaxi city announced or operating** as of Dec 16, 2026 | **Enabler (2026-12-15):** EU TCMV vote + Commission authorization → Dutch RDW says TAD (supervised L2) type approval is **valid EU-wide from Dec 15**. Still needs Official Journal publication + RDW admin amend + Tesla OTA (HW4+). **Not** driverless robotaxi/Cybercab. **Cybercab L4** still separate; small-series L4 cap (~1,500/yr) remains a constraint. |
 | **App downloadability** | Robotaxi **app** available in many EU/global stores | **Rides still US-only** — app ≠ service launch |
 | **Other countries** | No confirmed non-US commercial Tesla robotaxi city in baseline | Watch Asia, Middle East, LatAm, Australia, etc. |
 
@@ -81,6 +81,8 @@ Track **where Tesla’s autonomous robotaxi service has been released, approved,
 | 2026-12-14 ~9:00 (catch-up) | **San Antonio, TX** | Public **unsupervised** Robotaxi | 2026-11-09 | Not disclosed | Sample trip ~$16 (KSAT) | Largest launch geofence (~274 sq mi); was baseline “coming soon” | Not a Tesla App / KSAT |
 | 2026-12-14 ~9:00 (catch-up) | **Miami, FL** | **Cybercab** rides opened (beyond Model Y robotaxi already live) | 2026-12-10 | Not disclosed | Not disclosed | Purpose-built Cybercab expands beyond Austin | AVwhere / @robotaxi Dec 9–10 |
 | 2026-12-15 ~9:00 | **EU (all 27)** | **Enabler only** — TCMV vote **approves** Tesla Assisted Driving (supervised L2) EU-wide; **not** robotaxi / Cybercab ops | Vote 2026-12-15; Commission publish pending (est. early 2027 in some coverage) | N/A (customer cars HW4+) | N/A | Unlocks supervised ADAS across EU; **does not** authorize driverless taxi. Still no European robotaxi city | Reuters / Euronews / Electrek / BMV / Tesla |
+| 2026-12-16 ~9:00 | **EU (all 27)** | **Enabler status upgrade** — RDW: Commission authorized; TAD type approval **valid EU-wide from 2026-12-15**; OJ publish + OTA still ahead | Valid from 2026-12-15 (admin/OTA pending) | N/A (HW4+) | N/A | Clearer than vote-only: EU-wide supervised TAD path open; still **not** Cybercab/robotaxi | RDW 2026-12-15 explainer |
+| 2026-12-16 ~9:00 (catch-up) | **Dallas, TX** | **Cybercab** public rides (Model Y robotaxi already live) | 2026-11-19 | Not disclosed | Not disclosed | Second Cybercab city after Austin; purpose-built AV expands | InsideEVs / Teslarati / Not a Tesla App |
 
 ## Alert template
 

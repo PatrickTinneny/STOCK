@@ -45,22 +45,22 @@ Publish rhythm (their FAQ): plans after RTH close for next session; Monday’s o
 | **Dec 8–9 written plan** (post gap after **no SpaceX–Tesla merger soon**) | Multi-week shorts **reached support**; favor **buy** ~**343.84–353.18** toward **410s–420s** (3–5 weeks). Invalidation: daily settle **below 343.84** → sell signal targeting ~**297** (1–3 weeks) and ~**270.88** (1–2 months). Long-term breakout above ~**428.79** → ~**498** / **$550s** |
 | **Dec 11 daily video** (for Fri Dec 11) | Gap sell after merger-off news; tested ~**344.31** support. **Bull path:** close **above 362.45** → **378.12** then **398.12**; 3–5 week still **417.83–433.16**. **Bear path:** close **below 344.31** → **321.46** / **297.83** then **~270.88** into Q1; longer range toward ~**231** as 2027 containment if sell signal fires |
 
-### Active levels to watch for *changes* (baseline snapshot — update Log when Artac moves them)
+### Active levels to watch for *changes* (updated 2026-12-18 from his Friday plan — update Log when Artac moves them)
 
 | Role | Approx. level (his numbers) |
 |------|------------------------------|
-| Near support / short invalidation zone | **~343.84 – 344.31** (daily/weekly) |
-| Momentum reversal (buy-on-strength) | Close **above ~362.45** |
-| Multi-week recovery / resistance band | **~417.83 – 433.16** (sometimes **428.79**) |
-| Confirmed sell continuation | Below support → **~321 / ~298 / ~271** into Q1 |
-| Long-term bull breakout | Above ~**428.79** → **~$498** then **$550s** |
-| Deep “investment-grade” support (his language) | Descending channel / **~231** region into 2027 |
+| Near support / weekly bear confirmation | **~346.78 – 347.34** (weekly close below → **~269.49**) |
+| Intraday containment | **~357.94** |
+| Daily breakout confirmation | Close **above ~376.79** → **~397.30**, then **~420.17** |
+| Multi-week recovery / resistance band | **~420.17 – 435.58** (sell zone into February) |
+| Long-term bull breakout | Settlement **above ~435.58** → **~498.83** then **$550s** |
+| Deep channel support | Descending **~269.49** converging toward **~231.35** into May–June 2027 |
 
 ## Log (notable episodes / stance shifts after baseline)
 
 | Alerted (ET) | Episode date | Key points (bias · catalysts · levels) | Stance change? | Source |
 |--------------|--------------|----------------------------------------|----------------|--------|
-| *(none yet — watch started)* | | | | |
+| 2026-12-18 ~16:00 | Fri 2026-12-18 session (plan published after Thu close) | **Bias:** still two-sided multi-week — buy mid/upper **$340s**, sell **$420s**; longer-term cautious below **420.17**. Friday plan favored a short under **376.79** toward **346.78–347.34**. **Friday RTH last print ~$393.43** (4:00 p.m. ET; official SIP close not yet in the quote feed) is **above 376.79**, so his written daily short setup is invalidated and his stated path is a test of **397.30** by the end of next week. Weekly close is **well above 346.78**, so the bear confirmation toward **269.49** did **not** fire. No fundamental catalyst cited — technical only. Post-close video for Monday not up yet at this sweep. | **Partial:** daily path flipped from short-under-376.79 to upside follow-through. **No** long-term stance flip — still needs a settlement above **435.58** for the 498 / 550s path. Informational only. | wickedstocks.com TSLA Daily Analysis 12/18/2026; Wicked Stocks YouTube for Dec 18; Robinhood TSLA RTH bars |
 
 ## Alert template
 

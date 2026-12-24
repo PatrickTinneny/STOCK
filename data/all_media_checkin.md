@@ -40,4 +40,14 @@ Sweep **major media and company news** for the four names above. Capture materia
 
 | Checked (ET) | Ticker | Headline | Source | Why it matters |
 |--------------|--------|----------|--------|----------------|
-| | | | | |
+| 2026-12-24 ~9:00 AM | SPCX | Starship Flight 16 caught both the Super Heavy booster and the Ship, the first full recovery of an orbital launch system | CNBC, Dec 23, 2026; Reuters via Dawn, Dec 24, 2026 | First time both stages came back intact from one flight. Analysts framed it as progress toward reuse and lower launch cost. SpaceX has not said either vehicle will fly again |
+| 2026-12-24 ~9:00 AM | SPCX | SpaceX said it limited Starlink-based service in Ukraine to about 80 mph in October over unauthorized drone use, then lifted that limit in Ukrainian-controlled areas | The Guardian / AP, Dec 23, 2026 | Explains the October speed dispute. The limit remains in Russian-controlled areas. Distinguishes commercial Starlink from Starshield |
+| 2026-12-24 ~9:00 AM | FLY | Firefly integrated nine Solux cameras on the Elytra vehicle for Blue Ghost Mission 2, the 2027 far-side lunar mission | Firefly, Dec 22, 2026 | Mission-hardware milestone, not a new contract. Also markets Solux for commercial and government spacecraft |
+| 2026-12-24 ~9:00 AM | RKLB | Electron launched LOXSAT for Eta Space and NASA; Photon will host the nine-month cryogenic test | Rocket Lab and NASA, Dec 23, 2026 | Successful end-to-end launch and spacecraft mission. Execution of an existing NASA Tipping Point effort, not a newly announced award |
+| 2026-12-24 ~9:00 AM | RKLB | Rocket Lab completed the Iridium acquisition on Dec 17, earlier than the prior mid-2027 close target. Dec 24 coverage says Neutron is expected to replenish the constellation | Rocket Lab IR and Form 8-K, Dec 17, 2026; FlightGlobal, Dec 24, 2026 | Already closed. Adds an operating constellation and recurring satellite-service revenue. Neutron maiden flight remains NET 2027 |
+| 2026-12-24 ~9:00 AM | ASTS | AT&T, T-Mobile, and Verizon joint venture selected AST SpaceMobile as its first strategic direct-to-device satellite partner | AT&T, Verizon, and T-Mobile, Dec 21, 2026 | Agreement in principle only. Definitive agreements, launches, and regulatory approvals are still required. Commercial service targeted for 2027 |
+| 2026-12-24 ~9:00 AM | ASTS | AST notified the FCC that it is starting direct-to-cellular operations with Vodafone Spain on Vodafone’s 700 MHz spectrum | Advanced Television, Dec 23, 2026 | Regulatory step toward European service. Not a newly disclosed contract value |
+
+Left out: an AKM item dated Dec 24, 2026 about a Firefly sale for $1.5 billion. It repeats a May 2024 Bloomberg report from when Firefly was private. Firefly has since listed on Nasdaq. Not a new development.
+
+No new firm launch date for BlueBirds in this media sweep. Launch timing stays on the launch watch.

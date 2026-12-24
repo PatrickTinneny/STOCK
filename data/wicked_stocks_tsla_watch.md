@@ -1,9 +1,9 @@
 # Standing watch — Wicked Stocks daily Tesla (`TSLA`) thesis
 
-**Tied to:** `data/trading_system.md` §9.3 (feeds judgment on draft TSLA §5; separate from robotaxi watch §9.2)  
-**Status:** Active standing watch  
+**Tied to:** `data/trading_system.md` §9.3 (feeds judgment on draft TSLA §5)  
+**Status:** Removed from the active watch job on Dec 24, 2026 — do **not** sweep  
 **Started:** Dec 12, 2026 (America/New_York)  
-**Cadence:** Same twice-daily sweep as other §9 watches — weekdays ~**9:00 ET** and ~**16:00 ET**  
+**Cadence:** Off. Historical log kept; Wicked Stocks is not on the reactivated watch list.  
 **Subject:** **Wicked Stocks** (Cary Artac, Chief Technical Analyst) — how he evaluates Tesla
 
 ## Scope — what to track
@@ -18,7 +18,7 @@
 | **Notable episodes** | Surface standout shows where thesis shifts or make-or-break levels are restated |
 
 **Do not:** Treat Wicked Stocks as trade instructions for Patrick’s books. **Informational only.**  
-**Do not:** Duplicate or alter `data/contract_watch.md` or `data/robotaxi_watch.md`.
+**Do not:** Duplicate or alter `data/contract_watch.md`. Tesla robotaxi is off the active watch list.
 
 ## Sources (each sweep)
 

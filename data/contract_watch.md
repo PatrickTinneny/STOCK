@@ -1,10 +1,13 @@
-# Standing watch — FLY · RKLB · SPCX contracts (global · all allowed sources)
+# Standing watch — FLY · RKLB · SPCX · ASTS contracts (global · all allowed sources)
 
-**Tied to:** `data/trading_system.md` §9 (Patrick thesis: SpaceX orbital DC / Mars-lunar, other rockets, Firefly conviction)  
-**Status:** Active standing watch  
-**Scope (locked Dec 12, 2026):** **All contracts these companies are allowed to accept** — not US government only.  
+**Tied to:** `data/trading_system.md` §9 (Patrick thesis: SpaceX orbital DC / Mars-lunar, other rockets, Firefly conviction, AST SpaceMobile)  
+**Status:** Active standing watch (reactivated Dec 24, 2026)  
+**Scope (locked Dec 12, 2026; ASTS added Dec 24, 2026):** **All contracts these companies are allowed to accept** — not US government only.  
 **Started:** Dec 12, 2026 (America/New_York)  
-**Names:** Firefly Aerospace (`FLY`) · Rocket Lab (`RKLB`) · SpaceX (`SPCX`)
+**Names:** Firefly Aerospace (`FLY`) · Rocket Lab (`RKLB`) · SpaceX (`SPCX`) · AST SpaceMobile (`ASTS`)  
+**Active job list (Dec 24, 2026):** contracts covering SpaceX · Fly · Rocket Lab · ASTS, plus the SpaceX Form 144 monitor  
+**Removed from this job:** Tesla robotaxi watch · Wicked Stocks  
+**Separate check-in (not part of the watch list):** All Media for SpaceX · Fly · Rocket Lab · ASTS, twice a day, with at least one report before the market opens — see `data/all_media_checkin.md`
 
 ## Scope — what counts
 
@@ -23,7 +26,7 @@ Track **new** announcements and material modifications for:
 
 ## How this watch works
 
-1. Recurring agent timer (weekdays ~**9:00 ET** and ~**16:00 ET**) sweeps company IR/news **and** global government + commercial space press.  
+1. After the Dec 24, 2026 evening check, the recurring agent timer (weekdays ~**9:00 ET** and ~**16:00 ET**) sweeps company IR/news **and** global government + commercial space press.
 2. On a **new** item not already in Baseline or Log: report **company · value · counterparty · mission/capability · thesis significance** (chat; voice if call live).  
 3. Append a dated row to **Log** below. Do **not** re-alert duplicates.  
 4. **Informational for the rulebook** — not an automatic trade trigger unless Patrick later writes one.
@@ -35,9 +38,14 @@ Track **new** announcements and material modifications for:
 | FLY | fireflyspace.com/news · investors.fireflyspace.com · major wire / SEC if any |
 | RKLB | investors.rocketlabcorp.com · rocketlabcorp.com/updates · NZ / US filings as relevant |
 | SPCX | spacex.com updates · Starlink / commercial customer announcements · SSC / NASA when relevant |
+| ASTS | ast-science.com · AST SpaceMobile investor updates · SEC filings · partner / MNO press |
 | US gov cross | NASA.gov · Space Systems Command · DIU · SDA · USAspending / SAM.gov |
 | Europe / intl gov | ESA · national agencies (e.g. UKSA, CNES, DLR, ASI, JAXA, ISRO, CSA, etc.) · EU / NATO space procurement news |
 | Commercial / press | SpaceNews · Breaking Defense · Payload · Aviation Week · Reuters / Bloomberg space desks · company partner press rooms |
+
+## ASTS baseline note (Dec 24, 2026)
+
+AST SpaceMobile (`ASTS`) was added to this contract watch on Dec 24, 2026. The first reactivation check must seed currently known ASTS awards into Baseline or Log and **not** treat already-public historical deals as new alerts. After that seed, only **new** ASTS items alert.
 
 ## Baseline (already known as of Dec 12, 2026) — do not re-alert
 

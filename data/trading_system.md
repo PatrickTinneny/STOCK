@@ -488,22 +488,28 @@ Reply with numbers/choices so drafts can lock:
 
 ## 9. Standing watches (shared cadence)
 
-**Cadence (all §9 watches):** Agent timer weekdays ~**9:00 ET** and ~**16:00 ET**.  
+**Active watch list (Dec 24, 2026):** contracts covering SpaceX · Fly · Rocket Lab · ASTS, plus the SpaceX Form 144 monitor.  
+**Removed:** Tesla robotaxi · Wicked Stocks.  
+**Separate check-in:** All Media for SpaceX, Fly, Rocket Lab, and ASTS (`data/all_media_checkin.md`). This is not a watch-list item. Run it **twice a day**; at least one report must land **before the stock market opens** (before 9:30 AM ET).  
+**Reactivation sequence:** turn watches on → one check the evening of Dec 24, 2026 → then the regular schedule.  
+**Cadence after that check:** Contract watch weekdays ~**9:00 ET** and ~**16:00 ET**. All Media check-in twice a day, weekdays ~**9:00 AM ET** (before the open) and ~**4:00 PM ET**. SpaceX Form 144 stays on its existing ~15-minute monitor.  
 **Trade link:** **Informational only** unless Patrick later adds an explicit trigger. Do not auto-trade on headlines.
 
-### 9.1 FLY · RKLB · SPCX contracts (global · all allowed sources)
+### 9.1 FLY · RKLB · SPCX · ASTS contracts (global · all allowed sources)
 
-**Purpose:** Catch awards and deals that can **signal growth** for Patrick’s space thesis (SpaceX orbital / Mars-lunar, other rockets, Firefly conviction).
+**Purpose:** Catch awards and deals that can **signal growth** for Patrick’s space thesis (SpaceX orbital / Mars-lunar, other rockets, Firefly conviction, AST SpaceMobile).
 
 | Item | Rule |
 |------|------|
-| **Tickers / names** | Firefly (`FLY`) · Rocket Lab (`RKLB`) · SpaceX (`SPCX`) |
+| **Tickers / names** | Firefly (`FLY`) · Rocket Lab (`RKLB`) · SpaceX (`SPCX`) · AST SpaceMobile (`ASTS`) |
 | **Scope** | **All contracts they are allowed to accept** — US gov, **non-US / Europe / worldwide gov**, and **private / commercial** |
 | **What to track** | New **announcements**, **award values**, **counterparties** (agency or company), **mission / capability**, strategic significance |
 | **Live log + baseline** | `data/contract_watch.md` — append new rows; do **not** re-alert baseline |
 | **On break** | Report **company · value · counterparty · mission · thesis significance** |
 
-### 9.2 Tesla (`TSLA`) autonomous robotaxi expansion
+### 9.2 Tesla (`TSLA`) autonomous robotaxi expansion — removed Dec 24, 2026
+
+**Status:** Off the active watch list. Do not include robotaxi in the reactivated schedule. Historical notes stay in `data/robotaxi_watch.md`.
 
 **Purpose:** Track where robotaxi is **released / approved to operate** — **Europe** and **any country or city worldwide** — as a signal for Tesla’s autonomy / growth thesis (feeds judgment on draft §5; does not auto-buy).
 
@@ -515,7 +521,9 @@ Reply with numbers/choices so drafts can lock:
 | **On break** | Report **location · approval status · fleet/ridership-revenue if known · thesis significance** |
 | **Do not confuse** | Supervised FSD / Assisted Driving ≠ unsupervised robotaxi (log supervised EU wins as **enablers** only) |
 
-### 9.3 Wicked Stocks — daily Tesla evaluation
+### 9.3 Wicked Stocks — daily Tesla evaluation — removed Dec 24, 2026
+
+**Status:** Off the active watch list. Do not include Wicked Stocks in the reactivated schedule. Historical notes stay in `data/wicked_stocks_tsla_watch.md`.
 
 **Purpose:** Follow **Wicked Stocks** (Cary Artac) daily TSLA show for how he evaluates the stock — framework, catalysts he cites, levels, and thesis shifts (context for draft §5; **not** an order source).
 
@@ -524,7 +532,15 @@ Reply with numbers/choices so drafts can lock:
 | **What to track** | Daily key points; **valuation/framework** (his technical channel/Fib method); **catalysts** he names; **price levels** + timeframes; **stance changes** |
 | **Live log + baseline** | `data/wicked_stocks_tsla_watch.md` — append notable episodes; do **not** re-alert baseline |
 | **On break** | Report **bias · levels · catalysts · what changed vs prior stance** |
-| **Isolation** | Does **not** modify §9.1 contract watch or §9.2 robotaxi watch |
+| **Isolation** | Does **not** modify §9.1 contract watch |
+
+### 9.4 All Media check-in — SpaceX · Fly · Rocket Lab · ASTS
+
+**Status:** Separate check-in added Dec 24, 2026. Not part of the watch list.  
+**Delivery:** Twice a day. At least one report before the stock market opens (before **9:30 AM ET**). Morning ~**9:00 AM ET**, second ~**4:00 PM ET**.
+**Purpose:** Sweep major media and company news for SpaceX (`SPCX`), Firefly (`FLY`), Rocket Lab (`RKLB`), and AST SpaceMobile (`ASTS`).  
+**Log:** `data/all_media_checkin.md`  
+**On break:** Report ticker · headline · source · why it matters. Do not re-alert items already logged. Contract awards still belong on the §9.1 contract watch; this check-in covers broader media.
 
 ---
 
@@ -544,4 +560,5 @@ Reply with numbers/choices so drafts can lock:
 - **v1.11** — Contract watch scope = **global all-sources** (US + intl gov + commercial/private); twice-daily ET sweeps.  
 - **v1.12** — Standing **Tesla robotaxi** expansion watch (`data/robotaxi_watch.md` + §9.2) on the **same** twice-daily cycle.  
 - **v1.13** — Standing **Wicked Stocks** daily TSLA evaluation watch (`data/wicked_stocks_tsla_watch.md` + §9.3).  
+- **v1.14** — Dec 24, 2026: reactivated watches; added **ASTS** to the contract names; removed **Tesla robotaxi** and **Wicked Stocks** from the active list. Active list: contracts covering SpaceX, Fly, Rocket Lab, and ASTS, plus the SpaceX Form 144 monitor. Separate All Media check-in for those four names, twice a day, with at least one report before the 9:30 AM ET open.  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

@@ -491,6 +491,7 @@ Reply with numbers/choices so drafts can lock:
 **Active watch list (Dec 24, 2026):** contracts covering SpaceX · Fly · Rocket Lab · ASTS, plus the SpaceX Form 144 monitor.  
 **Removed:** Tesla robotaxi · Wicked Stocks.  
 **Separate check-in:** All Media for SpaceX, Fly, Rocket Lab, and ASTS (`data/all_media_checkin.md`). This is not a watch-list item. Run it **twice a day**; at least one report must land **before the stock market opens** (before 9:30 AM ET).  
+**Launch watch:** AST SpaceMobile BlueBird launches, including BlueBird 19, and Rocket Lab launches (`data/bluebird19_launch_watch.md`). Alert on a firm date or a material schedule change.
 **Reactivation sequence:** turn watches on → one check the evening of Dec 24, 2026 → then the regular schedule.  
 **Cadence after that check:** Contract watch weekdays ~**9:00 ET** and ~**16:00 ET**. All Media check-in twice a day, weekdays ~**9:00 AM ET** (before the open) and ~**4:00 PM ET**. SpaceX Form 144 stays on its existing ~15-minute monitor.  
 **Trade link:** **Informational only** unless Patrick later adds an explicit trigger. Do not auto-trade on headlines.
@@ -502,6 +503,7 @@ Reply with numbers/choices so drafts can lock:
 | Item | Rule |
 |------|------|
 | **Tickers / names** | Firefly (`FLY`) · Rocket Lab (`RKLB`) · SpaceX (`SPCX`) · AST SpaceMobile (`ASTS`) |
+| **Counterparties** | Also watch named U.S. and European partners and agencies in `data/contract_watch.md`, including DLA Energy, NASA, Space Force, SDA, NRO, DIU, MDA, DARPA, and Army |
 | **Scope** | **All contracts they are allowed to accept** — US gov, **non-US / Europe / worldwide gov**, and **private / commercial** |
 | **What to track** | New **announcements**, **award values**, **counterparties** (agency or company), **mission / capability**, strategic significance |
 | **Live log + baseline** | `data/contract_watch.md` — append new rows; do **not** re-alert baseline |
@@ -561,4 +563,6 @@ Reply with numbers/choices so drafts can lock:
 - **v1.12** — Standing **Tesla robotaxi** expansion watch (`data/robotaxi_watch.md` + §9.2) on the **same** twice-daily cycle.  
 - **v1.13** — Standing **Wicked Stocks** daily TSLA evaluation watch (`data/wicked_stocks_tsla_watch.md` + §9.3).  
 - **v1.14** — Dec 24, 2026: reactivated watches; added **ASTS** to the contract names; removed **Tesla robotaxi** and **Wicked Stocks** from the active list. Active list: contracts covering SpaceX, Fly, Rocket Lab, and ASTS, plus the SpaceX Form 144 monitor. Separate All Media check-in for those four names, twice a day, with at least one report before the 9:30 AM ET open.  
+- **v1.15** — Dec 24, 2026: contract watch also covers named counterparties and agencies tied to those four, including DLA Energy, Northrop Grumman, Lockheed Martin, L3Harris, Viasat, and European partners Nammo UK, SSTL, Filtronic, STMicroelectronics, and Vodafone.  
+- **v1.16** — Dec 24, 2026: launch watch covers AST SpaceMobile BlueBird launches, including BlueBird 19, and Rocket Lab launches. Rocket Lab stays on All Media, the contract watch, and the counterparty list.  
 - Change a number only by editing this file and dating the change — not mid-trade by feeling.

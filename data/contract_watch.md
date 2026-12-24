@@ -5,6 +5,7 @@
 **Scope (locked Dec 12, 2026; ASTS added Dec 24, 2026):** **All contracts these companies are allowed to accept** — not US government only.  
 **Started:** Dec 12, 2026 (America/New_York)  
 **Names:** Firefly Aerospace (`FLY`) · Rocket Lab (`RKLB`) · SpaceX (`SPCX`) · AST SpaceMobile (`ASTS`)  
+**Also watch counterparties (Dec 24, 2026):** U.S. and European companies and agencies that publicly contract with, subcontract to, or supply these four. See the counterparty list below.  
 **Active job list (Dec 24, 2026):** contracts covering SpaceX · Fly · Rocket Lab · ASTS, plus the SpaceX Form 144 monitor  
 **Removed from this job:** Tesla robotaxi watch · Wicked Stocks  
 **Separate check-in (not part of the watch list):** All Media for SpaceX · Fly · Rocket Lab · ASTS, twice a day, with at least one report before the market opens — see `data/all_media_checkin.md`
@@ -39,9 +40,56 @@ Track **new** announcements and material modifications for:
 | RKLB | investors.rocketlabcorp.com · rocketlabcorp.com/updates · NZ / US filings as relevant |
 | SPCX | spacex.com updates · Starlink / commercial customer announcements · SSC / NASA when relevant |
 | ASTS | ast-science.com · AST SpaceMobile investor updates · SEC filings · partner / MNO press |
-| US gov cross | NASA.gov · Space Systems Command · DIU · SDA · USAspending / SAM.gov |
+| US gov cross | NASA.gov · Space Systems Command · DIU · SDA · NRO · MDA · DARPA · Army · DLA Energy · USAspending / SAM.gov |
 | Europe / intl gov | ESA · national agencies (e.g. UKSA, CNES, DLR, ASI, JAXA, ISRO, CSA, etc.) · EU / NATO space procurement news |
 | Commercial / press | SpaceNews · Breaking Defense · Payload · Aviation Week · Reuters / Bloomberg space desks · company partner press rooms |
+| Named counterparties | Northrop Grumman · Lockheed Martin · L3Harris · Viasat · Blue Origin · ULA · Redwire · MDA · SSTL · Nammo UK · Filtronic · STMicroelectronics · Vodafone · QASCOM |
+
+## Counterparty watch (added Dec 24, 2026)
+
+These are **not** new core tickers. Alert when a **new** contract, subcontract, supply award, or material modification ties one of them to `FLY`, `RKLB`, `SPCX`, or `ASTS`.
+
+### Agencies named because award records or launch support show them
+
+| Agency | Why it is named |
+|--------|-----------------|
+| **NASA** | Dominant Firefly buyer; also awards SpaceX and Rocket Lab |
+| **U.S. Space Force / Air Force / SSC** | SpaceX NSSL and Rocket Lab defense awards |
+| **SDA** | Rocket Lab Tracking Layer; AST SpaceMobile SDA work; Firefly DIU/SDA deorbit design |
+| **NRO** | SpaceX national-security launch customer |
+| **DIU** | Firefly Elytra awards |
+| **MDA** (Missile Defense Agency) | Firefly and Rocket Lab appear on MDA vehicles in federal records |
+| **DARPA** | Firefly federal award history includes DARPA |
+| **U.S. Army** | Firefly award records include Army actions |
+| **DLA Energy** | Fueled Firefly’s Alpha launch for VICTUS NOX. Also check DLA support for Rocket Lab, SpaceX, and AST SpaceMobile launch campaigns. DLA is **not** a recurring prime-contract buyer for these four; watch propellant and launch-support actions, not ordinary DLA catalog buys |
+
+### U.S. contractors and partners
+
+| Company | Tied to | Why added |
+|---------|---------|-----------|
+| **Northrop Grumman** | FLY, RKLB | Exclusive Firefly Eclipse / Antares 330 partner; Rocket Lab has been a disclosed Northrop customer |
+| **Lockheed Martin** | FLY | Multi-launch agreement for up to 25 Firefly missions |
+| **L3Harris** | FLY | Multi-launch agreements for Alpha, including up to 20 launches |
+| **Viasat** | RKLB | Prime that selected Rocket Lab for Equatys buses and a Space Force PTS-G GEO bus |
+| **Blue Origin** | FLY, ASTS, SPCX | Firefly lunar rover; AST SpaceMobile New Glenn launches; NSSL peer on the same Space Force lane |
+| **ULA / United Launch Services** | SPCX | Repeated NSSL co-awardee with SpaceX |
+| **Redwire** | FLY | Supplied Blue Ghost cameras, vision processor, and floodlights |
+| **True Anomaly** | FLY | Named Firefly customer in the 2025 Form 10-K |
+| **Honeybee Robotics** | FLY | Blue Ghost Mission 1 payload partner |
+| **MDA Ltd.** | RKLB | Prime that subcontracted Rocket Lab for Globalstar spacecraft buses |
+
+### European contractors and partners
+
+| Company | Tied to | Why added |
+|---------|---------|-----------|
+| **Nammo UK** | FLY | Built the LEROS 4-ET main engine used on Blue Ghost |
+| **Surrey Satellite Technology (SSTL)** | FLY | Lunar Pathfinder, delivered by Firefly with ESA as anchor customer |
+| **QASCOM** | FLY | Navigation payload for Firefly’s Elytra / Blue Ghost path, tied to Italy’s ASI |
+| **Filtronic** | SPCX | Confirmed Starlink E-band amplifier supplier; SpaceX is a majority of its revenue |
+| **STMicroelectronics** | SPCX | Confirmed Starlink RF-chip supplier |
+| **Vodafone** | ASTS | European commercial and SatCo distribution partner |
+
+Not added: generic European primes such as Airbus or Thales Alenia, except where a specific payload on a watched mission is already public. Thales Alenia hardware on Lunar Pathfinder is logged only if a **new** award ties it to Firefly’s delivery.
 
 ## ASTS baseline note (Dec 24, 2026)
 
@@ -75,7 +123,7 @@ AST SpaceMobile (`ASTS`) was added to this contract watch on Dec 24, 2026. The f
 
 ## Alert template (use when reporting)
 
-**Contract alert — [FLY|RKLB|SPCX]**  
+**Contract alert — [FLY|RKLB|SPCX|ASTS]**  
 - **Value:**  
 - **Counterparty:** (agency or company; country if non-US)  
 - **Type:** US gov / intl gov / commercial-private  

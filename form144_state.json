@@ -1,0 +1,32 @@
+{
+  "seen_accessions": [
+    "0001950047-26-009740"
+  ],
+  "history": [
+    {
+      "accession": "0001950047-26-009740",
+      "filing_date": "2026-09-22",
+      "filer_name": "Gwynne Shotwell",
+      "shares": 342170.0,
+      "value": 51958514.5,
+      "relationships": [
+        "Director",
+        "Officer"
+      ]
+    }
+  ],
+  "last_check_utc": "2026-12-06T02:01:04.132054+00:00",
+  "alert_log": [
+    {
+      "accession": "0001950047-26-009740",
+      "sent_at": "2026-12-06T02:01:04.132043+00:00",
+      "substantial": true,
+      "impact_level": "elevated",
+      "actions": [
+        "Review SPCX / SpaceX-related position exposure",
+        "Consider whether a Rule 10b5-1 (or similar) plan is appropriate for your own trading",
+        "Check disclosure / compliance calendar"
+      ]
+    }
+  ]
+}

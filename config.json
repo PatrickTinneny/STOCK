@@ -18,5 +18,16 @@
   ],
   "news_sources": [
     "https://feeds.finance.yahoo.com/rss/2.0/headline?s={ticker}&region=US&lang=en-US"
-  ]
+  ],
+  "form144": {
+    "cik": "0001181412",
+    "issuer_name": "Space Exploration Technologies Corp.",
+    "ticker": "SPCX",
+    "alert_any_filing": false,
+    "min_shares": 100000,
+    "min_value_usd": 1000000,
+    "cluster_window_days": 14,
+    "alert_phone": "+18394328004",
+    "alert_email": "ruberbucket@gmail.com"
+  }
 }

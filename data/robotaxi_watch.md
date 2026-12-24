@@ -1,9 +1,9 @@
 # Standing watch — Tesla (`TSLA`) autonomous robotaxi expansion
 
 **Tied to:** `data/trading_system.md` §9.2 (draft TSLA satellite §5 + robotaxi growth thesis)  
-**Status:** Active standing watch  
+**Status:** Removed from the active watch job on Dec 24, 2026 — do **not** sweep  
 **Started / scope locked:** Dec 12, 2026 (America/New_York)  
-**Cadence:** Same twice-daily sweep as space contracts — weekdays ~**9:00 ET** and ~**16:00 ET**
+**Cadence:** Off. Historical log kept; Tesla robotaxi is not on the reactivated watch list.
 
 ## Scope — what counts
 

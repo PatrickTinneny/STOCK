@@ -95,6 +95,17 @@ Not added: generic European primes such as Airbus or Thales Alenia, except where
 
 AST SpaceMobile (`ASTS`) was added to this contract watch on Dec 24, 2026. The first reactivation check must seed currently known ASTS awards into Baseline or Log and **not** treat already-public historical deals as new alerts. After that seed, only **new** ASTS items alert.
 
+## ASTS baseline (seeded Dec 24, 2026) — do not re-alert
+
+| Date | Co. | Value | Counterparty | What | Thesis note |
+|------|-----|-------|--------------|------|-------------|
+| 2025-03-03 | ASTS | Not disclosed | Vodafone | Agreement to create SatCo, later named Satellite Connect Europe, to distribute SpaceMobile service to European operators | European commercial path |
+| 2025-12-18 | ASTS | Not disclosed | Satellite Connect Europe / Vodafone | Reseller agreement for exclusive SpaceMobile distribution in Europe, the UK, and certain other markets | Already in force before this watch |
+| 2026-11-04 / 2026-11-09 | ASTS | About **$100M** revenue, per the Nov 9 company update. The Nov 4 release did not state a value | U.S. Space Force, through prime STR | Additional phase of space-based sensing development (SB-AMTI) | Dual-use government work beyond commercial broadband |
+| 2026-11-06 | ASTS | Supply agreement value not disclosed. Mission-control software license **$75M**. Japan MIC support up to ¥148B (about **$1B**) is awarded to the Rakuten AST joint venture, not booked as an AST contract value | Rakuten / Rakuten AST | Joint venture to build Japan’s mid-band direct-to-device constellation. AST supplies satellites. Domestic operations targeted by end of March 2029 | Sovereign Japan constellation and satellite supply |
+| 2026-11-06 | ASTS | More than **$1.3B** | Firefly Aerospace | Engine supply, IP license, and engineering support for Blacklift. Already logged on the Firefly side | Launch independence for BlueBird deployment |
+| 2026-12-21 | ASTS | Not disclosed | AT&T, T-Mobile, and Verizon joint venture | Agreement in principle to be the JV’s first strategic direct-to-device partner. Definitive agreements are still required | Not a signed contract yet. Watch for the definitive agreement |
+
 ## Baseline (already known as of Dec 12, 2026) — do not re-alert
 
 | Date | Co. | Value | Counterparty | What | Thesis note |
@@ -120,6 +131,15 @@ AST SpaceMobile (`ASTS`) was added to this contract watch on Dec 24, 2026. The f
 |--------------|-----|-------|--------------|----------------------------------------|----------------------|--------------|--------|
 | 2026-12-14 ~9:00 | RKLB | **$591M** (+ ~**$1B** options) | **Viasat** (prime) for **Equatys** (Viasat + Space42) | commercial | Design/build **160 Flatellite** buses + InterMission ground software for global **D2D / MSS** constellation | First **commercial constellation** Flatellite award; scales Space Systems beyond defense Flatellites; validates high-rate bus production | Rocket Lab / GlobeNewswire 2026-12-14 |
 | 2026-12-14 ~9:00 (first logged; ann. 2026-11-06) | FLY | **>$1.3B** announced (license + engines + services) | **AST SpaceMobile (ASTS)** | commercial | Propulsion IP license + **36 Miranda/Vira engines** for first three Blacklift vehicles + engineering support | Large private propulsion/IP deal — diversifies Firefly beyond NASA CLPS into commercial heavy-lift supply | Firefly/ASTS coverage + Merlin trader hub; company Q3 highlights |
+| 2026-12-24 ~8:00 PM (first logged; ann. 2026-09-09) | FLY | Not disclosed | **SSC Space** (Sweden) | commercial / intl gov | Two Alpha launches from Esrange, no earlier than 2028, for Swedish national-security and commercial customers | First mainland-Europe orbital launch path for Alpha | Firefly, 2026-09-09 |
+| 2026-12-24 ~8:00 PM (first logged; ann. 2026-09-30) | FLY | Not disclosed | **Starcloud** | commercial | SC-1L AI compute payload on Elytra in lunar orbit, launch no earlier than 2028 | Lunar data-center demonstration, adjacent to the orbital-compute thesis | Firefly, 2026-09-30 |
+| 2026-12-24 ~8:00 PM (first logged; ann. 2026-11-10) | FLY | Not disclosed | **Synspective** (Japan) | commercial | Up to 10 Alpha launches through 2030, two StriX SAR satellites per mission, from Wallops and Vandenberg | International Alpha backlog | Firefly and Synspective, 2026-11-10 |
+| 2026-12-24 ~8:00 PM (first logged; ann. 2026-11-17) | FLY | Not disclosed | **QASCOM**, for the Italian Space Agency | commercial | COLLINS lunar navigation payload hosted on Elytra Dark, launch no earlier than 2028 | European lunar PNT customer on Firefly’s lunar stack | Firefly, 2026-11-17 |
+| 2026-12-24 ~8:00 PM (first logged; confirmed 2026-11-23) | SPCX | Not disclosed | **Northrop Grumman** | commercial | One additional Falcon 9 on the Cygnus ISS cargo manifest after NG-25 | Keeps SpaceX on Northrop’s station-resupply launches while Antares 330 is unavailable | Northrop statement at NASA briefing, reported by NASASpaceflight, 2026-11-23 |
+| 2026-12-24 ~8:00 PM (first logged; action date 2026-12-10) | SPCX | **$250M** obligated | **NASA** Kennedy | US gov | Modification 74 on the Commercial Crew Transportation Capability contract. Federal records do not state what this increment buys | Material funding add on the existing crew-transport contract | USAspending / FedContract trackers, action date 2026-12-10 |
+| 2026-12-24 ~8:00 PM (first logged; ann. 2026-12-10) | RKLB | Not disclosed | **Lockheed Martin** | commercial | HASTE suborbital launch of a Lockheed exo-atmospheric missile-defense demonstration from Wallops, scheduled for February | Defense test-launch work for a named counterparty | Rocket Lab, 2026-12-10 |
+| 2026-12-24 ~8:00 PM (first logged; awarded July 2026; first flight 2026-12-16) | RKLB | **$266M** | **U.S. Space Force** SSC System Delta 80 | US gov | 12 suborbital launches, with up to 6 more. First mission flew Dec 16 from Wallops | Largest Rocket Lab launch contract to date; missile-defense test cadence | Rocket Lab, 2026-12-18 |
+| 2026-12-24 ~8:00 PM (ann. 2026-12-24; already reported in the afternoon media check) | SPCX | Not disclosed | **SoftBank** (Japan) | commercial | Contract to use Starlink Mobile V2 for direct-to-phone service in Japan | Next-generation direct-to-cell carrier deal. Pricing and start date not disclosed | SoftBank press release 2026-12-24 |
 
 ## Alert template (use when reporting)
 

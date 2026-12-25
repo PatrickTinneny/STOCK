@@ -25,7 +25,7 @@ Launch Library listed 55 upcoming Rocket Lab launches. Nearest dated items:
 
 | Mission | Vehicle | Status | Timing |
 |---------|---------|--------|--------|
-| BlackSky Gen-3 7 | Electron, LC-1 New Zealand | Go for launch | Window Dec 26, 2026, 12:45–15:00 UTC (**7:45–10:00 AM ET**) |
+| BlackSky Gen-3 7 | Electron, LC-1 New Zealand | Go for launch | Window moved Dec 24 to Dec 27, 2026, 12:15–15:00 UTC (**7:15–10:00 AM ET**). Previous window was Dec 26, 7:45–10:00 AM ET |
 | Aspera | Electron, LC-1 | TBD | NET Jan 29, 2027 |
 | TSIS-2 | Electron, LC-1 | TBD | NET Q1 2027 |
 | PolSIR-1 and PolSIR-2 | Electron, LC-1 | TBD | NET June 2027 |
@@ -49,3 +49,5 @@ Launch Library listed 55 upcoming Rocket Lab launches. Nearest dated items:
 | 2026-12-24 ~3:00 AM | BlueBird 17–19 | No firm date. AST early Q1 2027. New Glenn flight 5 planning marker NET Mar 8, unconfirmed for AST | No |
 | 2026-12-24 ~3:00 AM | BlueBird 14–16 | No AST or SpaceX confirmation of Dec 30. Launch Library NET Q1 2027 | No |
 | 2026-12-24 ~3:00 AM | Rocket Lab BlackSky Gen-3 7 | Go. Window Dec 26, 7:45–10:00 AM ET | Window, not a completed launch |
+| 2026-12-25 ~8:00 AM | Rocket Lab BlackSky Gen-3 7 | Window moved to Dec 27, 7:15–10:00 AM ET. Launch Library still Go. Update posted Dec 24, 2:25 PM ET: delayed to NET Dec 27 UTC per new NOTAMs. Payload identity still marked uncertain | Window, not a completed launch |
+| 2026-12-25 ~8:00 AM | BlueBird 14–16 and 17–19 | No firm date. Launch Library still TBD, NET Q1 2027. Dec 30 press date remains unconfirmed | No |

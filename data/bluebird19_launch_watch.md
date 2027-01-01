@@ -25,14 +25,15 @@ Launch Library listed 55 upcoming Rocket Lab launches. Nearest dated items:
 
 | Mission | Vehicle | Status | Timing |
 |---------|---------|--------|--------|
-| BlackSky Gen-3 7 | Electron, LC-1 New Zealand | Go for launch | Window moved Dec 24 to Dec 27, 2026, 12:15–15:00 UTC (**7:15–10:00 AM ET**). Previous window was Dec 26, 7:45–10:00 AM ET |
-| Aspera | Electron, LC-1 | TBD | NET Jan 29, 2027 |
+| BlackSky Gen-3 7 | Electron, LC-1 New Zealand | Launch successful Dec 27, 2026, 13:56 UTC (8:56 AM ET). Rocket Lab named the mission The Fast And The Curious and called the customer confidential. Launch Library lists the payload as BlackSky Gen-3 7 | Completed. No longer an upcoming window |
+| Aspera | Electron, LC-1 | TBD | NET Jan 29, 2027 on Launch Library. Rocket Lab’s launch page says NET 2027 |
 | TSIS-2 | Electron, LC-1 | TBD | NET Q1 2027 |
 | PolSIR-1 and PolSIR-2 | Electron, LC-1 | TBD | NET June 2027 |
 | GDC Sword | Electron | TBD | NET 2027 |
-| Neutron maiden flight | Neutron, Wallops LC-3 | TBD | Launch Library NET 2027, year precision only |
-| Neutron NZSA Venus | Neutron, Wallops LC-3 | TBD | Launch Library NET 2027 |
+| Neutron maiden flight | Neutron, Wallops LC-3 | TBD. Launch Library now labels this Demo Flight | Launch Library NET 2027, year precision only. No month named |
+| Neutron Venus Life Finder | Neutron, Wallops LC-3 | TBD. Previously listed as NZSA Venus Mission | Launch Library NET 2027. Rocket Lab’s page still says TBC |
 | Neutron Kepler constellation | Neutron, Wallops LC-3 | TBD | Launch Library NET 2028 |
+| Neutron ICEYE launches 1–3 | Neutron | TBD. Added to Launch Library Dec 28. Contract announced Nov 9, 2026 | Launch 1 NET Q4 2028. Launches 2 and 3 NET 2029 |
 
 ## Sources
 
@@ -51,3 +52,7 @@ Launch Library listed 55 upcoming Rocket Lab launches. Nearest dated items:
 | 2026-12-24 ~3:00 AM | Rocket Lab BlackSky Gen-3 7 | Go. Window Dec 26, 7:45–10:00 AM ET | Window, not a completed launch |
 | 2026-12-25 ~8:00 AM | Rocket Lab BlackSky Gen-3 7 | Window moved to Dec 27, 7:15–10:00 AM ET. Launch Library still Go. Update posted Dec 24, 2:25 PM ET: delayed to NET Dec 27 UTC per new NOTAMs. Payload identity still marked uncertain | Window, not a completed launch |
 | 2026-12-25 ~8:00 AM | BlueBird 14–16 and 17–19 | No firm date. Launch Library still TBD, NET Q1 2027. Dec 30 press date remains unconfirmed | No |
+| 2027-01-01 ~8:00 AM | Rocket Lab BlackSky Gen-3 7 | Launch successful Dec 27, 13:56 UTC (8:56 AM ET). Rocket Lab called the customer confidential and named the mission The Fast And The Curious. Launch Library records success and lists BlackSky Gen-3 7 | Completed launch |
+| 2027-01-01 ~8:00 AM | Neutron manifest | Maiden flight is now labeled Demo Flight, still NET 2027. Venus entry is now Venus Life Finder, still NET 2027. ICEYE launches appear on Launch Library after the Nov 9 contract: launch 1 NET Q4 2028, launches 2 and 3 NET 2029. No firm Neutron date | No |
+| 2027-01-01 ~8:00 AM | BlueBird 14–16 and 17–19 | No firm date. Launch Library still TBD, NET Q1 2027. A Skybrokers listing of Jan 29, 2027 for BlueBirds 14–16 is not confirmed by AST, SpaceX, or Launch Library | No |
+| 2027-01-01 ~8:00 AM | Aspera | Still TBD. Launch Library NET Jan 29, 2027. Not a confirmed window | No |
